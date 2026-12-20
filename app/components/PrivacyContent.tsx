@@ -40,14 +40,14 @@ export default function PrivacyPage() {
         >
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold uppercase tracking-wider mb-6">
             <ShieldCheck className="w-3.5 h-3.5" />
-            <span>GDPR-Compliant &bull; European Data Sovereignty</span>
+            <span>Privacy &bull; hosting agreed in writing</span>
           </div>
           <h1 className="text-4xl md:text-6xl font-black font-space mb-6 tracking-tight text-white">
             Privacy Policy &amp; <br />
-            <span className="text-[#FF5A5F]">Data Sovereignty</span>
+            <span className="text-[#FF5A5F]">Hosting &amp; Data</span>
           </h1>
           <p className="text-lg text-zinc-400 font-normal leading-relaxed max-w-2xl">
-            ClickRunClaw operates as a specialized EU-first AI automation agency. We build and deploy custom autonomous agents with dedicated European infrastructure, zero model training, and 100% async communication.
+            ClickRunClaw operates as a specialized EU-first AI automation agency. We build and deploy custom autonomous agents with hosting agreed in writing, zero model training, and 100% async communication.
           </p>
           <p className="text-xs text-zinc-500 mt-4">
             Last Updated: November 2026 &bull; Effective for all European and International client engagements
@@ -68,12 +68,12 @@ export default function PrivacyPage() {
               </div>
               <div>
                 <h2 className="text-2xl font-bold font-space text-white">1. EU-Hosted Infrastructure &amp; Data Centers</h2>
-                <p className="text-xs text-emerald-400 font-medium">Physical Data Sovereignty in Germany &amp; Finland</p>
+                <p className="text-xs text-emerald-400 font-medium">Hosting agreed in writing per client</p>
               </div>
             </div>
             <div className="text-zinc-300 leading-relaxed space-y-4 text-sm font-normal">
               <p>
-                All ClickRunClaw custom agent runtimes, interactive sandbox environments, and persistent data stores are hosted within ISO 27001-certified European data centers in Germany and Finland (Hetzner Online GmbH infrastructure).
+                Hosting and data residency for each client workflow are agreed in writing before work starts, based on what the workflow needs.
               </p>
               <p>
                 Each client deployment runs inside an isolated Linux container with strictly bounded resources, preventing any cross-tenant data leakage. We enforce TLS 1.3 encryption in transit and AES-256-GCM encryption at rest for all operational secrets and environment credentials.
@@ -93,13 +93,13 @@ export default function PrivacyPage() {
                 <EyeOff className="w-6 h-6" />
               </div>
               <div>
-                <h2 className="text-2xl font-bold font-space text-white">2. Zero AI Model Training Guarantee</h2>
+                <h2 className="text-2xl font-bold font-space text-white">2. Your data is never used to train models</h2>
                 <p className="text-xs text-[#FF5A5F] font-medium">Your Business Logic &amp; Data Remain Exclusively Yours</p>
               </div>
             </div>
             <div className="text-zinc-300 leading-relaxed space-y-4 text-sm font-normal">
               <p>
-                We maintain an absolute, contractual guarantee: <strong className="text-white font-semibold">we do not train, retrain, or fine-tune public AI models on your business data, prompts, webhook payloads, or customer conversations.</strong>
+                We maintain an clear commitment, confirmed in writing: <strong className="text-white font-semibold">we do not train, retrain, or fine-tune public AI models on your business data, prompts, webhook payloads, or customer conversations.</strong>
               </p>
               <p>
                 Prompts and inputs processed by your custom agents are evaluated ephemerally. When third-party LLM APIs are selected by client agreement, we configure strict enterprise zero-data-retention headers where supported by the respective provider.
@@ -148,16 +148,16 @@ export default function PrivacyPage() {
                 <Lock className="w-6 h-6" />
               </div>
               <div>
-                <h2 className="text-2xl font-bold font-space text-white">4. Optional EU-Sovereign LLM Routing</h2>
+                <h2 className="text-2xl font-bold font-space text-white">4. Optional European LLM Routing</h2>
                 <p className="text-xs text-purple-400 font-medium">Compliance-First Inference Architecture</p>
               </div>
             </div>
             <div className="text-zinc-300 leading-relaxed space-y-4 text-sm font-normal">
               <p>
-                For European clients subject to strict sector-specific regulations (e.g. healthcare, legal, financial services), ClickRunClaw offers architectures with 100% EU-sovereign LLM routing.
+                For European clients subject to strict sector-specific regulations (e.g. healthcare, legal, financial services), provider and routing choices are agreed in writing before work starts.
               </p>
               <p>
-                This includes routing inference through European AI providers (such as Mistral AI European endpoints) or hosting dedicated open-weight models on dedicated European bare metal servers located exclusively in Germany and Finland.
+                The exact providers and hosting for your workflow are agreed in writing before work starts.
               </p>
             </div>
           </motion.section>

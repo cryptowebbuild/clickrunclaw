@@ -21,7 +21,7 @@ STRICT OPERATIONAL RULES:
    - Growth Funnel: $1,799 setup + $299/mo (Multi-stage pipeline, CRM/ERP bi-directional sync, custom memory; deployed in 5-8 business days).
    - Full AI Partner: $3,499+ setup + $599/mo (Bespoke architecture, multi-agent fleet, private models; deployed in 10-14 business days).
 4. DATA SOVEREIGNTY & INFRASTRUCTURE:
-   - Dedicated EU infrastructure hosted in Germany (Frankfurt) and Finland (Helsinki).
+   - Hosting and data residency agreed in writing per client.
    - Isolated container sandboxes per client.
    - Zero training on client business data.
    - Optional local EU LLM routing (e.g. Mistral / European sovereign endpoints).
@@ -252,7 +252,7 @@ export function buildFallbackDemoReply(message: string): string {
   ) {
     return (
       'All ClickRunClaw agent automation containers and persistent data reside exclusively ' +
-      'in dedicated EU data centers in Germany (Frankfurt) and Finland (Helsinki). We enforce ' +
+      'with hosting and data residency agreed in writing per client. We enforce ' +
       'zero model training on client business data, strict GDPR compliance, and isolated container ' +
       'sandboxes. Optional local EU LLM routing (such as Mistral or European sovereign endpoints) ' +
       'is available upon request. For technical DPAs, email us at support@clickrunclaw.com.'
@@ -314,7 +314,7 @@ export function buildFallbackDemoReply(message: string): string {
     lower.includes('fast')
   ) {
     return (
-      'Our asynchronous delivery timelines are guaranteed:\n' +
+      'Our asynchronous delivery timelines, agreed in writing before we start:\n' +
       '• Starter ($799 setup + $149/mo): Production live in 3-5 business days.\n' +
       '• Growth Funnel ($1,799 setup + $299/mo): Production live in 5-8 business days.\n' +
       '• Full AI Partner ($3,499+ setup + $599/mo): Production live in 10-14 business days.\n\n' +
@@ -325,7 +325,7 @@ export function buildFallbackDemoReply(message: string): string {
   // 5. Default welcoming response
   return (
     "Hello! I am ClickRunClaw's EU AI Automation Consultant. We build, host, and deploy production " +
-    'AI agents on isolated EU container sandboxes located in Germany and Finland with strict GDPR compliance ' +
+    'AI agents on isolated EU container sandboxes located in the EU with strict GDPR compliance ' +
     'and zero training on client data. We operate 100% asynchronously with zero meetings. ' +
     'Packages start at $799 setup + $149/mo for Starter, $1,799 setup + $299/mo for Growth, and $3,499+ setup + $599/mo ' +
     'for Full AI Partner. What business process would you like to automate? You can also email us at support@clickrunclaw.com.'

@@ -4,12 +4,12 @@ import HomeContent from './components/HomeContent';
 export const metadata: Metadata = {
   title: 'ClickRunClaw | Enquiry-to-CRM Automation for EU Small Businesses',
   description:
-    'Custom AI agents, workflow automations and sovereign AI pipelines for European businesses. Fixed price, 100% async delivery, dedicated EU infrastructure from a $499 pilot.',
+    'Custom AI agents, workflow automations and enquiry-to-CRM automations for European businesses. Fixed price, 100% async delivery, hosting agreed in writing, from a $499 pilot.',
   alternates: { canonical: '/' },
   openGraph: {
     title: 'ClickRunClaw | EU-First AI Automation Agency',
     description:
-      'Custom AI agents and sovereign workflow automations for European businesses. Fixed price, 100% async delivery, dedicated EU hardware from a $499 pilot.',
+      'Custom AI agents and enquiry-to-CRM automations for European businesses. Fixed price, 100% async delivery, hosting agreed in writing, from a $499 pilot.',
     url: 'https://clickrunclaw.com',
     images: [
       {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'Where is customer and workflow data hosted?',
-    a: 'All ClickRunClaw production infrastructure runs on dedicated hardware in Frankfurt, Germany and Helsinki, Finland. Client data is isolated in dedicated containers and is never used to train foundation models. Clients that need full sovereign inference can route through Mistral EU endpoints.',
+    a: 'Hosting and data residency are agreed in writing before we start, based on what your workflow needs. Client data is kept isolated and is never used to train foundation models.',
   },
   {
     q: 'Why is delivery 100% async with no phone or video meetings?',
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: 'How does the 7-day launch timeline work?',
-    a: 'Day 1: brief review and written architecture confirmed. Days 2 to 4: build, integrations and prompt tuning. Days 5 and 6: staging sandbox, your review, edge-case fixes. Day 7: production deployment on dedicated EU infrastructure with monitoring enabled.',
+    a: 'Day 1: brief review and written architecture confirmed. Days 2 to 4: build, integrations and prompt tuning. Days 5 and 6: staging sandbox, your review, edge-case fixes. Day 7: production deployment with hosting agreed in writing and monitoring enabled.',
   },
   {
     q: 'Who owns the code, workflows and prompts?',
@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     q: 'What does the monthly retainer cover?',
-    a: 'Dedicated EU hosting, automated backups, security patching, 24/7 uptime monitoring, third-party API maintenance and prompt adjustments when a model changes. New workflows are quoted separately.',
+    a: 'Hosting agreed in writing, automated backups, security patching, monitoring and alerts, third-party API maintenance and prompt adjustments when a model changes. New workflows are quoted separately.',
   },
   {
     q: 'Which third-party tools can you integrate?',

@@ -12,10 +12,9 @@ export const SITE = {
   studio: 'CryptoWebBuild',
   studioUrl: 'https://cryptowebbuild.com',
   description:
-    'ClickRunClaw builds enquiry-to-CRM automations and custom AI agents for European businesses: $499 pilot, fixed pricing, async delivery, EU infrastructure and full code ownership.',
-  regions: ['Frankfurt, Germany', 'Helsinki, Finland'],
+    'ClickRunClaw builds enquiry-to-CRM automations and custom AI agents for European businesses: $499 pilot, fixed pricing, async delivery, hosting agreed in writing and full code ownership.',
+  regions: ['European Union'],
   social: {
-    x: 'https://x.com/clickrunclaw',
     facebook: 'https://facebook.com/ClickRunClaw',
     telegram: 'https://t.me/ClickRunClaw',
     github: 'https://github.com/cryptowebbuild/clickrunclaw',

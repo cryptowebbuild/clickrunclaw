@@ -446,7 +446,7 @@ export default async function BlogPostPage({
                 <span>7-Day Pilot Delivery</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-black font-space text-white">
-                Need an identical sovereign agent deployed for your company?
+                Want a workflow like this built for your company?
               </h3>
               <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
                 Skip months of meetings. Fill out our 8-minute written spec form to receive a complete architecture sequence and fixed USD quote within 24 hours.

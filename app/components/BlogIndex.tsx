@@ -23,7 +23,7 @@ import { BLOG_POSTS, BlogPost } from '@/lib/blog';
 
 const CATEGORIES = [
   'All',
-  'EU Sovereignty',
+  'EU Automation',
   'Workflow Automation',
   'Example Workflow',
   'ROI & Finance',
@@ -61,12 +61,12 @@ export default function BlogIndexPage() {
         <section className="max-w-7xl mx-auto px-6 text-center pt-8 pb-14">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 text-[#FF5A5F] text-xs font-semibold uppercase tracking-wider mb-6">
             <BookOpen className="w-3.5 h-3.5" />
-            <span>Sovereign AI Research &amp; Engineering Intel</span>
+            <span>Automation Research &amp; Engineering Intel</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-space text-white tracking-tight leading-[1.1] max-w-4xl mx-auto mb-6">
             Deep Technical Intel on <br className="hidden sm:block" />
-            <span className="text-[#FF5A5F]">Sovereign AI &amp; Enterprise Automation</span>
+            <span className="text-[#FF5A5F]">Automation for EU Small Businesses</span>
           </h1>
 
           <p className="text-base sm:text-lg text-zinc-400 max-w-2xl mx-auto font-normal leading-relaxed mb-10">
@@ -274,7 +274,7 @@ export default function BlogIndexPage() {
               Turn Knowledge Into Deployed Code
             </h3>
             <p className="text-sm text-zinc-400 max-w-lg mx-auto leading-relaxed">
-              Every workflow documented in our research hub can be engineered and deployed to dedicated German bare-metal for your company in 7 days.
+              Every workflow documented in our research hub can be built for your company, starting with a $499 pilot live in 7 days.
             </p>
             <div className="pt-2">
               <Link

@@ -263,7 +263,7 @@ describe('Live Demo Agent Unit & Security Tests', () => {
         'How do you keep data in the EU?',
         'Are your agents GDPR compliant?',
         'Where are data centers located?',
-        'Tell me about Germany and Finland hosting',
+        'Tell me about the EU hosting',
       ]
 
       for (const q of queries) {

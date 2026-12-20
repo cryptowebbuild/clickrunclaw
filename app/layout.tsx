@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'ClickRunClaw | EU-First AI Automation Agency',
     description:
-      'Custom AI agents and sovereign workflow automations for European businesses. Fixed price, 100% async delivery, dedicated EU infrastructure from a $499 pilot.',
+      'Custom AI agents and enquiry-to-CRM automations for European businesses. Fixed price, 100% async delivery, hosting agreed in writing, from a $499 pilot.',
     url: SITE.url,
     siteName: SITE.name,
     locale: 'en_GB',
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'ClickRunClaw | EU-First AI Automation Agency',
     description:
-      'Custom AI agents and sovereign workflow automations. Fixed price, 100% async delivery, dedicated EU infrastructure from a $499 pilot.',
+      'Custom AI agents and enquiry-to-CRM automations. Fixed price, 100% async delivery, hosting agreed in writing, from a $499 pilot.',
     images: ['/og.png'],
     site: '@clickrunclaw',
     creator: '@clickrunclaw',
@@ -112,7 +112,7 @@ const organizationSchema = {
     'Customer support automation',
     'GDPR compliant infrastructure',
   ],
-  sameAs: [SITE.social.x, SITE.social.facebook, SITE.social.telegram, SITE.social.github],
+  sameAs: [SITE.social.facebook, SITE.social.telegram, SITE.social.github],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'AI Automation Packages',
@@ -131,7 +131,7 @@ const organizationSchema = {
         price: '799',
         priceCurrency: 'USD',
         description:
-          'Single-workflow custom AI agent with a live sandbox preview and a dedicated EU container.',
+          'Single-workflow custom AI agent with a live sandbox preview and an isolated setup, hosting agreed in writing.',
       },
       {
         '@type': 'Offer',

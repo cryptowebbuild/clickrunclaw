@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   alternates: { canonical: '/pricing' },
   title: 'Fixed-price AI agents | ClickRunClaw',
   description:
-    'Start with a $499 automation pilot (50% upfront, 50% on delivery), then fixed-price packages at $799, $1,799 and $3,499+. EU infrastructure, no hourly billing.',
+    'Start with a $499 automation pilot (50% upfront, 50% on delivery), then fixed-price packages at $799, $1,799 and $3,499+. Hosting agreed in writing, no hourly billing.',
   openGraph: {
     title: 'Fixed-price AI agents | ClickRunClaw',
     description:
-      'Predictable fixed-price AI agents with dedicated EU infrastructure and zero discovery calls. Calculate your hours saved and financial yield.',
+      'Predictable fixed-price AI agents with hosting agreed in writing and zero discovery calls. Calculate your hours saved and financial yield.',
     url: 'https://clickrunclaw.com/pricing',
   },
 };
@@ -66,7 +66,7 @@ const TIERS = [
       '1 Custom AI Agent (LangGraph / Node.js 22)',
       'Up to 2 API / Webhook Integrations (e.g. Email + Slack or HubSpot)',
       'Sub-2-Second Response Time with Deterministic Guardrails',
-      'Dedicated Frankfurt (DE) Cloud Container',
+      'Isolated cloud container',
       'Zero AI Model Training on Client Data',
       '7-Day Turnaround to Production Sandbox',
       '30 Days Included Maintenance & Prompt Tuning',
@@ -87,7 +87,7 @@ const TIERS = [
       'Up to 3 Interconnected Autonomous Agents (Triage -> Enrichment -> Action)',
       'Up to 6 API, CRM & Database Integrations (HubSpot, Salesforce, Shopify, PostgreSQL)',
       'Multilingual Native Fluency (English, German, French, Swedish, Spanish, Dutch)',
-      'Dedicated EU Container (Frankfurt or Helsinki bare-metal)',
+      'Isolated container, hosting agreed in writing',
       'Automated PII Masking & GDPR Article 28 Compliance',
       'Real-Time Slack / Discord Error Alerting & Audit Logging',
       '7 to 10 Day Turnaround to Production Sandbox',
@@ -98,20 +98,20 @@ const TIERS = [
   },
   {
     id: 'enterprise',
-    name: 'Enterprise Sovereign Pipeline',
-    badge: 'Full Sovereignty',
+    name: 'Full AI Partner Pipeline',
+    badge: 'Full package',
     setupPrice: '$3,499+',
     monthlyPrice: '$599',
     popular: false,
     description:
-      'Tailored autonomous fleets with custom isolated bare-metal hardware, local European LLMs, and ERP integration.',
+      'Tailored automation fleets with isolated hosting agreed in writing, European LLM options, and ERP integration.',
     features: [
       'Custom Multi-Agent Autonomous Fleet (Swarm Architecture)',
       'Unlimited API, Webhook, and ERP Integrations (SAP, NetSuite, Xero)',
-      'Custom Isolated Bare-Metal EU Server (100% Single-Tenant)',
-      'Optional Self-Hosted Sovereign LLM (Mistral / Llama on European GPU)',
+      'Custom isolated server setup, agreed in writing',
+      'Optional European LLM routing, agreed in writing',
       'Priority engineering response in writing',
-      'Enterprise DPA, ISO 27001 Alignment & Security Architecture Audit',
+      'Data-protection terms and security setup agreed in writing',
       'Bi-Weekly Architecture Sync & Unlimited Async PR Revisions',
       '90 Days Dedicated Hands-On Support & Custom Backups',
     ],
@@ -123,7 +123,7 @@ const TIERS = [
 const COMPARISON_COLUMNS = [
   { feature: 'Autonomous Agents Included', starter: '1 Agent', growth: 'Up to 3 Agents', enterprise: 'Custom Fleet' },
   { feature: 'API / Webhook Connectors', starter: 'Up to 2', growth: 'Up to 6', enterprise: 'Unlimited' },
-  { feature: 'EU Data Center Location', starter: 'Germany (Frankfurt)', growth: 'Frankfurt or Helsinki', enterprise: 'Dedicated Bare-Metal' },
+  { feature: 'EU Data Center Location', starter: 'Agreed in writing', growth: 'Agreed in writing', enterprise: 'Isolated setup' },
   { feature: 'Multilingual Processing', starter: 'English + 1 language', growth: '6 EU Languages', enterprise: 'Unlimited Worldwide' },
   { feature: 'PII Scrubbing & Guardrails', starter: 'Standard', growth: 'Advanced Multi-Layer', enterprise: 'Custom Air-Gapped' },
   { feature: 'Turnaround to Sandbox', starter: '7 Days', growth: '7-10 Days', enterprise: '14-21 Days' },
@@ -206,7 +206,7 @@ export default function PricingPage() {
                       <span className="text-xs font-mono text-zinc-400">one-time setup</span>
                     </div>
                     <div className="text-xs text-zinc-400 mt-1 font-mono">
-                      + <span className="text-zinc-200 font-bold">{tier.monthlyPrice}/mo</span> dedicated EU hosting &amp; maintenance
+                      + <span className="text-zinc-200 font-bold">{tier.monthlyPrice}/mo</span> hosting &amp; maintenance
                     </div>
                   </div>
 
@@ -242,6 +242,14 @@ export default function PricingPage() {
                     <span>{tier.cta}</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </Link>
+                  {tier.id === 'pilot' && (
+                    <Link
+                      href="/demo"
+                      className="block text-center text-xs font-semibold text-zinc-300 underline underline-offset-4 transition-colors hover:text-white"
+                    >
+                      See the live demo
+                    </Link>
+                  )}
                 </div>
               </div>
             ))}
@@ -257,7 +265,7 @@ export default function PricingPage() {
               Model Your Return On Investment
             </h2>
             <p className="text-sm text-zinc-400 mt-2">
-              Calculate the direct monthly hours and operational dollars recovered by replacing repetitive manual tasks with dedicated sovereign agents.
+              Calculate the direct monthly hours and operational dollars recovered by replacing repetitive manual tasks with automation workflows.
             </p>
           </div>
 
@@ -315,7 +323,7 @@ export default function PricingPage() {
               Accepted Payment Methods &amp; Invoicing
             </h3>
             <p className="text-xs text-zinc-400 max-w-xl mx-auto leading-relaxed">
-              We issue VAT-compliant commercial invoices denominated in USD or EUR. Payments accepted via Credit Card (Stripe), European SEPA / Swift Wire Transfer, and Cryptocurrency (USDT / USDC via CryptoWebBuild).
+              Payment details are confirmed in writing before we start, so there are no surprises.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-6 pt-2 text-xs font-mono text-zinc-400">
               <span>✓ 50% Upfront / 50% Upon Sandbox Approval</span>

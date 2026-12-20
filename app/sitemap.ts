@@ -13,6 +13,7 @@ const STATIC_ROUTES: { path: string; lastModified: string; priority: number; cha
   { path: '/pricing', lastModified: '2026-12-20', priority: 0.9, changeFrequency: 'monthly' },
   { path: '/case-studies', lastModified: '2026-12-20', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/how-it-works', lastModified: '2026-12-20', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/demo', lastModified: '2026-12-20', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/blog', lastModified: '2026-11-14', priority: 0.8, changeFrequency: 'weekly' },
   { path: '/security', lastModified: '2026-12-20', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/privacy', lastModified: '2026-12-20', priority: 0.4, changeFrequency: 'yearly' },

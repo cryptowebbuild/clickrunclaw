@@ -79,7 +79,7 @@ export default function RoiCalculator({ onSelectTier, showCtaLink = true }: RoiC
 
         <div className="flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 px-4 py-2 rounded-xl text-xs font-semibold w-fit">
           <TrendingUp className="w-4 h-4" />
-          <span>Average Client Payback: &lt; 3 Weeks</span>
+          <span>Example estimate from your inputs — not client data</span>
         </div>
       </div>
 

@@ -152,7 +152,7 @@ export default function CaseStudiesPage() {
             </div>
             <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/10 text-center">
               <div className="text-3xl font-black font-space text-[#FF5A5F]">100%</div>
-              <div className="text-xs text-zinc-400 mt-1 font-medium">GDPR Data Sovereignty</div>
+              <div className="text-xs text-zinc-400 mt-1 font-medium">Data handling agreed in writing</div>
             </div>
           </div>
         </section>

@@ -2,14 +2,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Mail, ShieldCheck, Cpu } from 'lucide-react';
 
-function TwitterIcon({ className = "w-4 h-4" }: { className?: string }) {
-  return (
-    <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-    </svg>
-  );
-}
-
 function FacebookIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -79,7 +71,7 @@ export default function Footer() {
               <li><Link href="/security" className="hover:text-[#FF5A5F] transition-colors">EU Security Architecture</Link></li>
               <li><Link href="/privacy" className="hover:text-[#FF5A5F] transition-colors">Privacy Policy &amp; GDPR</Link></li>
               <li>
-                <span className="text-xs text-zinc-500 block">Zero AI Model Training Guarantee</span>
+                <span className="text-xs text-zinc-500 block">Your data is never used to train models</span>
               </li>
             </ul>
           </div>
@@ -100,15 +92,6 @@ export default function Footer() {
               </a>
             </div>
             <div className="flex items-center gap-3 pt-2">
-              <a
-                href="https://x.com/clickrunclaw"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#FF5A5F] hover:text-white transition-colors duration-300 text-zinc-400"
-                aria-label="Follow us on X"
-              >
-                <TwitterIcon className="w-4 h-4" />
-              </a>
               <a
                 href="https://facebook.com/ClickRunClaw"
                 target="_blank"
@@ -144,7 +127,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
           <p className="font-medium tracking-wide">
-            &copy; {new Date().getFullYear()} ClickRunClaw. All rights reserved. Frankfurt &amp; Helsinki &bull; 100% async delivery.
+            &copy; {new Date().getFullYear()} ClickRunClaw. All rights reserved. EU small businesses &bull; 100% async delivery.
           </p>
           <div className="flex items-center gap-2">
             <span>Built and operated by</span>

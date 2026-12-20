@@ -247,7 +247,7 @@ export default function ProjectBriefForm({
             </div>
             <div className="flex justify-between items-center text-xs">
               <span className="text-zinc-500 uppercase tracking-wider font-mono">
-                EU Residency Guarantee
+                Hosting agreed in writing
               </span>
               <span className="font-semibold text-emerald-400 flex items-center gap-1">
                 <ShieldCheck className="w-3.5 h-3.5" />
@@ -439,10 +439,10 @@ export default function ProjectBriefForm({
           <label htmlFor="brief-eu-residency" className="text-xs cursor-pointer select-none">
             <span className="font-bold text-white flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-emerald-400" />
-              Guarantee EU Dedicated Infrastructure (Frankfurt &amp; Helsinki)
+              Hosting and data residency
             </span>
             <span className="block text-zinc-400 mt-1 leading-relaxed">
-              Enforce deployment exclusively inside sovereign European data centers with
+              Agree hosting and data-residency requirements in writing, with
               isolated containers and zero training on your customer or proprietary data.
             </span>
           </label>

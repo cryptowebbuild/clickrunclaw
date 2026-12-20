@@ -49,7 +49,7 @@ const SCENARIOS: Scenario[] = [
     steps: [
       {
         title: 'Webhook Ingest & PII Scrub',
-        node: 'Cloudflare Edge (Frankfurt)',
+        node: 'Cloudflare Edge',
         latency: '34ms',
         status: 'idle',
         log: 'Validating HMAC SHA-256 signature. Tokenizing client email & stripping sensitive cookies.',
@@ -80,7 +80,7 @@ const SCENARIOS: Scenario[] = [
       action: 'LEAD_QUALIFIED_AND_NOTIFIED',
       target: 'HubSpot & Slack #leads',
       confidence: '98.8%',
-      sovereignRegion: 'Germany (Frankfurt / Hetzner Bare-Metal)',
+      sovereignRegion: 'EU region, agreed in writing',
       details: {
         company: 'NovaTech EU GmbH',
         icpTier: 'Tier-1 High Priority',
@@ -99,7 +99,7 @@ const SCENARIOS: Scenario[] = [
     steps: [
       {
         title: 'Encrypted Inbound Attachment Parser',
-        node: 'Helsinki Sovereign S3 Bucket',
+        node: 'Encrypted storage bucket',
         latency: '48ms',
         log: 'Extracted PDF "INV-2026-904.pdf". SHA-256 verification passed. Zero external cloud exposure.',
         status: 'idle',
@@ -130,13 +130,13 @@ const SCENARIOS: Scenario[] = [
       action: 'INVOICE_MATCHED_AND_SCHEDULED',
       target: 'ERP Ledger & Audit Trail',
       confidence: '99.6%',
-      sovereignRegion: 'Finland (Helsinki / Hetzner Private Cloud)',
+      sovereignRegion: 'EU region, agreed in writing',
       details: {
         invoiceNumber: 'INV-2026-904',
         supplier: 'Nordic Logistics AB',
         totalEUR: '€16,957.50',
         variance: '0.00%',
-        auditStatus: 'VERIFIED_SOVEREIGN',
+        auditStatus: 'EXAMPLE',
       },
     },
   },
@@ -149,7 +149,7 @@ const SCENARIOS: Scenario[] = [
     steps: [
       {
         title: 'Language & Intent Identification',
-        node: 'Sovereign FastText & NLU Model',
+        node: 'Example classification model',
         latency: '28ms',
         log: 'Detected German (de-DE). Intent: "ORDER_RETURN_REQUEST". Sentiment: Neutral/Urgent.',
         status: 'idle',
@@ -180,7 +180,7 @@ const SCENARIOS: Scenario[] = [
       action: 'TICKET_AUTONOMOUSLY_RESOLVED',
       target: 'Zendesk & DHL API',
       confidence: '97.4%',
-      sovereignRegion: 'Germany (Frankfurt / Hetzner Bare-Metal)',
+      sovereignRegion: 'EU region, agreed in writing',
       details: {
         ticketLanguage: 'German (de)',
         orderNumber: 'DE-88291',
@@ -250,7 +250,7 @@ export default function WorkflowSimulator() {
             <span>Interactive Workflow Engine</span>
           </div>
           <h3 className="text-2xl sm:text-4xl font-black font-space text-white tracking-tight">
-            See Sovereign Agents In Action
+            See Example Workflows In Action
           </h3>
           <p className="text-sm text-zinc-400 mt-1 max-w-2xl">
             Simulate how our custom EU agents ingest, scrub, reason, and dispatch production tasks in under 300ms.
@@ -403,7 +403,7 @@ export default function WorkflowSimulator() {
             <div className="flex items-center justify-between border-b border-white/10 pb-3 mb-3 text-zinc-400">
               <div className="flex items-center gap-2">
                 <Terminal className="w-4 h-4 text-[#FF5A5F]" />
-                <span className="font-bold text-zinc-300">SOVEREIGN AGENT DISPATCH LOG</span>
+                <span className="font-bold text-zinc-300">EXAMPLE WORKFLOW LOG</span>
               </div>
               <div className="flex items-center gap-1.5">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -413,13 +413,13 @@ export default function WorkflowSimulator() {
 
             <div className="space-y-2 text-zinc-400 leading-relaxed text-[11px] overflow-y-auto max-h-48 pr-1 scrollbar-thin">
               <div className="text-zinc-500">
-                [SYSTEM] Container: hetzner-fra-agent-v4 &bull; IP: 159.69.142.12
+                [SYSTEM] Container: isolated example workflow
               </div>
               <div className="text-zinc-500">
-                [SYSTEM] Zero External Model Retention &bull; EU Sovereign Boundary: ACTIVE
+                [SYSTEM] Zero External Model Retention &bull; Example boundary: simulation
               </div>
               <div className="text-zinc-600">
-                [SYSTEM] Region: eu-central-1 (Frankfurt) &bull; 24ms
+                [SYSTEM] Region: agreed in writing &bull; 24ms
               </div>
               <div className="text-zinc-600">
                 [SYSTEM] Volumes: AES-256 at rest &bull; single tenant

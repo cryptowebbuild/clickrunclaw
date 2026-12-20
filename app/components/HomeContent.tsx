@@ -148,11 +148,11 @@ export default function LandingPage() {
             </Link>
 
             <Link
-              href="#simulator"
+              href="/demo"
               className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white/5 hover:bg-white/10 text-white font-bold text-base border border-white/10 transition-all hover:border-white/20"
             >
               <Activity className="w-4 h-4 text-[#FF5A5F]" />
-              <span>View Live Simulator</span>
+              <span>See the live demo</span>
             </Link>
           </div>
 
@@ -177,7 +177,7 @@ export default function LandingPage() {
             </div>
             <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10 text-center backdrop-blur-md">
               <div className="text-3xl sm:text-4xl font-black font-space text-[#FF5A5F]">DE &amp; FI</div>
-              <div className="text-xs text-zinc-400 mt-1 font-medium">Sovereign EU Hardware</div>
+              <div className="text-xs text-zinc-400 mt-1 font-medium">Hosting agreed in writing</div>
             </div>
           </div>
         </section>
@@ -222,7 +222,7 @@ export default function LandingPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {/* Teaser 1: FinTech Invoice (Frankfurt) */}
+              {/* Teaser 1: FinTech Invoice example */}
               <div className="bg-[#111318] border border-white/10 rounded-3xl p-8 space-y-6 hover:border-white/20 transition-all shadow-xl flex flex-col justify-between">
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
@@ -427,9 +427,9 @@ export default function LandingPage() {
                   <ul className="space-y-2.5 pt-2">
                     {[
                       'Invoice and document extraction with human approval',
-                      'Isolated Hetzner bare-metal EU servers',
+                      'Isolated hosting, agreed in writing',
                       'ERP sync (SAP, NetSuite, Xero, QuickBooks)',
-                      'Optional local sovereign LLM (Mistral EU)',
+                      'Optional European LLM routing',
                     ].map((feature, i) => (
                       <li key={i} className="flex items-center gap-3 text-xs text-zinc-300">
                         <CheckCircle2 className="w-4 h-4 text-[#FF5A5F] shrink-0" />
@@ -634,7 +634,7 @@ export default function LandingPage() {
                       '1 targeted n8n or Python automation workflow',
                       '1 communication channel (Web chat or Telegram)',
                       'Standard CRM or Google Sheets sync',
-                      'Dedicated Frankfurt/Helsinki container',
+                      'Isolated container, hosting agreed in writing',
                       '7-day delivery timeline',
                       '100% async email support & updates',
                     ].map((feature, i) => (
@@ -693,7 +693,7 @@ export default function LandingPage() {
                       'Up to 3 communication channels & lead triage',
                       'High-converting landing page included',
                       'Meta CAPI server-side conversion tracking',
-                      'Dedicated EU VPS + daily automated backups',
+                      'Hosting agreed in writing + daily automated backups',
                       '7-day delivery timeline + priority async support',
                     ].map((feature, i) => (
                       <li key={i} className="flex items-center gap-3 text-xs text-zinc-300">
@@ -745,8 +745,8 @@ export default function LandingPage() {
                     {[
                       'Custom end-to-end multi-agent orchestration',
                       'Human-in-the-loop workflows & custom APIs',
-                      'Optional Sovereign EU LLM routing (Mistral EU)',
-                      'Dedicated container cluster with uptime monitoring',
+                      'Optional European LLM routing',
+                      'Isolated setup with monitoring',
                       'Continuous prompt tuning & weekly optimizations',
                       'Priority async SLA (<12 hr response window)',
                     ].map((feature, i) => (
@@ -794,7 +794,7 @@ export default function LandingPage() {
                   <span>Engineering Intel &amp; Blueprints</span>
                 </div>
                 <h2 className="text-3xl md:text-5xl font-black tracking-tight font-space text-white">
-                  Sovereign AI Research &amp; Field Guides
+                  Automation Research &amp; Field Guides
                 </h2>
                 <p className="text-zinc-400 text-base leading-relaxed">
                   Practical guides on GDPR, automation ROI math, and example workflows — labelled as examples, not client results.
@@ -880,7 +880,7 @@ export default function LandingPage() {
             <div className="space-y-4">
               <FAQItem
                 question="Where is customer and workflow data hosted?"
-                answer="100% of ClickRunClaw server infrastructure is hosted on dedicated hardware in Frankfurt, Germany and Helsinki, Finland. Your business data is strictly isolated in dedicated Docker containers and is never used for training foundational AI models. Clients requiring full sovereign European AI can opt for Mistral EU endpoints."
+                answer="Hosting and data residency are agreed in writing before we start, based on what your workflow needs. Your business data is kept isolated and is never used to train foundation models."
               />
 
               <FAQItem
@@ -890,7 +890,7 @@ export default function LandingPage() {
 
               <FAQItem
                 question="How does the 7-day launch timeline work?"
-                answer="Day 1: We review your submitted brief and confirm the written architecture. Days 2-4: We build the custom agent, configure integrations (CRMs, webhooks, databases), and tune system prompts. Days 5-6: We deliver a live sandbox preview for your review and refine edge cases. Day 7: We deploy to production on dedicated EU infrastructure with monitoring enabled."
+                answer="Day 1: We review your submitted brief and confirm the written architecture. Days 2-4: We build the custom agent, configure integrations (CRMs, webhooks, databases), and tune system prompts. Days 5-6: We deliver a live sandbox preview for your review and refine edge cases. Day 7: We deploy to production with hosting agreed in writing and monitoring enabled."
               />
 
               <FAQItem
@@ -900,7 +900,7 @@ export default function LandingPage() {
 
               <FAQItem
                 question="What does the monthly retainer cover?"
-                answer="The monthly retainer covers dedicated EU VPS container hosting, automated backups, security patching, 24/7 uptime monitoring, third-party API connection maintenance, and ongoing prompt adjustments to ensure your agents perform reliably."
+                answer="The monthly retainer covers hosting agreed in writing, automated backups, security patching, monitoring and alerts, third-party API connection maintenance, and ongoing prompt adjustments to ensure your agents perform reliably."
               />
 
               <FAQItem

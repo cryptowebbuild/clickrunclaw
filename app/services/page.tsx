@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/services' },
   title: 'AI automation services | ClickRunClaw',
   description:
-    'Custom AI agents for sales triage, support, invoicing and webhook pipelines, deployed on dedicated EU bare-metal. Fixed price, async delivery.',
+    'Custom AI agents for sales triage, support, invoicing and webhook pipelines, deployed on hosting agreed in writing. Fixed price, async delivery.',
   openGraph: {
     title: 'AI automation services | ClickRunClaw',
     description:
@@ -86,7 +86,7 @@ const SERVICES = [
       'Automated NetSuite, SAP, Xero, or QuickBooks Reconciliation',
       'Encrypted Storage in Isolated European S3-Compatible Buckets',
     ],
-    techStack: ['Python 3.12 Document Engines', 'LangGraph Multi-Agent', 'Hetzner Frankfurt Bare-Metal', 'Encrypted MinIO'],
+    techStack: ['Python 3.12 Document Engines', 'LangGraph Multi-Agent', 'Isolated EU hosting', 'Encrypted MinIO'],
     sla: 'Human approval before payment &bull; EU-hosted infrastructure',
     idealFor: 'Finance operations, logistics providers, procurement teams, and cross-border European enterprises.',
     priceAnchor: 'Custom Scope / $3,499+ Enterprise',
@@ -110,7 +110,7 @@ export default function ServicesPage() {
         <section className="max-w-7xl mx-auto px-6 text-center pt-8 pb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 text-[#FF5A5F] text-xs font-semibold uppercase tracking-wider mb-6">
             <Cpu className="w-3.5 h-3.5" />
-            <span>Sovereign AI Automation Architectures</span>
+            <span>Automation Architectures for EU Businesses</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-space text-white tracking-tight leading-[1.1] max-w-4xl mx-auto mb-6">
@@ -119,13 +119,13 @@ export default function ServicesPage() {
           </h1>
 
           <p className="text-lg text-zinc-400 max-w-2xl mx-auto font-normal leading-relaxed mb-10">
-            We architect and deploy production-grade custom AI agents and high-throughput automation pipelines on dedicated EU bare-metal infrastructure. 100% async delivery in 7 days.
+            We architect and deploy production-grade custom AI agents and high-throughput automation pipelines on hosting agreed in writing. 100% async delivery in 7 days.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-semibold text-zinc-300">
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10">
               <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-              <span>Dedicated EU Bare-Metal (Frankfurt / Helsinki)</span>
+              <span>Hosting agreed in writing per client</span>
             </div>
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10">
               <CheckCircle2 className="w-4 h-4 text-emerald-400" />
@@ -264,7 +264,7 @@ export default function ServicesPage() {
           <div className="border border-white/10 rounded-3xl p-8 sm:p-12 bg-white/[0.01] relative overflow-hidden">
             <div className="max-w-3xl mb-8">
               <h2 className="text-2xl sm:text-4xl font-black font-space text-white tracking-tight mb-4">
-                Why Enterprise Teams Choose Sovereign European Agents
+                Why Teams Choose Isolated, Written-Agreement Automation
               </h2>
               <p className="text-sm text-zinc-400 leading-relaxed">
                 Generic no-code chatbots rely on shared multi-tenant US servers and leak proprietary company prompts into training datasets. ClickRunClaw builds isolated, dedicated software assets that you own completely.
@@ -277,10 +277,10 @@ export default function ServicesPage() {
                   <Server className="w-5 h-5" />
                 </div>
                 <h3 className="text-base font-bold text-white font-space">
-                  Frankfurt &amp; Helsinki Bare-Metal
+                  EU small businesses Isolated Hosting
                 </h3>
                 <p className="text-xs text-zinc-400 leading-relaxed">
-                  Your containers execute inside ISO 27001-certified German &amp; Finnish facilities with GDPR-compliant data isolation.
+                  Hosting and data residency are agreed in writing per client, with isolated execution for your workflow.
                 </p>
               </div>
 

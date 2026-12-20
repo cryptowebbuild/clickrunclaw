@@ -33,7 +33,7 @@ export function GET() {
   <channel>
     <title>ClickRunClaw engineering notes</title>
     <link>${siteUrl}/blog</link>
-    <description>Technical writing on sovereign AI, async delivery and automation economics.</description>
+    <description>Technical writing on enquiry automation, async delivery and automation economics.</description>
     <language>en</language>
     <atom:link href="${siteUrl}/feed.xml" rel="self" type="application/rss+xml" />
 ${items}

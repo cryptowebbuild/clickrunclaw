@@ -42,7 +42,7 @@ const PROTOCOL_STEPS = [
     details: [
       'Define target manual bottleneck (e.g. lead qualification, invoice parsing, support triage)',
       'Specify API endpoints, CRM systems (HubSpot, Salesforce, Shopify), or webhooks',
-      'Select EU data center residency preference (Germany / Frankfurt or Finland / Helsinki)',
+      'Agree hosting and data-residency requirements in writing',
       'Optionally attach existing SOPs, prompt templates, or sample JSON / PDF payloads',
     ],
     deliverable: 'Client Intake Submission (Timestamped & encrypted)',
@@ -82,9 +82,9 @@ const PROTOCOL_STEPS = [
     summary:
       'We cut over to your live production infrastructure, execute live end-to-end verification, and transfer full ownership.',
     details: [
-      'Deploy to dedicated ISO 27001-certified German/Finnish bare-metal containers',
+      'Deploy with hosting agreed in writing for your workflow',
       'Configure production API secrets, webhook listeners, and SSL certificates',
-      'Set up real-time Slack / Discord error monitoring & uptime health checks',
+      'Set up real-time Slack / Discord error monitoring & health checks',
       '30 days of included maintenance, prompt optimization, and bug fixes',
     ],
     deliverable: 'Live Production Agent, Swagger/API Docs, & 100% IP Ownership',
@@ -108,8 +108,8 @@ const COMPARISON_ROWS = [
     traditionalWay: 'Open-ended hourly billing with scope creep.',
   },
   {
-    feature: 'Data Sovereignty',
-    asyncWay: 'Dedicated EU bare-metal (Frankfurt/Helsinki) with zero LLM training.',
+    feature: 'Hosting &amp; Data',
+    asyncWay: 'Hosting agreed in writing, zero LLM training on your data.',
     traditionalWay: 'Shared US multi-tenant clouds with vague data retention.',
   },
   {
@@ -139,11 +139,11 @@ const FAQS = [
   },
   {
     q: 'Where are our agents hosted and who has access to our company data?',
-    a: 'Every agent is deployed to dedicated, single-tenant containers in Frankfurt, Germany or Helsinki, Finland (Hetzner Bare-Metal). We do not share containers between clients. We sign strict Data Processing Agreements (DPA) guaranteeing zero model training on client data.',
+    a: 'Hosting is agreed in writing before we start, based on what your workflow needs. Client data is kept isolated and never used to train models; data-processing terms are confirmed in writing as part of the agreement.',
   },
   {
     q: 'What happens after the 7-day deployment is complete?',
-    a: 'All packages include 30 to 60 days of proactive maintenance, uptime monitoring, and prompt optimization. Ongoing hosting and continuous support are provided at transparent monthly rates ($149/mo Starter, $299/mo Growth) with no long-term contracts.',
+    a: 'All packages include 30 to 60 days of proactive maintenance, monitoring, and prompt optimization. Ongoing hosting and continuous support are provided at transparent monthly rates ($149/mo Starter, $299/mo Growth) with no long-term contracts.',
   },
 ];
 

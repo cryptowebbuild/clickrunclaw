@@ -111,7 +111,7 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
         {
           role: 'assistant',
           content:
-            'We encountered a temporary network delay. ClickRunClaw builds and deploys production AI agents on dedicated EU infrastructure in Germany (Frankfurt) and Finland (Helsinki). Start with a $499 pilot (50% upfront, 50% on delivery). Packages then start at $799 setup ($149/mo) for Starter, $1,799 setup ($299/mo) for Growth, and $3,499+ ($599/mo) for Full AI Partner with 100% async delivery (zero meetings). You can also email support@clickrunclaw.com.',
+            'We encountered a temporary network delay. ClickRunClaw builds enquiry-to-CRM automations and AI agents for EU small businesses, with hosting agreed in writing per client. Start with a $499 pilot (50% upfront, 50% on delivery). Packages then start at $799 setup ($149/mo) for Starter, $1,799 setup ($299/mo) for Growth, and $3,499+ ($599/mo) for Full AI Partner with 100% async delivery (zero meetings). You can also email support@clickrunclaw.com.',
         },
       ])
     } finally {
@@ -155,7 +155,7 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
             <p className="text-xs text-zinc-400 flex items-center gap-2 mt-0.5">
               <span className="inline-flex items-center gap-1">
                 <Server className="w-3 h-3 text-zinc-500" />
-                Frankfurt & Helsinki
+                EU small businesses
               </span>
               <span>•</span>
               <span className="inline-flex items-center gap-1">
@@ -176,7 +176,7 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
               </span>
             ) : (
               <span className="text-zinc-400 flex items-center gap-1">
-                <ShieldCheck className="w-3 h-3 text-[#FF5A5F]" /> Sovereign Sandbox
+                <ShieldCheck className="w-3 h-3 text-[#FF5A5F]" /> Example sandbox
               </span>
             )}
           </div>
@@ -252,7 +252,7 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
             </div>
             <div className="bg-[#181920] border border-white/5 text-zinc-400 rounded-2xl rounded-tl-none px-4 py-3 text-xs flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-[#FF5A5F] animate-ping" />
-              <span>Querying sovereign EU container sandbox...</span>
+              <span>Querying the example sandbox...</span>
             </div>
           </div>
         )}
@@ -271,7 +271,7 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
             onKeyDown={handleKeyDown}
             disabled={isLoading}
             maxLength={800}
-            placeholder="Ask about sovereign EU hosting, custom workflows, or fixed packages..."
+            placeholder="Ask about hosting, custom workflows, or fixed packages..."
             className="flex-1 bg-[#181920] text-sm text-white placeholder-zinc-500 px-4 py-2.5 rounded-xl border border-white/10 focus:outline-none focus:border-[#FF5A5F]/60 transition-colors disabled:opacity-50"
           />
           <button

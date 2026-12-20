@@ -44,10 +44,10 @@ export default function SecurityPage() {
           </div>
           <h1 className="text-4xl md:text-7xl font-black font-space mb-6 tracking-tight text-white">
             Enterprise Security &amp; <br className="hidden md:block" />
-            <span className="text-[#FF5A5F]">Sovereign Infrastructure</span>
+            <span className="text-[#FF5A5F]">Hosting &amp; Security</span>
           </h1>
           <p className="text-lg text-zinc-400 max-w-2xl mx-auto font-normal leading-relaxed">
-            Every layer of the ClickRunClaw custom agent stack is hardened for European data sovereignty, isolated container execution, and zero AI model training.
+            Every workflow is built with isolated execution, access controls, and zero AI model training on your data.
           </p>
         </motion.div>
 
@@ -63,9 +63,9 @@ export default function SecurityPage() {
             <div className="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center mb-6 text-emerald-400">
               <Server className="w-7 h-7" />
             </div>
-            <h3 className="text-xl font-bold font-space mb-3 text-white">Dedicated EU Data Centers</h3>
+            <h3 className="text-xl font-bold font-space mb-3 text-white">Hosting Agreed in Writing</h3>
             <p className="text-zinc-400 text-sm leading-relaxed font-normal">
-              Physical infrastructure deployed in Germany and Finland Tier-3 facilities (Hetzner EU). Certified to ISO/IEC 27001 standards with strict physical biometric access controls and European environmental compliance.
+              Hosting is agreed in writing per client, with access controls and backups matched to the needs of the workflow.
             </p>
           </motion.div>
 
@@ -127,7 +127,7 @@ export default function SecurityPage() {
                 Unlike multi-tenant SaaS providers that log prompt interactions for training feedback loops, ClickRunClaw builds agent pipelines with strict zero-retention policies. Prompts and contextual memory exist only during task execution within your isolated container.
               </p>
               <p>
-                We sign non-disclosure and data protection agreements guaranteeing that your proprietary company workflows, trade secrets, and customer communications never leave your agreed deployment parameters.
+                Non-disclosure and data-protection terms are agreed in writing, so your workflows and customer communications stay within the deployment parameters we agree.
               </p>
             </div>
           </motion.div>
@@ -144,13 +144,13 @@ export default function SecurityPage() {
                 <Key className="w-6 h-6" />
               </div>
               <div>
-                <h2 className="text-2xl font-bold font-space text-white">Optional Sovereign EU LLM Routing</h2>
+                <h2 className="text-2xl font-bold font-space text-white">Optional European LLM Routing</h2>
                 <p className="text-xs text-teal-400 font-medium">Keep Inferences Strictly Inside European Borders</p>
               </div>
             </div>
             <div className="text-zinc-300 leading-relaxed space-y-4 text-sm font-normal">
               <p>
-                For organizations with strict European regulatory mandates, we configure agents to route inference through EU-sovereign models. We support European provider endpoints (such as Mistral AI European nodes) as well as self-hosted open-weight architectures deployed directly on German or Finnish bare metal.
+                For organizations with strict European regulatory mandates, provider and hosting choices are agreed in writing before work starts, so the setup matches your requirements.
               </p>
               <p>
                 This ensures that data processing remains 100% within the European Economic Area (EEA), eliminating international data transfer liability.

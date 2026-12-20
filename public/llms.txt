@@ -1,6 +1,6 @@
 # ClickRunClaw
 
-> EU-first AI automation studio. We build custom AI agents for sales triage, customer support, invoice reconciliation and back-office workflows, then run them on dedicated German and Finnish infrastructure. Fixed price, written delivery, no meetings.
+> EU-first AI automation studio. We build custom AI agents for sales triage, customer support, invoice reconciliation and back-office workflows, with hosting agreed in writing per client. Fixed price, written delivery, no meetings.
 
 ## What we do
 
@@ -12,13 +12,14 @@
 
 ## How delivery works
 
-Day 0: written brief. Day 1: architecture and fixed price. Day 4: staging sandbox. Day 7: production handover on client-owned EU infrastructure. No discovery calls, no video meetings, every decision in writing.
+Day 0: written brief. Day 1: architecture and fixed price. Day 4: staging sandbox. Day 7: production handover, hosting agreed in writing. No discovery calls, no video meetings, every decision in writing.
 
 ## Key pages
 
 - Home: https://clickrunclaw.com
 - Services: https://clickrunclaw.com/services
 - Pricing: https://clickrunclaw.com/pricing
+- Live demo (simulation, example workflow, not a client result): https://clickrunclaw.com/demo
 - Example workflows (labelled examples, not client results): https://clickrunclaw.com/case-studies
 - Process: https://clickrunclaw.com/how-it-works
 - Security and data residency: https://clickrunclaw.com/security
@@ -26,7 +27,7 @@ Day 0: written brief. Day 1: architecture and fixed price. Day 4: staging sandbo
 
 ## Facts
 
-- Infrastructure: dedicated containers in Frankfurt, Germany and Helsinki, Finland.
+- Infrastructure: dedicated containers in an EU region agreed in writing.
 - Data: no client data is used to train models. Optional Mistral EU inference for residency-sensitive work.
 - Ownership: code, prompts and infrastructure config transfer to the client on handover.
 - Contact: support@clickrunclaw.com

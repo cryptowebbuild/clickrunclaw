@@ -2,7 +2,7 @@ export interface BlogPost {
   slug: string;
   title: string;
   excerpt: string;
-  category: 'EU Sovereignty' | 'Workflow Automation' | 'Example Workflow' | 'ROI & Finance';
+  category: 'EU Automation' | 'Workflow Automation' | 'Example Workflow' | 'ROI & Finance';
   readTime: string;
   publishedAt: string;
   updatedAt: string;
@@ -22,10 +22,10 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'why-european-enterprises-choose-sovereign-ai-agents',
-    title: 'Why European Enterprises Are Migrating from US Shared LLM Clouds to Sovereign Bare-Metal Agents',
+    title: 'Why European Enterprises Are Migrating from US Shared LLM Clouds to Sovereign Isolated Hosting Agents',
     excerpt:
-      'Multi-tenant US cloud APIs pose severe GDPR Article 28 and BaFin regulatory risks. Discover how dedicated single-tenant bare-metal containers in Frankfurt and Helsinki provide mathematical data sovereignty and zero model training retention.',
-    category: 'EU Sovereignty',
+      'Multi-tenant US cloud APIs pose severe GDPR Article 28 and BaFin regulatory risks. Discover how dedicated single-tenant isolated containers in an agreed EU region provide mathematical data sovereignty and zero model training retention.',
+    category: 'EU Automation',
     readTime: '8 min read',
     publishedAt: '2026-11-10T09:00:00Z',
     updatedAt: '2026-11-14T14:30:00Z',
@@ -38,7 +38,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Sovereign AI agents',
       'EU data residency',
       'GDPR Article 28 AI compliance',
-      'Hetzner bare-metal LangGraph',
+      'LangGraph workflows',
       'BaFin AI guidelines',
       'Mistral EU self-hosting',
       'single tenant Docker container AI',
@@ -46,9 +46,9 @@ export const BLOG_POSTS: BlogPost[] = [
     tableOfContents: [
       { id: 'the-illusion-of-compliance', title: '1. The Illusion of Multi-Tenant Cloud Compliance' },
       { id: 'bafin-and-gdpr-pitfalls', title: '2. The Legal Vulnerability: GDPR Article 28 & Third-Country Transfers' },
-      { id: 'the-bare-metal-architecture', title: '3. The Single-Tenant German & Finnish Container Architecture' },
+      { id: 'the-isolated hosting-architecture', title: '3. The Single-Tenant EU Container Architecture' },
       { id: 'sovereign-llm-routing', title: '4. Sovereign LLM Routing: Mistral EU vs. Zero-Retention Gateways' },
-      { id: 'latency-and-cost-benchmarks', title: '5. Latency & Cost Benchmarks: Bare-Metal vs. US Hyperscalers' },
+      { id: 'latency-and-cost-benchmarks', title: '5. Latency & Cost Benchmarks: Isolated Hosting vs. US Hyperscalers' },
       { id: 'how-to-migrate', title: '6. How to Deploy Your Sovereign Agent Fleet in 7 Days' },
     ],
     content: `
@@ -60,7 +60,7 @@ While commercial terms frequently promise "data privacy" and "non-retention", Eu
 
 When your customer support tickets, supplier banking records, and proprietary sales briefs transit US-owned multi-tenant clusters, they share memory, hardware cache lines, and networking fabrics with millions of unknown third-party actors. 
 
-At **ClickRunClaw**, we engineered an entirely different paradigm: **Single-Tenant Sovereign Bare-Metal Agents**.
+At **ClickRunClaw**, we engineered an entirely different paradigm: **Single-Tenant Sovereign Isolated Hosting Agents**.
 
 ---
 
@@ -71,16 +71,16 @@ European data protection laws, specifically GDPR Article 28 and the emerging **E
 Key regulatory hurdles facing European enterprises using generic no-code AI tools:
 
 1. **Sub-Processor Obscurity:** Most no-code tools route customer payloads through 4 to 8 intermediate micro-services before ever reaching an LLM, making complete audit trails impossible under GDPR.
-2. **Third-Country Jurisdictional Conflict:** The US CLOUD Act compels US companies to produce data stored on their servers regardless of whether the data is physically located in Frankfurt, Dublin, or California.
+2. **Third-Country Jurisdictional Conflict:** The US CLOUD Act compels US companies to produce data stored on their servers regardless of where the data is physically located.
 3. **Regulatory Penalties (BaFin / GDPR):** For regulated industries such as FinTech, healthcare, and insurance, transmitting customer PII without an isolated, cryptographic air-gap triggers mandatory breach reporting and substantial fines.
 
 > **The Sovereign Rule:** True compliance requires that data never transits unauthorized third-party logging proxies, and that execution containers run on hardware owned by European-headquartered infrastructure providers subject exclusively to EU jurisdiction.
 
 ---
 
-## 3. The Single-Tenant German & Finnish Container Architecture {#the-bare-metal-architecture}
+## 3. The Single-Tenant EU Container Architecture {#the-isolated hosting-architecture}
 
-Every custom agent built by ClickRunClaw executes inside an isolated Docker container deployed to dedicated bare-metal servers in **Frankfurt, Germany** and **Helsinki, Finland** (hosted via Hetzner Online GmbH).
+Workflows we build run in isolated containers, with hosting and data residency agreed in writing for each client before work starts.
 
 ### Key Architectural Safeguards:
 - **Zero Shared Memory:** Each client receives dedicated V8 isolates or Docker container runtimes. There are no "noisy neighbors" or cross-tenant cache sharing.
@@ -96,22 +96,22 @@ Depending on your compliance tier, ClickRunClaw configures one of two strict rou
 
 | Routing Tier | LLM Engine | Location | Data Retention Policy |
 | :--- | :--- | :--- | :--- |
-| **Tier 1: Full Sovereignty** | Mistral Large / NeMo | Paris / Frankfurt | Zero third-country transit. Pure European jurisdiction. |
-| **Tier 2: Enterprise Private** | Anthropic / OpenAI Zero-Retention | Frankfurt Isolated Gateway | Strict Enterprise BAA / DPA. Zero model training. Zero logging. |
-| **Tier 3: Local Self-Hosted** | Llama 3 / Mistral (Fine-Tuned) | Dedicated Hetzner GPU Bare-Metal | Air-gapped single-tenant hardware. 100% internal. |
+| **Tier 1: Full package** | Mistral Large / NeMo | EU region | Zero third-country transit. Pure European jurisdiction. |
+| **Tier 2: Enterprise Private** | Anthropic / OpenAI Zero-Retention | Isolated gateway | Strict Enterprise BAA / DPA. Zero model training. Zero logging. |
+| **Tier 3: Local Self-Hosted** | Llama 3 / Mistral (Fine-Tuned) | Isolated GPU hosting | Single-tenant setup, agreed in writing. |
 
 Under all tiers, **your business data is mathematically prevented from training public foundation models.**
 
 ---
 
-## 5. Latency & Cost Benchmarks: Bare-Metal vs. US Hyperscalers {#latency-and-cost-benchmarks}
+## 5. Latency & Cost Benchmarks: Isolated Hosting vs. US Hyperscalers {#latency-and-cost-benchmarks}
 
 Generic US-hosted AI wrappers incur massive network routing penalties when serving European end-users. A webhook from a German Shopify store traveling to Virginia and back frequently takes 2,400ms to 4,000ms.
 
-By deploying directly to Frankfurt bare-metal, our edge pipelines achieve:
+In an example setup like this, the arithmetic typically looks like:
 - **Sub-150ms Webhook Validation:** HMAC SHA-256 signatures verified at the European network edge.
 - **Sub-1.5s Total Agent Triage:** Complete intent extraction, CRM record update, and customer reply in under 1,500ms.
-- **60-70% Infrastructure Cost Reduction:** Dedicated bare-metal eliminates the steep markups charged by multi-tenant serverless wrappers.
+- **Lower infrastructure cost:** right-sized hosting avoids the steep markups charged by multi-tenant serverless wrappers (example estimate, varies by workload).
 
 ---
 
@@ -120,16 +120,16 @@ By deploying directly to Frankfurt bare-metal, our edge pipelines achieve:
 Transitioning from insecure shared AI setups to dedicated EU infrastructure does not require months of internal engineering. Through our **100% Asynchronous Engineering Protocol**, we ship production-ready, fully compliant agents in 7 days:
 
 1. **Submit an 8-Minute Brief:** Detail your target workflow, API endpoints, and European data residency preference.
-2. **Review Your 24h Written Blueprint:** Receive a sequence diagram, security boundary spec, and guaranteed flat-rate USD quote.
+2. **Review Your 24h Written Blueprint:** Receive a sequence diagram, security boundary spec, and fixed flat-rate USD quote, agreed in writing.
 3. **Test in Day 4 Sandbox:** Validate prompt accuracy, fallback logic, and sub-second response times with synthetic test data.
-4. **Day 7 Turnkey Deployment:** Go live on dedicated Frankfurt/Helsinki containers with full IP ownership and 30 days of proactive maintenance.
+4. **Day 7 Turnkey Deployment:** Go live with full code ownership and 30 days of proactive maintenance.
 `,
   },
   {
     slug: 'the-100-percent-async-ai-engineering-protocol',
     title: 'The End of Discovery Zoom Calls: Why 100% Async AI Engineering Delivers in 7 Days Instead of 3 Months',
     excerpt:
-      'Traditional IT agencies waste weeks in 45-minute discovery meetings that dilute technical specs. Discover how our asynchronous written protocol eliminates calendar friction, cuts delivery time to 7 days, and guarantees fixed USD pricing.',
+      'Traditional IT agencies waste weeks in 45-minute discovery meetings that dilute technical specs. Discover how our asynchronous written protocol eliminates calendar friction, cuts delivery time to 7 days, with fixed USD pricing agreed in writing.',
     category: 'Workflow Automation',
     readTime: '7 min read',
     publishedAt: '2026-11-12T10:30:00Z',
@@ -197,7 +197,7 @@ Our entire agency workflow is engineered as an automated pipeline with four stri
 [Day 0] Written Brief (8 min) 
    ──> [24 Hours] Architecture Blueprint & Binding Quote 
    ──> [Day 4] Private Interactive Sandbox Preview 
-   ──> [Day 7] Turnkey Live Production Deployment (EU Bare-Metal)
+   ──> [Day 7] Turnkey Live Production Deployment (EU Isolated Hosting)
 \`\`\`
 
 ### Milestone 1: The 8-Minute Guided Brief (Day 0)
@@ -214,7 +214,7 @@ Within 24 hours of submission, we deliver a comprehensive written architecture s
 By Day 4, you receive private access to a live, interactive webview sandbox prototype loaded with synthetic data. You test prompt logic, multi-turn reasoning, and webhook response payloads in your browser. Any adjustments are submitted in writing and tuned within hours.
 
 ### Milestone 4: Turnkey Handover & Production Deployment (Day 7)
-We deploy your agent to dedicated single-tenant German or Finnish bare-metal containers, connect your live production APIs, verify HMAC webhook security, and hand over complete source code ownership and Swagger API documentation.
+We deploy your workflow with hosting agreed in writing, connect your live production APIs, verify webhook security, and hand over complete source code ownership and API documentation.
 
 ---
 
@@ -233,11 +233,11 @@ ClickRunClaw provides a **functional, interactive staging sandbox** on Day 4. Yo
 
 Hourly billing misaligns incentives: it rewards slow, inefficient developers and penalizes fast, experienced architects.
 
-ClickRunClaw offers **guaranteed flat-rate pricing**:
+ClickRunClaw offers **fixed flat-rate pricing, agreed in writing**:
 - **Pilot ($499, 50% upfront / 50% on delivery):** one enquiry-to-CRM workflow, live in 7 days, credited toward a full package.
 - **Starter Agent ($799 setup + $149/mo):** Single-workflow automation, up to 2 API integrations, 7-day delivery.
 - **Growth Fleet ($1,799 setup + $299/mo):** Up to 3 interconnected agents, up to 6 APIs/CRMs, multilingual support, 7-10 day delivery.
-- **Enterprise Pipeline ($3,499+ setup + $599/mo):** Custom multi-agent swarms, isolated bare-metal servers, optional local Mistral EU models.
+- **Enterprise Pipeline ($3,499+ setup + $599/mo):** Custom multi-agent swarms, isolated isolated servers, optional local Mistral EU models.
 
 Zero surprise invoices. Zero hourly billing. You pay for delivered, working software.
 `,
@@ -263,7 +263,7 @@ Zero surprise invoices. Zero hourly billing. You pay for delivered, working soft
       'SAP NetSuite invoice automation',
       'European VAT compliance',
       'cross-border payment agent',
-      'Hetzner bare metal accounting bot',
+      'accounting automation bot',
     ],
     tableOfContents: [
       { id: 'the-client-problem', title: '1. The Example Problem: Manual Cross-Border Invoices' },
@@ -298,7 +298,7 @@ Generic document capture software and off-the-shelf Zapier/Make automations usua
 
 ## 3. The Sovereign Multi-Agent LangGraph Architecture {#the-multi-agent-pipeline}
 
-The blueprint runs the extraction pipeline in an isolated container on EU infrastructure (Frankfurt or Helsinki), with each step checked before the next one runs.
+The blueprint runs the extraction pipeline in an isolated container, with hosting agreed in writing and each step checked before the next one runs.
 
 \`\`\`
 [Inbound Email / Webhook] 
@@ -312,7 +312,7 @@ The blueprint runs the extraction pipeline in an isolated container on EU infras
 ### Agent 1: The Ingestion & PII Scrubber
 - Monitors a dedicated procurement inbox via TLS-encrypted IMAP webhook.
 - Computes SHA-256 hash of the attachment to prevent duplicate invoice processing.
-- Stores the raw PDF in an encrypted, single-tenant MinIO bucket in Frankfurt.
+- Stores the raw PDF in an encrypted, access-controlled bucket.
 
 ### Agent 2: The Structural OCR & Table Extraction Engine
 - Extracts text coordinates and tabular data using a hybrid local OCR engine.
@@ -357,7 +357,7 @@ When a discrepancy is detected (e.g., unexpected price increase or missing PO nu
 > **Vendor:** Nordic Logistics AB  
 > **Extracted Total:** €16,957.50 | **PO-78421 Total:** €16,500.00  
 > **Variance:** +€457.50 (+2.77% fuel surcharge)  
-> *[Approve & Sync to NetSuite]* &bull; *[Reject & Request Credit Note]* &bull; *[View Frankfurt PDF]*
+> *[Approve & Sync to NetSuite]* &bull; *[Reject & Request Credit Note]* &bull; *[View PDF]*
 
 Finance team members click a button inside Slack, and the agent carries out the action instantly.
 
@@ -431,7 +431,7 @@ Beyond financial compensation, human operations workflows suffer from structural
 2. **Context Switching & Fatigue:** Repetitive copy-pasting between spreadsheets, webhooks, and CRMs leads to a 4% to 8% human data-entry error rate, creating audit clean-up tasks downstream.
 3. **Onboarding Lag:** A new hire typically requires 60 to 90 days of onboarding and management oversight before reaching full operational velocity.
 
-A custom AI agent deployed on dedicated Frankfurt bare-metal:
+A custom AI agent in an example setup:
 - Operates **24 hours a day, 365 days a year**.
 - Responds to inbound events in **under 1.5 seconds**.
 - Maintains **sub-0.1% error rates** enforced by deterministic schema validation.
@@ -446,12 +446,12 @@ ClickRunClaw provides flat-rate packages tailored to company stage:
 ### 1. Starter Agent ($799 Setup + $149/mo)
 - Ideal for automating a single high-friction task (e.g. 24/7 web chat triage or lead qualification).
 - **Annual Investment:** $799 + ($149 × 12) = **$2,587**.
-- **Typical Return:** Reclaims 40+ hours per month ($1,800/mo in labor value). Payback achieved in **under 3 weeks**.
+- **Example estimate:** at 40 hours/month saved and $45/hour, that is $1,800/mo in labour value — payback on a $499 pilot in under 3 weeks. Your numbers will differ; the audit works them out from your inputs.
 
 ### 2. Growth Automation Fleet ($1,799 Setup + $299/mo)
 - End-to-end pipeline covering multi-channel triage, automated firmographic enrichment (Apollo/Clearbit), and bidirectional CRM sync.
 - **Annual Investment:** $1,799 + ($299 × 12) = **$5,387**.
-- **Typical Return:** Reclaims 120+ hours per month ($5,400/mo in labor value). Payback achieved in **under 18 days**.
+- **Example estimate:** at 120 hours/month saved and $45/hour, that is $5,400/mo in labour value. Your numbers will differ; the audit works them out from your inputs.
 
 ---
 

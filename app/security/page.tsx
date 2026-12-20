@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'EU security architecture | ClickRunClaw',
     description:
-      'Dedicated EU containers, encryption at rest and a documented handover for every build.',
+      'Isolated setups, encryption at rest and a documented handover for every build.',
     url: 'https://clickrunclaw.com/security',
   },
 };
