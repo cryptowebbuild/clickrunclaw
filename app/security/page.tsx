@@ -4,7 +4,7 @@ import SecurityContent from '@/app/components/SecurityContent';
 export const metadata: Metadata = {
   title: 'EU security architecture and data residency',
   description:
-    'The infrastructure behind every ClickRunClaw build: dedicated German and Finnish containers, encryption at rest, no model training on client data, and an auditable handover.',
+    'The infrastructure behind every ClickRunClaw build: hosting agreed in writing, encryption at rest, no model training on client data, and an auditable handover.',
   alternates: { canonical: '/security' },
   openGraph: {
     title: 'EU security architecture | ClickRunClaw',

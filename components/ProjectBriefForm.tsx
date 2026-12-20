@@ -252,7 +252,7 @@ export default function ProjectBriefForm({
               <span className="font-semibold text-emerald-400 flex items-center gap-1">
                 <ShieldCheck className="w-3.5 h-3.5" />
                 {submittedData.euResidencyOnly
-                  ? 'Active (Germany & Finland)'
+                  ? 'Agreed in writing'
                   : 'Standard'}
               </span>
             </div>

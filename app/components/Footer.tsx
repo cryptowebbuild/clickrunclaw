@@ -41,12 +41,12 @@ export default function Footer() {
               <span>ClickRunClaw</span>
             </Link>
             <p className="text-sm font-normal leading-relaxed text-zinc-400 max-w-xs">
-              AI automation studio founded by Shagar Ahmed. Enquiry-to-CRM automations and custom agents for European businesses, from a $499 pilot. Async delivery, EU infrastructure.
+              AI automation studio founded by Shagar Ahmed. Enquiry-to-CRM automations and custom agents for European businesses, from a $499 pilot. Async delivery, hosting agreed in writing.
             </p>
             <div className="flex items-center gap-2 text-xs font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1.5 rounded-full w-fit">
               <span className="sr-only">Status:</span>
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>EU Infrastructure Online &bull; Germany &amp; Finland</span>
+              <span>Async delivery &bull; hosting agreed in writing</span>
             </div>
           </div>
 

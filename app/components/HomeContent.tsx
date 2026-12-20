@@ -128,7 +128,7 @@ export default function LandingPage() {
             We build one enquiry-to-CRM automation for your business: instant first reply,
             qualification questions, every lead saved to your CRM or sheet, and you alerted
             immediately. Fixed $499 pilot, 50% upfront and 50% on delivery. Zero meetings,
-            zero calls, EU infrastructure, no model training on your data.
+            zero calls, hosting agreed in writing, no model training on your data.
           </p>
 
           {/* Primary CTAs */}
@@ -176,7 +176,7 @@ export default function LandingPage() {
               <div className="text-xs text-zinc-400 mt-1 font-medium">Async Protocol (0 Calls)</div>
             </div>
             <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10 text-center backdrop-blur-md">
-              <div className="text-3xl sm:text-4xl font-black font-space text-[#FF5A5F]">DE &amp; FI</div>
+              <div className="text-3xl sm:text-4xl font-black font-space text-[#FF5A5F]">EU</div>
               <div className="text-xs text-zinc-400 mt-1 font-medium">Hosting agreed in writing</div>
             </div>
           </div>
@@ -507,7 +507,7 @@ export default function LandingPage() {
                 <div className="text-xs font-mono text-emerald-400 font-bold">STEP 04 &bull; DAY 7</div>
                 <h3 className="text-lg font-bold font-space text-white">Turnkey EU Deployment</h3>
                 <p className="text-xs text-zinc-400 leading-relaxed">
-                  Production cutover on dedicated German containers with monitoring, docs, and 100% IP ownership.
+                  Production cutover with hosting agreed in writing, monitoring, docs, and 100% IP ownership.
                 </p>
               </div>
             </div>

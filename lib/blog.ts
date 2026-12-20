@@ -117,7 +117,7 @@ In an example setup like this, the arithmetic typically looks like:
 
 ## 6. How to Deploy Your Sovereign Agent Fleet in 7 Days {#how-to-migrate}
 
-Transitioning from insecure shared AI setups to dedicated EU infrastructure does not require months of internal engineering. Through our **100% Asynchronous Engineering Protocol**, we ship production-ready, fully compliant agents in 7 days:
+Transitioning from insecure shared AI setups to an isolated, written-agreement setup does not require months of internal engineering. Through our **100% Asynchronous Engineering Protocol**, we ship production-ready, fully compliant agents in 7 days:
 
 1. **Submit an 8-Minute Brief:** Detail your target workflow, API endpoints, and European data residency preference.
 2. **Review Your 24h Written Blueprint:** Receive a sequence diagram, security boundary spec, and fixed flat-rate USD quote, agreed in writing.
@@ -418,7 +418,7 @@ However, looking strictly at base salary ignores the substantial **fully-loaded 
 | **One-Time Setup & Deployment** | $5,000 - $12,000 (Recruiting & Agency) | **$1,799** (One-time flat fee) |
 | **Payroll Taxes & Social Benefits** | +22% to 35% ($12,000 - $25,000/yr) | $0 |
 | **Software Seat Licenses** | $3,500/yr (HubSpot, Slack, GSuite, Notion) | $0 (Uses service API keys) |
-| **Monthly Hosting & Maintenance** | $0 | **$299 / month** (Dedicated EU container) |
+| **Monthly Hosting & Maintenance** | $0 | **$299 / month** (hosting & maintenance) |
 | **Total 1st-Year Outlay** | **$75,500 - $115,500** | **$5,387** (Setup + 12 mo hosting) |
 
 ---

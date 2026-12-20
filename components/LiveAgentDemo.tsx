@@ -22,7 +22,7 @@ const INITIAL_MESSAGES: DemoMessage[] = [
   {
     role: 'assistant',
     content:
-      "Hello! I am ClickRunClaw's EU AI Automation Consultant. Ask me anything about our dedicated EU infrastructure (Germany & Finland), transparent USD pricing (a $499 pilot, then $799, $1,799, $3,499+ packages), or our 100% async delivery model (zero phone or video meetings). How can we automate your business workflow?",
+      "Hello! I am ClickRunClaw's EU AI Automation Consultant. Ask me anything about hosting (agreed in writing per client), transparent USD pricing (a $499 pilot, then $799, $1,799, $3,499+ packages), or our 100% async delivery model (zero phone or video meetings). How can we automate your business workflow?",
   },
 ]
 

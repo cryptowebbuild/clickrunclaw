@@ -45,7 +45,7 @@ export default function StaticHeader() {
     <>
       <div className="relative z-50 border-b border-white/10 bg-zinc-950 px-3 py-2 text-center text-[10px] font-semibold uppercase tracking-[0.14em] text-white sm:text-[11px]">
         <span className="mr-1.5 font-bold text-[#FF5A5F]">EU</span>
-        <span className="hidden sm:inline">Germany &amp; Finland infrastructure</span>
+        <span className="hidden sm:inline">Hosting agreed in writing</span>
         <span className="sm:hidden">Hosting agreed in writing</span>
         <span className="mx-2 text-zinc-600" aria-hidden="true">/</span>
         <span>Zero meetings</span>

@@ -244,7 +244,7 @@ export default function RoiCalculator({ onSelectTier, showCtaLink = true }: RoiC
               <span className="text-zinc-300">Recommended Architecture: </span>
               <strong className="text-white font-bold">{tierName}</strong>
               <div className="text-zinc-400 mt-0.5">
-                ${tierSetupCost.toLocaleString('en-US')} fixed setup + ${tierMonthlyCost}/mo dedicated EU hosting
+                ${tierSetupCost.toLocaleString('en-US')} fixed setup + ${tierMonthlyCost}/mo hosting & maintenance
               </div>
             </div>
           </div>
