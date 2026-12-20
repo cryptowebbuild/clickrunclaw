@@ -4,6 +4,8 @@
 
 ## What we do
 
+- **Enquiry-to-CRM pilot** ($499, 50% upfront / 50% on delivery): one enquiry workflow live in 7 days, credited toward a full package. Start here.
+
 - **Single workflow agent** ($799 setup, $149/month): one production agent for support or sales triage, one channel, CRM or sheet sync, live in seven days.
 - **Revenue pipeline** ($1,799 setup, $299/month): multi-step inbound pipeline with enrichment, scoring, routing, a conversion landing page and server-side tracking.
 - **Operations fleet** ($3,499+ setup, $599/month): multi-agent document extraction and reconciliation with ERP sync and human review gates.
@@ -17,7 +19,7 @@ Day 0: written brief. Day 1: architecture and fixed price. Day 4: staging sandbo
 - Home: https://clickrunclaw.com
 - Services: https://clickrunclaw.com/services
 - Pricing: https://clickrunclaw.com/pricing
-- Case studies: https://clickrunclaw.com/case-studies
+- Example workflows (labelled examples, not client results): https://clickrunclaw.com/case-studies
 - Process: https://clickrunclaw.com/how-it-works
 - Security and data residency: https://clickrunclaw.com/security
 - Engineering notes: https://clickrunclaw.com/blog

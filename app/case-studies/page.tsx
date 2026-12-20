@@ -95,7 +95,7 @@ const CASE_STUDIES = [
       { label: 'First Reply', value: 'Minutes', icon: Clock, note: 'Even outside working hours' },
       { label: 'We Measure', value: 'Reply time', icon: TrendingUp, note: 'And how many enquiries get qualified' },
       { label: 'Pilot Price', value: '$499', icon: DollarSign, note: '50% upfront, 50% on delivery' },
-      { label: 'Lead Saved', value: '100%', icon: ShieldCheck, note: 'Every enquiry lands in your CRM or sheet' },
+      { label: 'Enquiry Saved', value: 'Every one', icon: ShieldCheck, note: 'Each enquiry lands in your CRM or sheet' },
     ],
     architecture: [
       'Next.js High-Speed Webhook Ingest',

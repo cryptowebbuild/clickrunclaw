@@ -34,24 +34,22 @@ function loadAnalytics() {
  * the EU, where loading analytics before consent is not lawful.
  */
 export default function Analytics() {
-  const [choice, setChoice] = useState<'granted' | 'denied' | null>(null);
-  const [ready, setReady] = useState(false);
+  const [choice, setChoice] = useState<'granted' | 'denied' | null>(() => {
+    if (typeof window === 'undefined') return null;
+    try {
+      const stored = window.localStorage.getItem(STORAGE_KEY);
+      return stored === 'granted' || stored === 'denied' ? stored : null;
+    } catch {
+      return null;
+    }
+  });
+  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    let stored: string | null = null;
-    try {
-      stored = window.localStorage.getItem(STORAGE_KEY);
-    } catch {
-      stored = null;
-    }
-
-    if (stored === 'granted') {
-      setChoice('granted');
-      loadAnalytics();
-    } else if (stored === 'denied') {
-      setChoice('denied');
-    }
-    setReady(true);
+    setMounted(true);
+    if (choice === 'granted') loadAnalytics();
+    // Only on mount: a later choice loads analytics in decide().
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const decide = (value: 'granted' | 'denied') => {
@@ -64,7 +62,7 @@ export default function Analytics() {
     if (value === 'granted') loadAnalytics();
   };
 
-  if (!ready || choice !== null) return null;
+  if (!mounted || choice !== null) return null;
 
   return (
     <div

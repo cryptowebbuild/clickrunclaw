@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import HomeContent from './components/HomeContent';
 
 export const metadata: Metadata = {
-  title: 'ClickRunClaw | EU-First AI Automation Agency & Custom AI Agents',
+  title: 'ClickRunClaw | Enquiry-to-CRM Automation for EU Small Businesses',
   description:
     'Custom AI agents, workflow automations and sovereign AI pipelines for European businesses. Fixed price, 100% async delivery, dedicated EU infrastructure from a $499 pilot.',
   alternates: { canonical: '/' },

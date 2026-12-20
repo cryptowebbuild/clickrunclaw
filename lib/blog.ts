@@ -30,8 +30,8 @@ export const BLOG_POSTS: BlogPost[] = [
     publishedAt: '2026-11-10T09:00:00Z',
     updatedAt: '2026-11-14T14:30:00Z',
     author: {
-      name: 'Engineering Systems Team',
-      role: 'Sovereign AI Infrastructure Architects',
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
       avatar: '/mascot.webp',
     },
     keywords: [
@@ -135,8 +135,8 @@ Transitioning from insecure shared AI setups to dedicated EU infrastructure does
     publishedAt: '2026-11-12T10:30:00Z',
     updatedAt: '2026-11-14T16:00:00Z',
     author: {
-      name: 'Engineering Systems Team',
-      role: 'Sovereign AI Infrastructure Architects',
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
       avatar: '/mascot.webp',
     },
     keywords: [
@@ -207,7 +207,7 @@ You answer a concise technical questionnaire detailing your target manual workfl
 Within 24 hours of submission, we deliver a comprehensive written architecture specification:
 - End-to-end data sequence diagrams.
 - PII-scrubbing and error-handling guardrails.
-- Guaranteed fixed-rate USD pricing ($799 Starter / $1,799 Growth / $3,499 Enterprise).
+- Fixed-rate USD pricing agreed in writing ($499 pilot / $799 Starter / $1,799 Growth / $3,499+ Full AI Partner).
 - Binding 7-day deployment deadline.
 
 ### Milestone 3: Live Sandbox Preview (Day 4)
@@ -234,6 +234,7 @@ ClickRunClaw provides a **functional, interactive staging sandbox** on Day 4. Yo
 Hourly billing misaligns incentives: it rewards slow, inefficient developers and penalizes fast, experienced architects.
 
 ClickRunClaw offers **guaranteed flat-rate pricing**:
+- **Pilot ($499, 50% upfront / 50% on delivery):** one enquiry-to-CRM workflow, live in 7 days, credited toward a full package.
 - **Starter Agent ($799 setup + $149/mo):** Single-workflow automation, up to 2 API integrations, 7-day delivery.
 - **Growth Fleet ($1,799 setup + $299/mo):** Up to 3 interconnected agents, up to 6 APIs/CRMs, multilingual support, 7-10 day delivery.
 - **Enterprise Pipeline ($3,499+ setup + $599/mo):** Custom multi-agent swarms, isolated bare-metal servers, optional local Mistral EU models.
@@ -251,8 +252,8 @@ Zero surprise invoices. Zero hourly billing. You pay for delivered, working soft
     publishedAt: '2026-11-13T11:00:00Z',
     updatedAt: '2026-11-14T18:00:00Z',
     author: {
-      name: 'Engineering Systems Team',
-      role: 'Sovereign AI Infrastructure Architects',
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
       avatar: '/mascot.webp',
     },
     keywords: [
@@ -384,8 +385,8 @@ If the pilot numbers do not beat your current process, you do not pay the second
     publishedAt: '2026-11-14T08:00:00Z',
     updatedAt: '2026-11-15T09:00:00Z',
     author: {
-      name: 'Engineering Systems Team',
-      role: 'Sovereign AI Infrastructure Architects',
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
       avatar: '/mascot.webp',
     },
     keywords: [

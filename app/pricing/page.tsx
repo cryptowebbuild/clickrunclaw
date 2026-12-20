@@ -110,7 +110,7 @@ const TIERS = [
       'Unlimited API, Webhook, and ERP Integrations (SAP, NetSuite, Xero)',
       'Custom Isolated Bare-Metal EU Server (100% Single-Tenant)',
       'Optional Self-Hosted Sovereign LLM (Mistral / Llama on European GPU)',
-      '99.95% Uptime SLA & Dedicated Priority Engineering Response',
+      'Priority engineering response in writing',
       'Enterprise DPA, ISO 27001 Alignment & Security Architecture Audit',
       'Bi-Weekly Architecture Sync & Unlimited Async PR Revisions',
       '90 Days Dedicated Hands-On Support & Custom Backups',
@@ -127,7 +127,7 @@ const COMPARISON_COLUMNS = [
   { feature: 'Multilingual Processing', starter: 'English + 1 language', growth: '6 EU Languages', enterprise: 'Unlimited Worldwide' },
   { feature: 'PII Scrubbing & Guardrails', starter: 'Standard', growth: 'Advanced Multi-Layer', enterprise: 'Custom Air-Gapped' },
   { feature: 'Turnaround to Sandbox', starter: '7 Days', growth: '7-10 Days', enterprise: '14-21 Days' },
-  { feature: 'Included Maintenance & SLA', starter: '30 Days / 99.5%', growth: '60 Days / 99.9%', enterprise: '90 Days / 99.95%' },
+  { feature: 'Included Maintenance', starter: '30 Days', growth: '60 Days', enterprise: '90 Days' },
   { feature: 'Code & IP Ownership', starter: '100% Client Owned', growth: '100% Client Owned', enterprise: '100% Client Owned' },
 ];
 
@@ -148,7 +148,7 @@ export default function PricingPage() {
         <section className="max-w-7xl mx-auto px-6 text-center pt-8 pb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 text-[#FF5A5F] text-xs font-semibold uppercase tracking-wider mb-6">
             <Zap className="w-3.5 h-3.5" />
-            <span>Guaranteed Flat-Rate Pricing</span>
+            <span>Flat-Rate Pricing, Agreed in Writing</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-space text-white tracking-tight leading-[1.1] max-w-4xl mx-auto mb-6">
@@ -319,7 +319,7 @@ export default function PricingPage() {
             </p>
             <div className="flex flex-wrap items-center justify-center gap-6 pt-2 text-xs font-mono text-zinc-400">
               <span>✓ 50% Upfront / 50% Upon Sandbox Approval</span>
-              <span>✓ 30-Day Money-Back SLA Guarantee</span>
+              <span>✓ Success Criteria Agreed in Writing First</span>
               <span>✓ Cancel Monthly Hosting Anytime (Zero Lock-in)</span>
             </div>
           </div>

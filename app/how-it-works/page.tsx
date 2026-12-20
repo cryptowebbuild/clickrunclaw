@@ -52,11 +52,11 @@ const PROTOCOL_STEPS = [
     timeframe: 'Within 24 Hours',
     title: 'Architectural Blueprint & Fixed-Rate Proposal',
     summary:
-      'We turn your brief into a comprehensive technical specification with a guaranteed delivery date and flat-rate USD pricing.',
+      'We turn your brief into a written technical specification with a delivery date and flat-rate USD pricing agreed before work starts.',
     details: [
       'Data flow sequence diagram mapping trigger -> validation -> reasoning -> dispatch',
       'Security boundary assessment and PII-stripping guardrail architecture',
-      'Guaranteed flat-rate quote ($799 Starter / $1,799 Growth / $3,499 Enterprise)',
+      'Flat-rate quote in writing ($499 pilot / $799 Starter / $1,799 Growth / $3,499+ Full AI Partner)',
       'Firm delivery milestones with zero hidden hourly billing or surprise overages',
     ],
     deliverable: 'Interactive Written Spec & Binding Proposal',
@@ -104,7 +104,7 @@ const COMPARISON_ROWS = [
   },
   {
     feature: 'Pricing Model',
-    asyncWay: 'Guaranteed flat USD rate ($799 / $1,799). Zero hidden fees.',
+    asyncWay: 'Flat USD rate agreed in writing ($499 pilot first). Zero hidden fees.',
     traditionalWay: 'Open-ended hourly billing with scope creep.',
   },
   {
@@ -344,7 +344,7 @@ export default function HowItWorksPage() {
               Ready to Ship in 7 Days?
             </h3>
             <p className="text-sm text-zinc-400 max-w-md mx-auto leading-relaxed">
-              Fill out our guided intake form in 8 minutes. We will deliver a complete technical blueprint and guaranteed quote to your inbox within 24 hours.
+              Fill out our guided intake form in 8 minutes. We will deliver a complete technical blueprint and fixed quote to your inbox within 24 hours.
             </p>
             <div className="pt-2">
               <Link

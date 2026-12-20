@@ -51,7 +51,7 @@ const SERVICES = [
       'Automated Ticket Escalation & Slack/Discord Human-in-the-Loop Handover',
     ],
     techStack: ['LangGraph', 'TypeScript / Node 22', 'FastText NLU', 'Redis Cache', 'V8 Edge Runtime'],
-    sla: '<1.5s Response Time &bull; 99.9% Uptime &bull; GDPR Article 28 Compliant',
+    sla: 'Fast automated response &bull; GDPR Article 28 DPA available',
     idealFor: 'E-commerce brands, high-velocity SaaS companies, and B2B services losing leads to slow response times.',
     priceAnchor: 'From $499 Pilot / $799 Starter',
   },
@@ -227,7 +227,7 @@ export default function ServicesPage() {
                   {/* SLA */}
                   <div className="space-y-1">
                     <span className="text-[10px] font-mono uppercase tracking-wider text-zinc-400 block">
-                      SLA &amp; Compliance Guarantee
+                      Compliance &amp; Data Protection
                     </span>
                     <p
                       className="text-xs text-emerald-400 font-mono font-medium leading-relaxed"
@@ -292,7 +292,7 @@ export default function ServicesPage() {
                   Zero Model Training Retention
                 </h3>
                 <p className="text-xs text-zinc-400 leading-relaxed">
-                  Zero customer prompts or attachments are ever fed back into public LLM training sets. Guaranteed by binding DPA agreements.
+                  Zero customer prompts or attachments are ever fed back into public LLM training sets. Covered by a written DPA before any client data is processed.
                 </p>
               </div>
 

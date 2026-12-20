@@ -17,16 +17,15 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: 'ClickRunClaw | EU-First AI Automation Agency & Custom AI Agents',
+  title: 'ClickRunClaw | Enquiry-to-CRM Automation for EU Small Businesses',
   description: SITE.description,
   keywords: [
-    'AI automation agency',
-    'custom AI agents',
-    'EU AI automation',
-    'sovereign AI infrastructure',
-    'workflow automation',
-    'autonomous agents',
-    'GDPR compliant AI',
+    'enquiry automation',
+    'enquiry-to-CRM automation',
+    'AI automation for small businesses',
+    'EU workflow automation',
+    'lead response automation',
+    'GDPR compliant automation',
     'ClickRunClaw',
   ],
   authors: [{ name: SITE.founder, url: SITE.studioUrl }],
@@ -118,6 +117,14 @@ const organizationSchema = {
     '@type': 'OfferCatalog',
     name: 'AI Automation Packages',
     itemListElement: [
+      {
+        '@type': 'Offer',
+        name: 'Enquiry-to-CRM Automation Pilot',
+        price: '499',
+        priceCurrency: 'USD',
+        description:
+          'One enquiry-to-CRM workflow live in 7 days. 50% upfront, 50% on delivery, credited toward a full package.',
+      },
       {
         '@type': 'Offer',
         name: 'Starter Agent Package',

@@ -491,7 +491,7 @@ export default function LandingPage() {
                 <div className="text-xs font-mono text-[#FF5A5F] font-bold">STEP 02 &bull; 24 HOURS</div>
                 <h3 className="text-lg font-bold font-space text-white">Technical Blueprint</h3>
                 <p className="text-xs text-zinc-400 leading-relaxed">
-                  Receive an architectural specification, security review, and guaranteed fixed USD proposal.
+                  Receive an architectural specification, security review, and fixed USD proposal.
                 </p>
               </div>
 
@@ -746,7 +746,7 @@ export default function LandingPage() {
                       'Custom end-to-end multi-agent orchestration',
                       'Human-in-the-loop workflows & custom APIs',
                       'Optional Sovereign EU LLM routing (Mistral EU)',
-                      'Dedicated container cluster with 99.9% uptime SLA',
+                      'Dedicated container cluster with uptime monitoring',
                       'Continuous prompt tuning & weekly optimizations',
                       'Priority async SLA (<12 hr response window)',
                     ].map((feature, i) => (

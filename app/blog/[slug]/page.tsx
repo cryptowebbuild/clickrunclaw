@@ -443,13 +443,13 @@ export default async function BlogPostPage({
             <div className="my-10 p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-[#141824] to-[#0D1117] border border-[#FF5A5F]/40 space-y-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 text-[#FF5A5F] text-xs font-mono font-bold uppercase tracking-wider">
                 <ShieldCheck className="w-3.5 h-3.5" />
-                <span>7-Day Turnaround Guarantee</span>
+                <span>7-Day Pilot Delivery</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-black font-space text-white">
                 Need an identical sovereign agent deployed for your company?
               </h3>
               <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
-                Skip months of meetings. Fill out our 8-minute written spec form to receive a complete architecture sequence and guaranteed USD quote within 24 hours.
+                Skip months of meetings. Fill out our 8-minute written spec form to receive a complete architecture sequence and fixed USD quote within 24 hours.
               </p>
               <Link
                 href="/#contact"
