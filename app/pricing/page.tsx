@@ -49,6 +49,7 @@ const TIERS = [
       'Pilot fee credited toward a full package',
       '7-day delivery, 100% async, zero meetings',
       'You own the code and workflow on handover',
+      'Your users\' data will not leave Europe — European server setup',
     ],
     cta: 'Start the $499 Pilot',
     targetAudience: 'Any small business losing enquiries to slow replies.',

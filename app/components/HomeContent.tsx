@@ -596,6 +596,7 @@ export default function LandingPage() {
                 <div className="text-xs font-mono font-bold uppercase tracking-wider text-[#FF5A5F]">Start here</div>
                 <h3 className="text-2xl font-black font-space text-white">Automation Pilot — $499 fixed</h3>
                 <p className="text-sm text-zinc-400 max-w-xl">One enquiry-to-CRM workflow, live in 7 days. 50% upfront, 50% on delivery, success criteria agreed in writing first. Pilot fee credited toward any full package below.</p>
+                <p className="text-sm max-w-xl"><span className="font-bold text-emerald-400">Your users&rsquo; data will not leave Europe.</span> <span className="text-zinc-400">We set your automation up on a European server, so your customer data stays in Europe.</span></p>
               </div>
               <button type="button" onClick={() => handleSelectTier('pilot')} className="shrink-0 px-8 py-4 rounded-full bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-sm transition-all cursor-pointer">Select the $499 Pilot</button>
             </div>

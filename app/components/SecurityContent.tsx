@@ -63,9 +63,9 @@ export default function SecurityPage() {
             <div className="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center mb-6 text-emerald-400">
               <Server className="w-7 h-7" />
             </div>
-            <h3 className="text-xl font-bold font-space mb-3 text-white">Hosting Agreed in Writing</h3>
+            <h3 className="text-xl font-bold font-space mb-3 text-white">European Server Setup</h3>
             <p className="text-zinc-400 text-sm leading-relaxed font-normal">
-              Hosting is agreed in writing per client, with access controls and backups matched to the needs of the workflow.
+              We set your automation up on a European server, so your customer data stays in Europe — with access controls and backups matched to the needs of the workflow.
             </p>
           </motion.div>
 
@@ -144,16 +144,16 @@ export default function SecurityPage() {
                 <Key className="w-6 h-6" />
               </div>
               <div>
-                <h2 className="text-2xl font-bold font-space text-white">Optional European LLM Routing</h2>
-                <p className="text-xs text-teal-400 font-medium">Keep Inferences Strictly Inside European Borders</p>
+                <h2 className="text-2xl font-bold font-space text-white">Your Users&rsquo; Data Will Not Leave Europe</h2>
+                <p className="text-xs text-teal-400 font-medium">EU-Only Setup, Agreed in Writing Before We Start</p>
               </div>
             </div>
             <div className="text-zinc-300 leading-relaxed space-y-4 text-sm font-normal">
               <p>
-                For organizations with strict European regulatory mandates, provider and hosting choices are agreed in writing before work starts, so the setup matches your requirements.
+                We set your automation up on a European server, so your customer data stays in Europe. The automation itself and its data storage run in Europe — that is the setup commitment for every client, not an optional extra.
               </p>
               <p>
-                This ensures that data processing remains 100% within the European Economic Area (EEA), eliminating international data transfer liability.
+                Any third-party services the workflow touches (for example an AI model provider, email, or your CRM) are disclosed to you in writing before work starts, so you know exactly which subprocessors are involved and can approve them first. A data processing agreement (DPA) is available on request.
               </p>
             </div>
           </motion.div>
