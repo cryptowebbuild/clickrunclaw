@@ -22,13 +22,13 @@ const INITIAL_MESSAGES: DemoMessage[] = [
   {
     role: 'assistant',
     content:
-      "Hello! I am ClickRunClaw's EU AI Automation Consultant. Ask me anything about our dedicated EU infrastructure (Germany & Finland), transparent USD packages ($799, $1,799, $3,499+), or our 100% async delivery model (zero phone or video meetings). How can we automate your business workflow?",
+      "Hello! I am ClickRunClaw's EU AI Automation Consultant. Ask me anything about our dedicated EU infrastructure (Germany & Finland), transparent USD pricing (a $499 pilot, then $799, $1,799, $3,499+ packages), or our 100% async delivery model (zero phone or video meetings). How can we automate your business workflow?",
   },
 ]
 
 const QUICK_PROMPTS = [
   'How do you keep data in the EU?',
-  'Compare $799 vs $1,799 plans',
+  'What does the $499 pilot include?',
   'Do we need any video calls?',
 ]
 
@@ -111,7 +111,7 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
         {
           role: 'assistant',
           content:
-            'We encountered a temporary network delay. ClickRunClaw builds and deploys production AI agents on dedicated EU infrastructure in Germany (Frankfurt) and Finland (Helsinki). Packages start at $799 setup ($149/mo) for Starter, $1,799 setup ($299/mo) for Growth, and $3,499+ ($599/mo) for Full AI Partner with 100% async delivery (zero meetings). You can also email support@clickrunclaw.com.',
+            'We encountered a temporary network delay. ClickRunClaw builds and deploys production AI agents on dedicated EU infrastructure in Germany (Frankfurt) and Finland (Helsinki). Start with a $499 pilot (50% upfront, 50% on delivery). Packages then start at $799 setup ($149/mo) for Starter, $1,799 setup ($299/mo) for Growth, and $3,499+ ($599/mo) for Full AI Partner with 100% async delivery (zero meetings). You can also email support@clickrunclaw.com.',
         },
       ])
     } finally {
@@ -302,7 +302,7 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
               onClick={() => onSelectTier('starter')}
               className="text-xs px-2.5 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-zinc-300 hover:text-white border border-white/10 hover:border-[#FF5A5F]/40 transition-all flex items-center gap-1 cursor-pointer"
             >
-              <span>Starter ($799)</span>
+              <span>Pilot ($499)</span>
               <ArrowRight className="w-3 h-3 text-[#FF5A5F]" />
             </button>
             <button

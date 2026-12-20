@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/pricing' },
   title: 'Fixed-price AI agents | ClickRunClaw',
   description:
-    'Three fixed-price packages: $799, $1,799 and $3,499+. Dedicated EU infrastructure, a monthly run fee and no hourly billing. Model your return first.',
+    'Start with a $499 automation pilot (50% upfront, 50% on delivery), then fixed-price packages at $799, $1,799 and $3,499+. EU infrastructure, no hourly billing.',
   openGraph: {
     title: 'Fixed-price AI agents | ClickRunClaw',
     description:
@@ -32,6 +32,27 @@ export const metadata: Metadata = {
 };
 
 const TIERS = [
+  {
+    id: 'pilot',
+    name: 'Automation Pilot',
+    badge: 'Start Here',
+    setupPrice: '$499',
+    monthlyPrice: '$0',
+    popular: true,
+    description:
+      'One enquiry-to-CRM workflow, live in 7 days: instant first reply, qualification questions, lead saved to your CRM or sheet, instant owner alert. Success criteria agreed in writing before we start.',
+    features: [
+      '1 enquiry-to-CRM automation workflow',
+      'Instant first reply + qualification questions',
+      'CRM or Google Sheets sync + owner alert',
+      '50% upfront, 50% only on delivery',
+      'Pilot fee credited toward a full package',
+      '7-day delivery, 100% async, zero meetings',
+      'You own the code and workflow on handover',
+    ],
+    cta: 'Start the $499 Pilot',
+    targetAudience: 'Any small business losing enquiries to slow replies.',
+  },
   {
     id: 'starter',
     name: 'Starter Agent',
@@ -59,7 +80,7 @@ const TIERS = [
     badge: 'Most Popular',
     setupPrice: '$1,799',
     monthlyPrice: '$299',
-    popular: true,
+    popular: false,
     description:
       'Our flagship multi-agent architecture for end-to-end operational automation across sales, customer support, and CRM enrichment.',
     features: [
@@ -136,7 +157,7 @@ export default function PricingPage() {
           </h1>
 
           <p className="text-lg text-zinc-400 max-w-2xl mx-auto font-normal leading-relaxed mb-10">
-            No ambiguous hourly rates. No scope creep. You pay a single flat setup fee for engineering and delivery in 7 days, plus transparent dedicated EU container hosting.
+            Start with the $499 pilot — half now, half on delivery. No hourly rates, no scope creep, and the pilot fee is credited toward a full package.
           </p>
         </section>
 
@@ -144,7 +165,7 @@ export default function PricingPage() {
         {/* 3-TIER PRICING GRID                                         */}
         {/* ============================================================ */}
         <section className="max-w-7xl mx-auto px-6 mb-24">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8 items-stretch">
             {TIERS.map((tier) => (
               <div
                 key={tier.id}

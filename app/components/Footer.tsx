@@ -49,7 +49,7 @@ export default function Footer() {
               <span>ClickRunClaw</span>
             </Link>
             <p className="text-sm font-normal leading-relaxed text-zinc-400 max-w-xs">
-              EU-First AI automation agency building production custom agents, workflow integrations, and sovereign AI pipelines. Dedicated European infrastructure from $799.
+              AI automation studio founded by Shagar Ahmed. Enquiry-to-CRM automations and custom agents for European businesses, from a $499 pilot. Async delivery, EU infrastructure.
             </p>
             <div className="flex items-center gap-2 text-xs font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1.5 rounded-full w-fit">
               <span className="sr-only">Status:</span>
@@ -63,7 +63,7 @@ export default function Footer() {
             <h2 className="text-white font-bold font-space text-sm uppercase tracking-wider">Solutions &amp; Intel</h2>
             <ul className="space-y-3 text-sm">
               <li><Link href="/services" className="hover:text-[#FF5A5F] transition-colors">Services Hub &amp; Architectures</Link></li>
-              <li><Link href="/case-studies" className="hover:text-[#FF5A5F] transition-colors">Client Case Studies &amp; ROI</Link></li>
+              <li><Link href="/case-studies" className="hover:text-[#FF5A5F] transition-colors">Example Workflows</Link></li>
               <li><Link href="/blog" className="hover:text-[#FF5A5F] transition-colors">Engineering Blog &amp; Intel</Link></li>
               <li><Link href="/#demo" className="hover:text-[#FF5A5F] transition-colors">Live Interactive Demo</Link></li>
               <li><Link href="/pricing" className="hover:text-[#FF5A5F] transition-colors">Pricing &amp; ROI Calculator</Link></li>

@@ -25,7 +25,7 @@ const CATEGORIES = [
   'All',
   'EU Sovereignty',
   'Workflow Automation',
-  'Case Study',
+  'Example Workflow',
   'ROI & Finance',
 ] as const;
 
@@ -70,7 +70,7 @@ export default function BlogIndexPage() {
           </h1>
 
           <p className="text-base sm:text-lg text-zinc-400 max-w-2xl mx-auto font-normal leading-relaxed mb-10">
-            Rigorous benchmarks, compliance blueprints, and empirical case studies on deploying single-tenant AI agents on European bare-metal infrastructure.
+            Practical blueprints on GDPR, automation ROI math, and deploying AI agents on European infrastructure — example workflows are labelled as examples, not client results.
           </p>
 
           {/* Search & Filter Bar */}
@@ -81,7 +81,7 @@ export default function BlogIndexPage() {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search technical blueprints, GDPR compliance, ROI math, or case studies..."
+                placeholder="Search technical blueprints, GDPR compliance, ROI math, or example workflows..."
                 className="w-full bg-[#111318] border border-white/10 rounded-2xl pl-11 pr-4 py-3.5 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-[#FF5A5F] focus:ring-1 focus:ring-[#FF5A5F] transition-all"
               />
             </div>

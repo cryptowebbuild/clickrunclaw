@@ -46,10 +46,10 @@ const RoiCalculator = dynamic(() => import('@/components/RoiCalculator'), {
 import { BLOG_POSTS } from '@/lib/blog'
 
 export default function LandingPage() {
-  const [selectedTier, setSelectedTier] = useState<PackageTier>('growth')
+  const [selectedTier, setSelectedTier] = useState<PackageTier>('pilot')
 
   const handleSelectTier = (
-    tier: 'starter' | 'growth' | 'enterprise' | 'custom'
+    tier: 'pilot' | 'starter' | 'growth' | 'enterprise' | 'custom'
   ) => {
     setSelectedTier(tier)
     const contactEl = document.getElementById('contact')
@@ -100,7 +100,7 @@ export default function LandingPage() {
             className="mb-5 inline-flex max-w-full items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3.5 py-2 text-[11px] leading-snug text-zinc-300 font-semibold tracking-wide backdrop-blur-sm shadow-sm sm:px-4 sm:text-xs rise rise-1"
           >
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            <span>Dedicated EU hardware &bull; Zero meetings</span>
+            <span>$499 pilot &bull; Live in 7 days &bull; Zero meetings</span>
             <span className="hidden sm:inline">&bull; 100% async delivery</span>
           </div>
 
@@ -111,10 +111,10 @@ export default function LandingPage() {
            
             className="text-[2rem] leading-[1.08] sm:text-5xl md:text-7xl font-black tracking-tight font-space text-white max-w-5xl mb-6 rise rise-2"
           >
-            Sovereign AI Automation Fleets
+            Stop Losing Enquiries to Slow Replies
             <span className="hidden sm:inline"> &mdash; </span>
             <span className="block text-[#FF5A5F] sm:inline">
-              Shipped &amp; Managed in 7 Days
+              Automated in 7 Days for $499
             </span>
           </h1>
 
@@ -125,9 +125,10 @@ export default function LandingPage() {
            
             className="text-base md:text-xl text-zinc-400 mb-8 max-w-3xl font-normal leading-relaxed rise rise-3"
           >
-            Custom sales triage, invoice reconciliation and CRM pipelines, running on
-            dedicated European bare-metal. Zero meetings, zero calls, and no model training
-            on your data.
+            We build one enquiry-to-CRM automation for your business: instant first reply,
+            qualification questions, every lead saved to your CRM or sheet, and you alerted
+            immediately. Fixed $499 pilot, 50% upfront and 50% on delivery. Zero meetings,
+            zero calls, EU infrastructure, no model training on your data.
           </p>
 
           {/* Primary CTAs */}
@@ -142,7 +143,7 @@ export default function LandingPage() {
               className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-base transition-all shadow-[0_4px_25px_rgba(255,90,95,0.4)] hover:scale-[1.02] active:scale-[0.98]"
             >
               <Sparkles className="w-4 h-4" />
-              <span>Deploy Custom Agent</span>
+              <span>Start the $499 Pilot</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
 
@@ -167,8 +168,8 @@ export default function LandingPage() {
               <div className="text-xs text-zinc-400 mt-1 font-medium">Turnaround to Live Prod</div>
             </div>
             <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10 text-center backdrop-blur-md">
-              <div className="text-3xl sm:text-4xl font-black font-space text-emerald-400">84%</div>
-              <div className="text-xs text-zinc-400 mt-1 font-medium">Average Time Reclaimed</div>
+              <div className="text-3xl sm:text-4xl font-black font-space text-emerald-400">$499</div>
+              <div className="text-xs text-zinc-400 mt-1 font-medium">Fixed Pilot, 50/50 Payment</div>
             </div>
             <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10 text-center backdrop-blur-md">
               <div className="text-3xl sm:text-4xl font-black font-space text-white">100%</div>
@@ -191,7 +192,7 @@ export default function LandingPage() {
         </section>
 
         {/* ============================================================ */}
-        {/* 3. FEATURED CLIENT CASE STUDIES & ROI                         */}
+        {/* 3. FEATURED EXAMPLE WORKFLOWS                         */}
         {/* ============================================================ */}
         <section className="py-24 px-4 border-t border-white/5 bg-[#090A0F]">
           <div className="max-w-7xl mx-auto">
@@ -199,13 +200,15 @@ export default function LandingPage() {
               <div className="space-y-3 max-w-2xl">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 text-[#FF5A5F] text-xs font-mono font-bold uppercase tracking-wider">
                   <BarChart3 className="w-3.5 h-3.5" />
-                  <span>Empirical Client Proof</span>
+                  <span>Example Workflows</span>
                 </div>
                 <h2 className="text-3xl md:text-5xl font-black tracking-tight font-space text-white">
-                  Real European Workflows. Verified ROI.
+                  What We Build. Honestly Labelled.
                 </h2>
                 <p className="text-zinc-400 text-sm md:text-base leading-relaxed">
-                  Explore how enterprise teams in Frankfurt, Stockholm, and Amsterdam slashed operational bottlenecks with sovereign AI agents.
+                  These are example workflow blueprints we can build for you — not client
+                  results. Your pilot is measured against success criteria we agree in writing
+                  before you pay the second half.
                 </p>
               </div>
 
@@ -213,7 +216,7 @@ export default function LandingPage() {
                 href="/case-studies"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-bold text-white uppercase tracking-wider transition-colors shrink-0 group"
               >
-                <span>Read All Case Studies</span>
+                <span>See Example Workflows</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -224,17 +227,18 @@ export default function LandingPage() {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <span className="text-xl">🇩🇪</span>
-                    <span className="text-xs font-mono text-zinc-500 uppercase tracking-wider">Frankfurt &bull; FinTech</span>
+                    <span className="text-xs font-mono text-zinc-500 uppercase tracking-wider">Example &bull; Invoice Automation</span>
                   </div>
                   <h3 className="text-xl font-bold font-space text-white">
-                    Automated 1,400+ Monthly Invoices with 99.4% Match Accuracy
+                    Invoice Extraction Without Manual Re-Typing
                   </h3>
                   <p className="text-xs text-zinc-400 leading-relaxed">
-                    Replaced 28 weekly manual verification hours with an isolated LangGraph parser on Frankfurt bare-metal containers.
+                    Inbound invoice PDFs are read, checked against your rules, and queued for
+                    human approval before anything is paid.
                   </p>
                   <div className="p-3 rounded-xl bg-white/[0.02] border border-white/5 flex items-center justify-between text-xs font-mono">
-                    <span className="text-zinc-400">Net Operational Savings:</span>
-                    <span className="text-emerald-400 font-bold font-space text-sm">€4,200/mo</span>
+                    <span className="text-zinc-400">Pilot scope:</span>
+                    <span className="text-emerald-400 font-bold font-space text-sm">1 workflow, 7 days</span>
                   </div>
                 </div>
                 <Link
@@ -251,17 +255,18 @@ export default function LandingPage() {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <span className="text-xl">🇸🇪</span>
-                    <span className="text-xs font-mono text-zinc-500 uppercase tracking-wider">Stockholm &bull; Retail</span>
+                    <span className="text-xs font-mono text-zinc-500 uppercase tracking-wider">Example &bull; E-Commerce Support</span>
                   </div>
                   <h3 className="text-xl font-bold font-space text-white">
-                    1.4s First Response &amp; 72% Autonomous Resolution Rate
+                    Instant Answers to “Where Is My Order?”
                   </h3>
                   <p className="text-xs text-zinc-400 leading-relaxed">
-                    24/7 multilingual Zendesk &amp; Shopify agent providing automated order tracking and DHL return labels across 4 languages.
+                    Order-tracking and return questions answered automatically from your store
+                    data, with anything unusual handed to a human with full context.
                   </p>
                   <div className="p-3 rounded-xl bg-white/[0.02] border border-white/5 flex items-center justify-between text-xs font-mono">
-                    <span className="text-zinc-400">Customer CSAT Lift:</span>
-                    <span className="text-emerald-400 font-bold font-space text-sm">4.9 / 5.0</span>
+                    <span className="text-zinc-400">Pilot scope:</span>
+                    <span className="text-emerald-400 font-bold font-space text-sm">1 workflow, 7 days</span>
                   </div>
                 </div>
                 <Link
@@ -278,17 +283,18 @@ export default function LandingPage() {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <span className="text-xl">🇳🇱</span>
-                    <span className="text-xs font-mono text-zinc-500 uppercase tracking-wider">Amsterdam &bull; SaaS</span>
+                    <span className="text-xs font-mono text-zinc-500 uppercase tracking-wider">Example &bull; Speed-to-Lead</span>
                   </div>
                   <h3 className="text-xl font-bold font-space text-white">
-                    Cut Speed-to-Lead from 6.5 Hours to 90 Seconds ($180k+ Pipeline)
+                    Every Enquiry Answered in Minutes, Not Hours
                   </h3>
                   <p className="text-xs text-zinc-400 leading-relaxed">
-                    Instant inbound domain enrichment and dynamic sandbox demo generation converting cold prospects around the clock.
+                    A new enquiry gets an instant reply, is qualified with your questions,
+                    saved to your CRM, and you are alerted — even outside working hours.
                   </p>
                   <div className="p-3 rounded-xl bg-white/[0.02] border border-white/5 flex items-center justify-between text-xs font-mono">
-                    <span className="text-zinc-400">Demo Conversion Lift:</span>
-                    <span className="text-emerald-400 font-bold font-space text-sm">+38% Win Rate</span>
+                    <span className="text-zinc-400">Pilot scope:</span>
+                    <span className="text-emerald-400 font-bold font-space text-sm">$499 fixed, 50/50</span>
                   </div>
                 </div>
                 <Link
@@ -315,10 +321,11 @@ export default function LandingPage() {
                   <span>Core Engineering Pillars</span>
                 </div>
                 <h2 className="text-3xl md:text-5xl font-black tracking-tight font-space text-white">
-                  Deterministic AI Systems Built for Production
+                  One Workflow First. Then Scale What Works.
                 </h2>
                 <p className="text-zinc-400 text-base leading-relaxed">
-                  We replace fragile no-code toys with enterprise-grade LangGraph state machines, Fastify edge microservices, and dedicated EU containers.
+                  Start with the single workflow that leaks the most time or leads. We build
+                  it, you test it in a sandbox, and only then decide on a bigger package.
                 </p>
               </div>
 
@@ -342,13 +349,13 @@ export default function LandingPage() {
                     24/7 Sales &amp; Customer Triage
                   </h3>
                   <p className="text-sm text-zinc-400 leading-relaxed">
-                    Multi-lingual conversational agents integrated with HubSpot, Salesforce, Zendesk, and Shopify. Qualify leads and resolve tickets in 1.5 seconds.
+                    Multi-lingual conversational agents integrated with HubSpot, Salesforce, Zendesk, and Shopify. Qualify leads and answer routine questions instantly, day and night.
                   </p>
                   <ul className="space-y-2.5 pt-2">
                     {[
                       'Bidirectional CRM synchronization',
-                      'Strict zero-hallucination guardrails',
-                      'Native fluency in 6 EU languages',
+                      'Guardrails so the agent only uses your approved answers',
+                      'English first, more EU languages on request',
                       'Human-in-the-loop escalation triggers',
                     ].map((feature, i) => (
                       <li key={i} className="flex items-center gap-3 text-xs text-zinc-300">
@@ -419,7 +426,7 @@ export default function LandingPage() {
                   </p>
                   <ul className="space-y-2.5 pt-2">
                     {[
-                      '99.4% precision table & invoice extraction',
+                      'Invoice and document extraction with human approval',
                       'Isolated Hetzner bare-metal EU servers',
                       'ERP sync (SAP, NetSuite, Xero, QuickBooks)',
                       'Optional local sovereign LLM (Mistral EU)',
@@ -578,8 +585,19 @@ export default function LandingPage() {
                 Predictable USD Pricing. Zero Hidden Fees.
               </h2>
               <p className="text-zinc-400 text-base md:text-lg leading-relaxed">
-                Flat setup pricing plus a modest monthly hosting and maintenance retainer. No surprise hourly overages, no per-message gouging, and 100% async delivery.
+                Start with the $499 pilot: one workflow, live in 7 days, 50% upfront and 50%
+                on delivery, credited toward a full package. Then flat setup pricing plus a
+                modest monthly hosting retainer. No hourly billing, 100% async delivery.
               </p>
+            </div>
+
+            <div className="mb-10 rounded-3xl border-2 border-[#FF5A5F] bg-[#FF5A5F]/5 p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+              <div className="space-y-2 text-center md:text-left">
+                <div className="text-xs font-mono font-bold uppercase tracking-wider text-[#FF5A5F]">Start here</div>
+                <h3 className="text-2xl font-black font-space text-white">Automation Pilot — $499 fixed</h3>
+                <p className="text-sm text-zinc-400 max-w-xl">One enquiry-to-CRM workflow, live in 7 days. 50% upfront, 50% on delivery, success criteria agreed in writing first. Pilot fee credited toward any full package below.</p>
+              </div>
+              <button type="button" onClick={() => handleSelectTier('pilot')} className="shrink-0 px-8 py-4 rounded-full bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-sm transition-all cursor-pointer">Select the $499 Pilot</button>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
@@ -779,7 +797,7 @@ export default function LandingPage() {
                   Sovereign AI Research &amp; Field Guides
                 </h2>
                 <p className="text-zinc-400 text-base leading-relaxed">
-                  Technical deep-dives on GDPR Article 28 compliance, 100% async development velocity, and empirical FinTech automation case studies.
+                  Practical guides on GDPR, automation ROI math, and example workflows — labelled as examples, not client results.
                 </p>
               </div>
 
@@ -904,10 +922,13 @@ export default function LandingPage() {
                 <span>Start Your Implementation</span>
               </div>
               <h2 className="text-3xl md:text-5xl font-black tracking-tight font-space text-white">
-                Submit Your Project Brief
+                Start With a Free Written Audit
               </h2>
               <p className="text-zinc-400 text-base md:text-lg leading-relaxed max-w-2xl mx-auto">
-                Zero meetings, zero sales calls. Share your automation goals below, and we will send a tailored written architecture and live sandbox preview within 24 hours.
+                Zero meetings, zero sales calls. Tell us where enquiries or repetitive work
+                pile up, and we will reply in writing within 24 hours with one specific
+                automation we would build for you — free audit first, $499 pilot only if it
+                makes sense.
               </p>
             </div>
 

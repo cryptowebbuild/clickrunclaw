@@ -73,7 +73,7 @@ export default function RoiCalculator({ onSelectTier, showCtaLink = true }: RoiC
             Calculate Your Automation Yield
           </h3>
           <p className="text-sm text-zinc-400 mt-1">
-            Adjust your team parameters to see verified hours recovered and net financial return.
+            Adjust your team parameters to estimate the hours and money a workflow could save. This is an estimate from your inputs, not a guarantee.
           </p>
         </div>
 
@@ -174,7 +174,7 @@ export default function RoiCalculator({ onSelectTier, showCtaLink = true }: RoiC
           <div className="p-4 rounded-2xl bg-white/[0.02] border border-white/5 flex items-start gap-3 text-xs text-zinc-400">
             <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
             <p className="leading-relaxed">
-              Based on empirical client benchmarks: Custom sovereign agents autonomously handle ~75% of routine triage, invoice validation, and CRM pipeline actions with zero latency.
+              Assumption used here: automation handles about 75% of the routine work you enter above. Your pilot measures the real number on your own workflow before you commit to a bigger package.
             </p>
           </div>
         </div>

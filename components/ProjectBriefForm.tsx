@@ -10,7 +10,7 @@ import {
   Lock,
 } from 'lucide-react'
 
-export type PackageTier = 'starter' | 'growth' | 'enterprise' | 'custom'
+export type PackageTier = 'pilot' | 'starter' | 'growth' | 'enterprise' | 'custom'
 
 export interface ProjectBriefFormProps {
   selectedTier: PackageTier
@@ -27,6 +27,13 @@ interface TierOption {
 
 const TIER_OPTIONS: TierOption[] = [
   {
+    id: 'pilot',
+    name: 'Automation Pilot',
+    price: '$499 fixed pilot',
+    subtext: '1 enquiry-to-CRM workflow, live in 7 days, 50% upfront / 50% on delivery',
+    popular: true,
+  },
+  {
     id: 'starter',
     name: 'Starter Automation',
     price: '$799 + $149/mo',
@@ -37,7 +44,6 @@ const TIER_OPTIONS: TierOption[] = [
     name: 'Growth Funnel',
     price: '$1,799 + $299/mo',
     subtext: 'Multi-step AI pipeline + CRM & landing page',
-    popular: true,
   },
   {
     id: 'enterprise',

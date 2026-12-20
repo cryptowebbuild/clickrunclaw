@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'ClickRunClaw | EU-First AI Automation Agency',
     description:
-      'Custom AI agents and sovereign workflow automations for European businesses. Fixed price, 100% async delivery, dedicated EU infrastructure from $799.',
+      'Custom AI agents and sovereign workflow automations for European businesses. Fixed price, 100% async delivery, dedicated EU infrastructure from a $499 pilot.',
     url: SITE.url,
     siteName: SITE.name,
     locale: 'en_GB',
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'ClickRunClaw | EU-First AI Automation Agency',
     description:
-      'Custom AI agents and sovereign workflow automations. Fixed price, 100% async delivery, dedicated EU infrastructure from $799.',
+      'Custom AI agents and sovereign workflow automations. Fixed price, 100% async delivery, dedicated EU infrastructure from a $499 pilot.',
     images: ['/og.png'],
     site: '@clickrunclaw',
     creator: '@clickrunclaw',
@@ -102,7 +102,7 @@ const organizationSchema = {
   email: SITE.email,
   founder: { '@type': 'Person', name: SITE.founder },
   parentOrganization: { '@type': 'Organization', name: SITE.studio, url: SITE.studioUrl },
-  priceRange: '$799 - $3,499+',
+  priceRange: '$499 - $3,499+',
   currenciesAccepted: 'USD',
   paymentAccepted: 'Credit card, wire transfer',
   areaServed: ['European Union', 'United Kingdom', 'Switzerland', 'Norway'],

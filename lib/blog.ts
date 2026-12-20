@@ -2,7 +2,7 @@ export interface BlogPost {
   slug: string;
   title: string;
   excerpt: string;
-  category: 'EU Sovereignty' | 'Workflow Automation' | 'Case Study' | 'ROI & Finance';
+  category: 'EU Sovereignty' | 'Workflow Automation' | 'Example Workflow' | 'ROI & Finance';
   readTime: string;
   publishedAt: string;
   updatedAt: string;
@@ -243,10 +243,10 @@ Zero surprise invoices. Zero hourly billing. You pay for delivered, working soft
   },
   {
     slug: 'how-to-automate-invoice-reconciliation-ai-agent-case-study',
-    title: 'How We Built a 99.4% Accurate Invoice Reconciliation Agent on Frankfurt Bare-Metal (Technical Case Study)',
+    title: 'Invoice Reconciliation Automation Blueprint: Extraction With Human Approval (Example Workflow)',
     excerpt:
-      'A Frankfurt B2B FinTech spent 28 hours weekly manually validating 1,400+ multi-currency invoices. Discover the LangGraph multi-agent architecture that cut review time by 84% and saved €4,200 monthly.',
-    category: 'Case Study',
+      'An example blueprint, not a client case study: how an invoice automation reads PDFs, checks VAT and totals against your rules, and queues every payment for human approval.',
+    category: 'Example Workflow',
     readTime: '9 min read',
     publishedAt: '2026-11-13T11:00:00Z',
     updatedAt: '2026-11-14T18:00:00Z',
@@ -265,39 +265,39 @@ Zero surprise invoices. Zero hourly billing. You pay for delivered, working soft
       'Hetzner bare metal accounting bot',
     ],
     tableOfContents: [
-      { id: 'the-client-problem', title: '1. The Client Bottleneck: 1,400 Monthly Cross-Border Invoices' },
+      { id: 'the-client-problem', title: '1. The Example Problem: Manual Cross-Border Invoices' },
       { id: 'why-ocr-alone-fails', title: '2. Why Generic OCR and Off-the-Shelf AI Failed' },
       { id: 'the-multi-agent-pipeline', title: '3. The Sovereign Multi-Agent LangGraph Architecture' },
       { id: 'pydantic-validation-schema', title: '4. Deterministic Validation & German VAT Verification' },
       { id: 'human-in-the-loop-gate', title: '5. Slack Interactive Human-in-the-Loop Gate' },
-      { id: 'the-empirical-roi', title: '6. The Empirical ROI: 84% Hours Reclaimed & €4,200/mo Savings' },
+      { id: 'the-empirical-roi', title: '6. What We Measure in Your Pilot' },
     ],
     content: `
-## 1. The Client Bottleneck: 1,400 Monthly Cross-Border Invoices {#the-client-problem}
+## 1. The Example Problem: Manual Cross-Border Invoices {#the-client-problem}
 
-Our client, a high-growth B2B payments and trade financing scale-up based in **Frankfurt am Main, Germany**, faced a major operational bottleneck:
+This is an example blueprint, not a client case study. Picture a finance team with a common bottleneck:
 
-- **1,400+ monthly vendor invoices and expense receipts** arriving via email across 6 European currencies (EUR, GBP, CHF, SEK, DKK, USD).
-- **28 hours per week** spent by senior accounting associates manually opening PDF attachments, keying invoice line items into NetSuite, and matching them against banking disbursements.
-- **Frequent VAT Discrepancies:** Cross-border reverse-charge rules and varying EU VAT rates caused reconciliation delays, resulting in delayed vendor payouts and audit friction.
+- **Hundreds of vendor invoices and expense receipts** arriving via email, sometimes across several European currencies.
+- **Hours every week** spent opening PDF attachments, keying line items into an accounting tool, and matching them against bank payments.
+- **Frequent VAT discrepancies:** cross-border reverse-charge rules and varying EU VAT rates cause delays and audit friction.
 
-Under strict German federal banking regulations (**BaFin**) and GDPR, the client could not transmit sensitive invoice PDFs containing customer names, tax IDs, and bank account numbers to public shared cloud AI services.
+Under GDPR, sensitive invoice PDFs containing names, tax IDs, and bank account numbers should not be sent to tools that train on customer data or route it outside agreed regions.
 
 ---
 
 ## 2. Why Generic OCR and Off-the-Shelf AI Failed {#why-ocr-alone-fails}
 
-Before contacting ClickRunClaw, the client tested generic document capture software and off-the-shelf Zapier/Make automations:
+Generic document capture software and off-the-shelf Zapier/Make automations usually hit three walls:
 
 1. **Table Structure Hallucinations:** When invoices contained multi-page itemized tables with discounts or shipping lines, standard LLM prompts regularly hallucinated missing rows or swapped subtotal with VAT.
-2. **Third-Country Compliance Rejection:** The client's legal counsel rejected any tool routing raw financial documents through US-hosted data pipelines.
+2. **Third-Country Compliance Rejection:** Compliance teams often reject tools routing raw financial documents through pipelines outside agreed regions.
 3. **No Two-Way Matching Logic:** Off-the-shelf tools simply dumped text into a spreadsheet; they could not autonomously query banking APIs or purchase order databases to verify whether an invoice had already been paid.
 
 ---
 
 ## 3. The Sovereign Multi-Agent LangGraph Architecture {#the-multi-agent-pipeline}
 
-ClickRunClaw architected and deployed a single-tenant multi-agent state machine running inside dedicated Docker containers on **Hetzner Frankfurt bare-metal servers**.
+The blueprint runs the extraction pipeline in an isolated container on EU infrastructure (Frankfurt or Helsinki), with each step checked before the next one runs.
 
 \`\`\`
 [Inbound Email / Webhook] 
@@ -362,16 +362,16 @@ Finance team members click a button inside Slack, and the agent carries out the 
 
 ---
 
-## 6. The Empirical ROI: 84% Hours Reclaimed & €4,200/mo Savings {#the-empirical-roi}
+## 6. What We Measure in Your Pilot {#the-empirical-roi}
 
-The system went from initial written brief to live production deployment in **8 business days**.
+We do not publish invented savings. In a $499 pilot we measure your real numbers instead:
 
-### Verified Empirical Results:
-- **84% reduction** in manual verification hours (from 28 hrs/week to under 4.5 hrs/week).
-- **3.2 seconds** average processing speed per multi-page invoice.
-- **99.4% extraction accuracy** across 14,000+ line items processed to date.
-- **€4,200 net monthly operational savings** after accounting for all hosting and maintenance retainers.
-- **100% BaFin and GDPR compliance** with zero data leaving the Federal Republic of Germany.
+- **Extraction accuracy** on your actual invoices, field by field.
+- **Minutes saved per invoice** compared with your current manual process.
+- **Exception rate:** how often a human has to step in, and why.
+- **Safety:** every payment still needs human approval — the automation prepares, a person decides.
+
+If the pilot numbers do not beat your current process, you do not pay the second half.
 `,
   },
   {

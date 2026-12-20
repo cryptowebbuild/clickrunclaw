@@ -53,7 +53,7 @@ const SERVICES = [
     techStack: ['LangGraph', 'TypeScript / Node 22', 'FastText NLU', 'Redis Cache', 'V8 Edge Runtime'],
     sla: '<1.5s Response Time &bull; 99.9% Uptime &bull; GDPR Article 28 Compliant',
     idealFor: 'E-commerce brands, high-velocity SaaS companies, and B2B services losing leads to slow response times.',
-    priceAnchor: 'From $799 Starter / $1,799 Growth',
+    priceAnchor: 'From $499 Pilot / $799 Starter',
   },
   {
     id: 'enrichment-pipelines',
@@ -87,7 +87,7 @@ const SERVICES = [
       'Encrypted Storage in Isolated European S3-Compatible Buckets',
     ],
     techStack: ['Python 3.12 Document Engines', 'LangGraph Multi-Agent', 'Hetzner Frankfurt Bare-Metal', 'Encrypted MinIO'],
-    sla: '99.4% Extraction Accuracy &bull; 100% Isolated Dedicated German Hardware',
+    sla: 'Human approval before payment &bull; EU-hosted infrastructure',
     idealFor: 'Finance operations, logistics providers, procurement teams, and cross-border European enterprises.',
     priceAnchor: 'Custom Scope / $3,499+ Enterprise',
   },

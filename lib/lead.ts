@@ -1,4 +1,4 @@
-export type PackageTier = 'starter' | 'growth' | 'enterprise' | 'custom'
+export type PackageTier = 'pilot' | 'starter' | 'growth' | 'enterprise' | 'custom'
 
 export type LeadInput = {
   name: string
@@ -14,6 +14,11 @@ export const TIER_CONFIG: Record<
   PackageTier,
   { name: string; pricing: string; description: string }
 > = {
+  pilot: {
+    name: 'Automation Pilot',
+    pricing: '$499 fixed pilot (50% upfront, 50% on delivery)',
+    description: 'One enquiry-to-CRM workflow live in 7 days; pilot fee credited toward a full package',
+  },
   starter: {
     name: 'Starter Automation',
     pricing: '$799 setup + $149/mo',
@@ -37,6 +42,7 @@ export const TIER_CONFIG: Record<
 }
 
 const VALID_TIERS: ReadonlySet<string> = new Set<PackageTier>([
+  'pilot',
   'starter',
   'growth',
   'enterprise',
@@ -126,7 +132,7 @@ export function validateLeadInput(
   if (typeof record.packageTier !== 'string' || !VALID_TIERS.has(record.packageTier)) {
     return {
       ok: false,
-      error: 'Invalid package tier. Allowed options: starter, growth, enterprise, custom',
+      error: 'Invalid package tier. Allowed options: pilot, starter, growth, enterprise, custom',
     }
   }
   const packageTier = record.packageTier as PackageTier

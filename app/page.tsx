@@ -4,12 +4,12 @@ import HomeContent from './components/HomeContent';
 export const metadata: Metadata = {
   title: 'ClickRunClaw | EU-First AI Automation Agency & Custom AI Agents',
   description:
-    'Custom AI agents, workflow automations and sovereign AI pipelines for European businesses. Fixed price, 100% async delivery, dedicated EU infrastructure from $799.',
+    'Custom AI agents, workflow automations and sovereign AI pipelines for European businesses. Fixed price, 100% async delivery, dedicated EU infrastructure from a $499 pilot.',
   alternates: { canonical: '/' },
   openGraph: {
     title: 'ClickRunClaw | EU-First AI Automation Agency',
     description:
-      'Custom AI agents and sovereign workflow automations for European businesses. Fixed price, 100% async delivery, dedicated EU hardware from $799.',
+      'Custom AI agents and sovereign workflow automations for European businesses. Fixed price, 100% async delivery, dedicated EU hardware from a $499 pilot.',
     url: 'https://clickrunclaw.com',
     images: [
       {

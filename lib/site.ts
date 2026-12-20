@@ -8,11 +8,11 @@ export const SITE = {
   legalName: 'ClickRunClaw',
   url: 'https://clickrunclaw.com',
   email: 'support@clickrunclaw.com',
-  founder: 'Sagor Ahamed',
+  founder: 'Shagar Ahmed',
   studio: 'CryptoWebBuild',
   studioUrl: 'https://cryptowebbuild.com',
   description:
-    'ClickRunClaw builds custom AI agents and workflow automations for European businesses: dedicated EU infrastructure, fixed pricing, async delivery and full code ownership.',
+    'ClickRunClaw builds enquiry-to-CRM automations and custom AI agents for European businesses: $499 pilot, fixed pricing, async delivery, EU infrastructure and full code ownership.',
   regions: ['Frankfurt, Germany', 'Helsinki, Finland'],
   social: {
     x: 'https://x.com/clickrunclaw',

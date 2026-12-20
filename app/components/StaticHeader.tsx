@@ -8,7 +8,7 @@ import { Menu, X, Sparkles } from 'lucide-react';
 
 const NAV_LINKS = [
   { label: 'Services', href: '/services' },
-  { label: 'Case Studies', href: '/case-studies' },
+  { label: 'Example Workflows', href: '/case-studies' },
   { label: 'How It Works', href: '/how-it-works' },
   { label: 'Pricing', href: '/pricing' },
   { label: 'Blog', href: '/blog' },
