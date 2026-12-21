@@ -21,6 +21,102 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'website-enquiry-follow-up-automation-small-business',
+    title: 'Website Enquiry Follow-Up Automation: How Small Businesses Stop Losing Leads After Hours',
+    excerpt:
+      'Most website enquiries arrive when nobody is watching the inbox. Here is a practical website enquiry follow-up automation checklist for EU small businesses: instant acknowledgement, one CRM record, owner alerts, timed follow-up, and clear human handover rules.',
+    category: 'Workflow Automation',
+    readTime: '6 min read',
+    publishedAt: '2026-12-21T09:00:00Z',
+    updatedAt: '2026-12-21T09:00:00Z',
+    author: {
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
+      avatar: '/mascot.webp',
+    },
+    keywords: [
+      'website enquiry follow-up automation',
+      'enquiry automation small business',
+      'lead follow-up automation',
+      'enquiry to CRM automation',
+      'after hours lead response',
+      'EU small business automation',
+    ],
+    tableOfContents: [
+      { id: 'why-enquiries-go-cold', title: '1. Why Website Enquiries Go Cold' },
+      { id: 'the-five-minute-checklist', title: '2. The Five-Minute Follow-Up Checklist' },
+      { id: 'example-cost-calculation', title: '3. What Manual Handling Costs: An Example Calculation' },
+      { id: 'automate-vs-human', title: '4. What to Automate and What Stays Human' },
+      { id: 'gdpr-and-eu-hosting', title: '5. GDPR and Keeping Data in Europe' },
+      { id: 'start-with-an-audit', title: '6. Start With a Free Written Audit' },
+    ],
+    content: `
+## 1. Why Website Enquiries Go Cold {#why-enquiries-go-cold}
+
+A website enquiry rarely arrives at a convenient moment. It comes at 21:40 while the owner is at dinner, on a Sunday morning, or in the middle of the busiest hour of the working day. In many small businesses, that enquiry lands in a shared inbox and waits. Nobody has done anything wrong — there is simply no system whose job is to answer first and keep track.
+
+That waiting is where leads quietly disappear. The customer has usually contacted two or three businesses, not one. The first useful reply sets the conversation; the reply that arrives the next afternoon often finds the job already booked elsewhere. This is not a marketing problem. The enquiry already arrived. It is a follow-up problem, and follow-up problems are exactly what automation is good at.
+
+Website enquiry follow-up automation does not mean a chatbot pretending to be your team. It means the mechanical parts — acknowledging, recording, alerting, reminding — happen instantly and every time, so your people spend their time on the conversation itself instead of on inbox archaeology.
+
+---
+
+## 2. The Five-Minute Follow-Up Checklist {#the-five-minute-checklist}
+
+A reliable enquiry workflow has five moving parts. None of them needs a large platform.
+
+**1. Instant acknowledgement.** Within a minute of the form being submitted, the customer receives a short, honest reply: thank you, we have your enquiry, here is what happens next and roughly when. It should not promise a price or a time slot you have not confirmed. It simply proves a human business is on the other side.
+
+**2. Two or three qualification questions.** If the form did not collect them, the acknowledgement can ask for the details you always need anyway: location, preferred date, size of the job. Every answer you collect automatically is one less round of email ping-pong later.
+
+**3. One record in one place.** Every enquiry becomes a single record in your CRM — or, for very small teams, a structured sheet — with name, contact details, service requested, and status. No more copying from inbox to notebook to spreadsheet, and no enquiry living only in one person's memory.
+
+**4. Owner alert.** The right person gets notified immediately, by email, Slack, or Telegram, with the key details attached. Urgent categories — emergencies, same-day requests — can use a louder alert than routine ones.
+
+**5. Timed follow-up and handover rules.** If the customer has not replied within an agreed window, say 24 hours, one polite follow-up goes out automatically. If they still do not reply, the record is marked cold and the automation stops. And the moment a conversation needs judgement — a complaint, a refund, a complex quote — it hands over to a person and the automation steps back.
+
+You can see this exact sequence working in our [live demo](/demo), which is an example workflow, honestly labelled as a demo rather than a client result.
+
+---
+
+## 3. What Manual Handling Costs: An Example Calculation {#example-cost-calculation}
+
+Here is an example calculation, labelled as an example — substitute your own numbers. Suppose a business receives 40 website enquiries a month, and each one takes about 10 minutes of manual handling across reading, copying details, replying, and remembering to follow up. That is roughly 6.7 hours a month. At an example staff cost of €30 an hour, that is about €200 a month spent on mechanical handling alone, before any actual selling happens.
+
+The bigger cost is usually invisible: the enquiries that never got a reply at all, or got one too late. You cannot put an exact number on those without measuring, which is why a sensible first step is to count, for two weeks, how many enquiries arrive outside office hours and how long the first reply actually takes. That small measurement tells you whether automation will pay for itself in your business, instead of relying on anyone's marketing statistics — including ours.
+
+---
+
+## 4. What to Automate and What Stays Human {#automate-vs-human}
+
+Good automation draws a clear line. Automate acknowledgement, data capture, routing, reminders, and status tracking. These are repetitive, time-sensitive, and easy to verify.
+
+Keep human judgement where it belongs: final pricing, promises about availability, complaints, refunds, and anything sensitive or unusual. An automated message should never invent a price, confirm a booking you cannot honour, or argue with an unhappy customer. Set explicit handover rules — certain words, categories, or a second unanswered follow-up — so a person always takes over at the right moment.
+
+This split is also what makes the system trustworthy for customers. They get speed where speed matters and a person where judgement matters. Our [async engineering protocol](/blog/the-100-percent-async-ai-engineering-protocol) explains how we design and test these boundaries in writing before anything goes live.
+
+---
+
+## 5. GDPR and Keeping Data in Europe {#gdpr-and-eu-hosting}
+
+Enquiry data is personal data: names, email addresses, phone numbers, sometimes addresses and health or property details. For EU and UK businesses, how that data is stored and processed is not a technical footnote — customers and regulators both care.
+
+Practical steps: collect only the fields you genuinely need, state the purpose on the form, limit who can see the records, and make follow-up emails easy to opt out of. Just as important, know where the system itself runs. Many generic tools quietly process European customer data on servers outside Europe, through chains of sub-processors nobody has listed.
+
+Our position is simple: **your users' data will not leave Europe.** We set your automation up on a European server, so enquiry and customer data stays in Europe, and the sub-processors involved are disclosed in writing before work starts. If data residency matters to your customers — and for clinics, trades, schools, and agencies it increasingly does — this is a selling point, not just a compliance detail.
+
+---
+
+## 6. Start With a Free Written Audit {#start-with-an-audit}
+
+You do not need to rebuild everything at once. Start by mapping one journey: what happens today, step by step, from the moment a form is submitted to the moment a job is booked or lost. The leaks are usually obvious once they are written down — no acknowledgement, no single record, no follow-up, no owner.
+
+That is what our free written audit does. Send us your website and we will reply in writing with where enquiries stall and what we would automate first. No call needed. If you want it built, the [enquiry-to-CRM pilot](/pricing) is a fixed $499: live within 7 days, 50% upfront and 50% only on delivery, credited toward a full package if you continue.
+
+Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) or use the brief form on our homepage, and tell us where your enquiries currently wait. We will show you, in writing, how to stop losing them after hours.
+`,
+  },
+  {
     slug: 'why-european-enterprises-choose-sovereign-ai-agents',
     title: 'Why European Enterprises Are Migrating from US Shared LLM Clouds to Sovereign Isolated Hosting Agents',
     excerpt:
