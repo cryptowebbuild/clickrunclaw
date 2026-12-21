@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/site';
 import Link from 'next/link';
 import {
   FileText,
@@ -19,18 +20,11 @@ import {
 import StaticHeader from '@/app/components/StaticHeader';
 import Footer from '@/app/components/Footer';
 
-export const metadata: Metadata = {
-  alternates: { canonical: '/how-it-works' },
-  title: 'The seven-day build | ClickRunClaw',
-  description:
-    'Brief on day zero, architecture on day one, sandbox on day four, production on day seven. Every decision in writing, no discovery calls.',
-  openGraph: {
-    title: 'The seven-day build | ClickRunClaw',
-    description:
-      'Explore our radical 4-step async delivery framework: 8-min brief, 24h technical blueprint, day 4 sandbox preview, and day 7 turnkey EU deployment.',
-    url: 'https://clickrunclaw.com/how-it-works',
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  title: "The seven-day build | ClickRunClaw",
+  description: "Brief on day zero, architecture on day one, sandbox on day four, production on day seven. Every decision in writing, no discovery calls.",
+  path: "/how-it-works",
+});
 
 const PROTOCOL_STEPS = [
   {
@@ -69,9 +63,9 @@ const PROTOCOL_STEPS = [
       'Before a single byte touches your production CRM or database, you stress-test the agent in an isolated staging environment.',
     details: [
       'Interactive webview preview loaded with synthetic test records & real edge cases',
-      'Test multi-turn prompt behavior, fallback scenarios, and sub-2-second latency',
+      'Test multi-turn prompt behavior, fallback scenarios, and response speed',
       'Submit written adjustments and fine-tuning feedback via our async portal',
-      'Continuous automated regression tests to verify zero hallucinations',
+      'Continuous automated regression tests against your approved answers',
     ],
     deliverable: 'Private Live Sandbox URL with mock production data',
   },
@@ -147,6 +141,16 @@ const FAQS = [
   },
 ];
 
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: FAQS.map((faq) => ({
+    '@type': 'Question',
+    name: faq.q,
+    acceptedAnswer: { '@type': 'Answer', text: faq.a },
+  })),
+};
+
 export default function HowItWorksPage() {
   return (
     <div className="min-h-screen bg-[#090A0F] text-zinc-100 selection:bg-[#FF5A5F]/30 selection:text-white font-sans relative overflow-x-hidden">
@@ -156,12 +160,13 @@ export default function HowItWorksPage() {
       </div>
 
       <StaticHeader />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <main id="main" className="relative z-10 pt-16 pb-24">
         {/* ============================================================ */}
         {/* HERO SECTION                                                */}
         {/* ============================================================ */}
-        <section className="max-w-7xl mx-auto px-6 text-center pt-8 pb-16">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 text-center pt-8 pb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 text-[#FF5A5F] text-xs font-semibold uppercase tracking-wider mb-6">
             <Clock className="w-3.5 h-3.5" />
             <span>The Asynchronous Engineering Protocol</span>
@@ -195,7 +200,7 @@ export default function HowItWorksPage() {
         {/* ============================================================ */}
         {/* 4-STEP PROTOCOL SECTION                                      */}
         {/* ============================================================ */}
-        <section className="max-w-6xl mx-auto px-6 space-y-8">
+        <section className="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
           <div className="text-center max-w-xl mx-auto mb-12">
             <h2 className="text-2xl sm:text-4xl font-black font-space text-white tracking-tight">
               The 4-Step Turnkey Deployment Flow
@@ -209,7 +214,7 @@ export default function HowItWorksPage() {
             {PROTOCOL_STEPS.map((ps) => (
               <div
                 key={ps.step}
-                className="bg-gradient-to-b from-[#0D1117] to-[#090A0F] border border-white/10 rounded-3xl p-8 sm:p-10 shadow-2xl relative overflow-hidden backdrop-blur-xl flex flex-col justify-between"
+                className="bg-gradient-to-b from-[#0D1117] to-[#090A0F] border border-white/10 rounded-3xl p-5 sm:p-8 sm:p-10 shadow-2xl relative overflow-hidden backdrop-blur-xl flex flex-col justify-between"
               >
                 {/* Step Watermark */}
                 <span className="absolute top-4 right-6 text-7xl font-black font-space text-white/[0.03] select-none pointer-events-none">
@@ -242,7 +247,7 @@ export default function HowItWorksPage() {
                 </div>
 
                 <div className="mt-8 pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono relative z-10">
-                  <span className="text-zinc-500 uppercase tracking-wider">Output:</span>
+                  <span className="text-zinc-400 uppercase tracking-wider">Output:</span>
                   <span className="text-zinc-200 font-semibold text-right max-w-xs truncate">
                     {ps.deliverable}
                   </span>
@@ -255,8 +260,8 @@ export default function HowItWorksPage() {
         {/* ============================================================ */}
         {/* ASYNC VS TRADITIONAL COMPARISON TABLE                       */}
         {/* ============================================================ */}
-        <section className="max-w-6xl mx-auto px-6 pt-24">
-          <div className="bg-gradient-to-b from-[#0D1117] to-[#090A0F] border border-white/10 rounded-3xl p-8 sm:p-12 shadow-2xl overflow-hidden backdrop-blur-xl">
+        <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-24">
+          <div className="bg-gradient-to-b from-[#0D1117] to-[#090A0F] border border-white/10 rounded-3xl p-5 sm:p-8 lg:p-12 shadow-2xl overflow-hidden backdrop-blur-xl">
             <div className="text-center max-w-2xl mx-auto mb-12">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-zinc-400 uppercase tracking-wider mb-3">
                 <span>Direct Comparison</span>
@@ -270,12 +275,12 @@ export default function HowItWorksPage() {
             </div>
 
             <div className="overflow-x-auto">
-              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+              <table className="w-full min-w-[560px] text-left border-collapse text-xs sm:text-sm">
                 <thead>
                   <tr className="border-b border-white/10 text-zinc-400 font-mono uppercase tracking-wider text-[11px]">
                     <th className="py-4 px-4 font-semibold">Dimension</th>
                     <th className="py-4 px-4 font-bold text-[#FF5A5F]">ClickRunClaw Async Protocol</th>
-                    <th className="py-4 px-4 font-semibold text-zinc-500">Traditional Agency / Dev Shop</th>
+                    <th className="py-4 px-4 font-semibold text-zinc-400">Traditional Agency / Dev Shop</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-white/5">
@@ -290,7 +295,7 @@ export default function HowItWorksPage() {
                           <span>{row.asyncWay}</span>
                         </div>
                       </td>
-                      <td className="py-4 px-4 text-zinc-500">
+                      <td className="py-4 px-4 text-zinc-400">
                         <div className="flex items-start gap-2">
                           <XCircle className="w-4 h-4 text-rose-500/80 shrink-0 mt-0.5" />
                           <span>{row.traditionalWay}</span>
@@ -307,7 +312,7 @@ export default function HowItWorksPage() {
         {/* ============================================================ */}
         {/* FREQUENTLY ASKED QUESTIONS                                  */}
         {/* ============================================================ */}
-        <section className="max-w-4xl mx-auto px-6 pt-24 space-y-8">
+        <section className="max-w-4xl mx-auto px-4 sm:px-6 pt-24 space-y-8">
           <div className="text-center max-w-xl mx-auto mb-10">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-zinc-400 uppercase tracking-wider mb-2">
               <HelpCircle className="w-3.5 h-3.5 text-[#FF5A5F]" />
@@ -338,7 +343,7 @@ export default function HowItWorksPage() {
         {/* ============================================================ */}
         {/* BOTTOM CTA                                                  */}
         {/* ============================================================ */}
-        <section className="max-w-4xl mx-auto px-6 pt-20 text-center">
+        <section className="max-w-4xl mx-auto px-4 sm:px-6 pt-20 text-center">
           <div className="p-10 rounded-3xl bg-gradient-to-b from-[#0D1117] to-[#090A0F] border border-white/10 space-y-6 shadow-2xl">
             <h3 className="text-2xl sm:text-4xl font-black font-space text-white tracking-tight">
               Ready to Ship in 7 Days?
@@ -349,7 +354,7 @@ export default function HowItWorksPage() {
             <div className="pt-2">
               <Link
                 href="/#contact"
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-sm uppercase tracking-wider transition-all shadow-xl shadow-[#FF5A5F]/20 hover:scale-105"
+                className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#D9363E] hover:bg-[#C22E35] text-white font-bold text-sm uppercase tracking-wider transition-all shadow-xl shadow-[#FF5A5F]/20 hover:scale-105"
               >
                 <Sparkles className="w-4 h-4" />
                 <span>Submit 8-Minute Project Brief</span>

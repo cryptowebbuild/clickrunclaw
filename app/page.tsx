@@ -1,51 +1,38 @@
 import type { Metadata } from 'next';
 import HomeContent from './components/HomeContent';
+import { getBlogPostMeta } from '@/lib/blog';
+import { pageMetadata } from '@/lib/site';
 
-export const metadata: Metadata = {
-  title: 'ClickRunClaw | Enquiry-to-CRM Automation for EU Small Businesses',
-  description:
-    'Custom AI agents, workflow automations and enquiry-to-CRM automations for European businesses. Fixed price, 100% async delivery, hosting agreed in writing, from a $499 pilot.',
-  alternates: { canonical: '/' },
-  openGraph: {
-    title: 'ClickRunClaw | EU-First AI Automation Agency',
-    description:
-      'Custom AI agents and enquiry-to-CRM automations for European businesses. Fixed price, 100% async delivery, hosting agreed in writing, from a $499 pilot.',
-    url: 'https://clickrunclaw.com',
-    images: [
-      {
-        url: '/og.png',
-        width: 1200,
-        height: 630,
-        alt: 'ClickRunClaw, EU-first AI automation agency',
-      },
-    ],
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  title: "ClickRunClaw | Enquiry-to-CRM Automation for EU Small Businesses",
+  description: "\"Your users' data will not leave Europe.\" Enquiry-to-CRM automation for EU small businesses: $499 pilot live in 7 days, free written audit first, no calls.",
+  path: '/',
+});
 
 const faqs = [
   {
     q: 'Where is customer and workflow data hosted?',
-    a: 'Hosting and data residency are agreed in writing before we start, based on what your workflow needs. Client data is kept isolated and is never used to train foundation models.',
+    a: "Your users' data will not leave Europe. We set your automation up on a European server, with hosting and data residency agreed in writing before we start. Your business data is kept isolated and is never used to train foundation models.",
   },
   {
-    q: 'Why is delivery 100% async with no phone or video meetings?',
-    a: 'A structured written brief captures the workflow, the integrations and the logic rules more precisely than a call, and it leaves a record both sides can check. Within 24 to 48 hours you receive a written architecture and a sandbox preview you can test in the browser.',
+    q: 'Why 100% async delivery with zero phone or video meetings?',
+    a: 'Meetings waste hours of valuable executive time and slow down engineering velocity. Our structured written brief captures your exact workflow specifications, integrations, and logic rules. Within 24-48 hours, you receive a concrete written architecture and an interactive sandbox preview you can test directly in your browser. Fast, precise, and respectful of your schedule.',
   },
   {
     q: 'How does the 7-day launch timeline work?',
-    a: 'Day 1: brief review and written architecture confirmed. Days 2 to 4: build, integrations and prompt tuning. Days 5 and 6: staging sandbox, your review, edge-case fixes. Day 7: production deployment with hosting agreed in writing and monitoring enabled.',
+    a: 'Day 1: We review your submitted brief and confirm the written architecture. Days 2-4: We build the custom agent, configure integrations (CRMs, webhooks, databases), and tune system prompts. Days 5-6: We deliver a live sandbox preview for your review and refine edge cases. Day 7: We deploy to production with hosting agreed in writing and monitoring enabled.',
   },
   {
-    q: 'Who owns the code, workflows and prompts?',
-    a: 'You do, entirely. All custom code, workflows, prompt templates and integration scripts are yours on handover, with repository access and a complete export. There is no vendor lock-in.',
+    q: 'Who owns the code, workflows, and prompts?',
+    a: 'You do — 100%. All custom code, n8n workflows, prompt templates, and integration scripts belong entirely to your company. There is zero vendor lock-in. If you ever decide to self-host or manage the systems internally, we provide a complete export.',
   },
   {
     q: 'What does the monthly retainer cover?',
-    a: 'Hosting agreed in writing, automated backups, security patching, monitoring and alerts, third-party API maintenance and prompt adjustments when a model changes. New workflows are quoted separately.',
+    a: 'The monthly retainer covers hosting agreed in writing, automated backups, security patching, monitoring and alerts, third-party API connection maintenance, and ongoing prompt adjustments to ensure your agents perform reliably.',
   },
   {
-    q: 'Which third-party tools can you integrate?',
-    a: 'Any tool with an API or webhook: HubSpot, Pipedrive, Salesforce, Zendesk, Shopify, PostgreSQL, Google Sheets, Airtable, Slack, Telegram, WhatsApp Business, Resend, Zoho and custom REST backends.',
+    q: 'What third-party tools and databases can you integrate?',
+    a: 'We integrate with virtually any modern tool with an API or webhook interface: HubSpot, Pipedrive, Salesforce, PostgreSQL, Google Sheets, Airtable, Telegram, Slack, WhatsApp Business API, Resend, Zoho, and custom REST backends.',
   },
 ];
 
@@ -68,21 +55,29 @@ const serviceSchema = {
   offers: [
     {
       '@type': 'Offer',
-      name: 'Starter Automation',
+      name: 'Enquiry-to-CRM Automation Pilot',
+      price: '499',
+      priceCurrency: 'USD',
+      description:
+        'One enquiry-to-CRM workflow live in 7 days, 50% upfront and 50% on delivery, credited toward a full package. Your users data will not leave Europe.',
+    },
+    {
+      '@type': 'Offer',
+      name: 'Starter Agent',
       price: '799',
       priceCurrency: 'USD',
       description: 'One production AI agent for support or sales triage, live in seven days.',
     },
     {
       '@type': 'Offer',
-      name: 'Growth Funnel',
+      name: 'Growth Automation Fleet',
       price: '1799',
       priceCurrency: 'USD',
       description: 'Multi-step inbound pipeline with CRM sync and server-side conversion tracking.',
     },
     {
       '@type': 'Offer',
-      name: 'Full AI Partner',
+      name: 'Full AI Partner Pipeline',
       price: '3499',
       priceCurrency: 'USD',
       description: 'Multi-agent document extraction and reconciliation with human review gates.',
@@ -97,7 +92,7 @@ export default function Page() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify([faqSchema, serviceSchema]) }}
       />
-      <HomeContent />
+      <HomeContent latestPosts={getBlogPostMeta().slice(0, 3)} />
     </>
   );
 }

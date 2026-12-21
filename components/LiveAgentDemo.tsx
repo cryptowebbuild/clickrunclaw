@@ -15,7 +15,7 @@ import {
 import type { DemoMessage } from '@/lib/demo-agent'
 
 export interface LiveAgentDemoProps {
-  onSelectTier?: (tier: 'starter' | 'growth' | 'enterprise') => void
+  onSelectTier?: (tier: 'pilot' | 'starter' | 'growth' | 'enterprise') => void
 }
 
 const INITIAL_MESSAGES: DemoMessage[] = [
@@ -148,22 +148,22 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
                 EU AI Agent Live Sandbox
               </h3>
               <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-medium bg-[#FF5A5F]/15 text-[#FF5A5F] border border-[#FF5A5F]/30">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#FF5A5F] animate-pulse" />
+                <span className="w-1.5 h-1.5 rounded-full bg-[#D9363E] animate-pulse" />
                 EU Sandbox Live
               </span>
             </div>
             <p className="text-xs text-zinc-400 flex items-center gap-2 mt-0.5">
               <span className="inline-flex items-center gap-1">
-                <Server className="w-3 h-3 text-zinc-500" />
+                <Server className="w-3 h-3 text-zinc-400" />
                 EU small businesses
               </span>
               <span>•</span>
               <span className="inline-flex items-center gap-1">
-                <Lock className="w-3 h-3 text-zinc-500" />
+                <Lock className="w-3 h-3 text-zinc-400" />
                 Zero Client Training
               </span>
               <span>•</span>
-              <span className="text-zinc-500">100% Async</span>
+              <span className="text-zinc-400">100% Async</span>
             </p>
           </div>
         </div>
@@ -184,7 +184,8 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
             type="button"
             onClick={handleReset}
             title="Reset Conversation"
-            className="p-2 text-zinc-400 hover:text-white rounded-lg hover:bg-white/5 transition-colors"
+            aria-label="Reset conversation"
+            className="flex h-11 w-11 items-center justify-center text-zinc-400 hover:text-white rounded-lg hover:bg-white/5 transition-colors"
           >
             <RotateCcw className="w-4 h-4" />
           </button>
@@ -193,7 +194,7 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
 
       {/* Quick Prompts Bar */}
       <div className="px-4 py-2.5 bg-[#0e1015] border-b border-white/5 flex flex-wrap items-center gap-2">
-        <span className="text-[11px] uppercase tracking-wider text-zinc-500 font-medium flex items-center gap-1">
+        <span className="text-[11px] uppercase tracking-wider text-zinc-400 font-medium flex items-center gap-1">
           <Sparkles className="w-3 h-3 text-[#FF5A5F]" /> Quick Prompts:
         </span>
         {QUICK_PROMPTS.map((prompt) => (
@@ -223,7 +224,7 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
               key={idx}
               className={`flex flex-col ${isUser ? 'items-end' : 'items-start'} space-y-1`}
             >
-              <div className="flex items-center gap-1.5 px-1 text-[11px] text-zinc-500 font-mono">
+              <div className="flex items-center gap-1.5 px-1 text-[11px] text-zinc-400 font-mono">
                 {isUser ? (
                   <span>You (Verified Lead)</span>
                 ) : (
@@ -251,7 +252,7 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
               <Bot className="w-3 h-3" /> EU AI Consultant
             </div>
             <div className="bg-[#181920] border border-white/5 text-zinc-400 rounded-2xl rounded-tl-none px-4 py-3 text-xs flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#FF5A5F] animate-ping" />
+              <span className="w-2 h-2 rounded-full bg-[#D9363E] animate-ping" />
               <span>Querying the example sandbox...</span>
             </div>
           </div>
@@ -261,7 +262,7 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
       {/* Input Form */}
       <div className="p-3 sm:p-4 border-t border-white/10 bg-[#090A0F]">
         {errorMsg && (
-          <p className="text-xs text-rose-400 mb-2 px-1 font-mono">{errorMsg}</p>
+          <p role="alert" className="text-sm text-rose-300 mb-2 px-1">{errorMsg}</p>
         )}
         <div className="flex items-center gap-2">
           <input
@@ -271,20 +272,21 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
             onKeyDown={handleKeyDown}
             disabled={isLoading}
             maxLength={800}
+            aria-label="Ask about hosting, custom workflows, or fixed packages"
             placeholder="Ask about hosting, custom workflows, or fixed packages..."
-            className="flex-1 bg-[#181920] text-sm text-white placeholder-zinc-500 px-4 py-2.5 rounded-xl border border-white/10 focus:outline-none focus:border-[#FF5A5F]/60 transition-colors disabled:opacity-50"
+            className="min-h-12 min-w-0 flex-1 bg-[#181920] text-base text-white placeholder-zinc-400 px-4 py-3 rounded-xl border border-white/10 focus:border-[#FF5A5F] focus:ring-1 focus:ring-[#FF5A5F] transition-colors disabled:opacity-50"
           />
           <button
             type="button"
             onClick={() => handleSendMessage()}
             disabled={isLoading || !input.trim()}
-            className="px-4 py-2.5 rounded-xl bg-[#FF5A5F] hover:bg-[#fa4a4a] text-white text-sm font-medium flex items-center gap-1.5 transition-colors disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+            className="inline-flex min-h-12 items-center px-4 py-3 rounded-xl bg-[#D9363E] hover:bg-[#C22E35] text-white text-sm font-medium flex items-center gap-1.5 transition-colors disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
           >
             <Send className="w-4 h-4" />
             <span className="hidden sm:inline">Send</span>
           </button>
         </div>
-        <div className="flex justify-between items-center mt-2 px-1 text-[11px] text-zinc-500">
+        <div className="flex justify-between items-center mt-2 px-1 text-[11px] text-zinc-400">
           <span>100% Async written architecture • Zero meetings required</span>
           <span>{input.length}/800 chars</span>
         </div>
@@ -299,7 +301,7 @@ export default function LiveAgentDemo({ onSelectTier }: LiveAgentDemoProps) {
           <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
-              onClick={() => onSelectTier('starter')}
+              onClick={() => onSelectTier('pilot')}
               className="text-xs px-2.5 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-zinc-300 hover:text-white border border-white/10 hover:border-[#FF5A5F]/40 transition-all flex items-center gap-1 cursor-pointer"
             >
               <span>Pilot ($499)</span>

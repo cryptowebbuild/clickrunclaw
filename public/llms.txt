@@ -1,14 +1,16 @@
 # ClickRunClaw
 
+Last updated: 2026-12-21
+
 > EU-first AI automation studio. We build custom AI agents for sales triage, customer support, invoice reconciliation and back-office workflows, with hosting agreed in writing per client. Fixed price, written delivery, no meetings.
 
 ## What we do
 
 - **Enquiry-to-CRM pilot** ($499, 50% upfront / 50% on delivery): one enquiry workflow live in 7 days, credited toward a full package. Start here.
 
-- **Single workflow agent** ($799 setup, $149/month): one production agent for support or sales triage, one channel, CRM or sheet sync, live in seven days.
-- **Revenue pipeline** ($1,799 setup, $299/month): multi-step inbound pipeline with enrichment, scoring, routing, a conversion landing page and server-side tracking.
-- **Operations fleet** ($3,499+ setup, $599/month): multi-agent document extraction and reconciliation with ERP sync and human review gates.
+- **Starter Agent** ($799 setup, $149/month): one production agent for support or sales triage, one channel, CRM or sheet sync, live in seven days.
+- **Growth Automation Fleet** ($1,799 setup, $299/month): multi-step inbound pipeline with enrichment, scoring, routing, a conversion landing page and server-side tracking.
+- **Full AI Partner Pipeline** ($3,499+ setup, $599/month): multi-agent document extraction and reconciliation with ERP sync and human review gates.
 
 ## How delivery works
 
@@ -32,3 +34,27 @@ Day 0: written brief. Day 1: architecture and fixed price. Day 4: staging sandbo
 - Ownership: code, prompts and infrastructure config transfer to the client on handover.
 - Contact: support@clickrunclaw.com
 - Studio: CryptoWebBuild (https://cryptowebbuild.com)
+
+## Who we are
+
+- ClickRunClaw is an EU-first AI automation agency founded by Shagar Ahmed (Founder, ClickRunClaw).
+- Core promise: "Your users' data will not leave Europe." Automations are set up on a European server, so customer data stays in Europe; sub-processors are disclosed in writing before work starts.
+- Start with a free written audit: email support@clickrunclaw.com with your website and we reply in writing showing where enquiries stall. No call needed.
+- Honesty note: ClickRunClaw is a new agency. Example workflows and the live demo are labelled examples/simulations, not client results. No invented clients, metrics, or testimonials.
+
+## Articles
+
+- Website Enquiry Follow-Up Automation: How Small Businesses Stop Losing Leads After Hours: https://clickrunclaw.com/blog/website-enquiry-follow-up-automation-small-business
+- Why European Enterprises Are Migrating to Sovereign Isolated Hosting Agents: https://clickrunclaw.com/blog/why-european-enterprises-choose-sovereign-ai-agents
+- The End of Discovery Zoom Calls: 100% Async AI Engineering in 7 Days: https://clickrunclaw.com/blog/the-100-percent-async-ai-engineering-protocol
+- Invoice Reconciliation Automation Blueprint (Example Workflow): https://clickrunclaw.com/blog/how-to-automate-invoice-reconciliation-ai-agent-case-study
+- Calculating the True ROI: Custom AI Agents vs. Full-Time Operations Hires: https://clickrunclaw.com/blog/roi-custom-ai-agents-vs-full-time-hires-2026
+
+## FAQ
+
+- Where is data hosted? Your users' data will not leave Europe. We set your automation up on a European server; sub-processors are disclosed in writing before work starts.
+- How fast? The $499 pilot is live in 7 days: written brief day 0, architecture day 1, sandbox day 4, production day 7.
+- Do we need calls? No. Everything is written: brief, architecture, fixed price, sandbox review, handover.
+- Who owns the code? The client, entirely, with a complete export. No vendor lock-in.
+- Is there proof? A live demo (simulation) at https://clickrunclaw.com/demo and honestly labelled example workflows. No invented client results.
+- How do we start? Email support@clickrunclaw.com for a free written audit of where your enquiries stall.

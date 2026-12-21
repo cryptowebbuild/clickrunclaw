@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useState, useId } from 'react';
-import { motion } from 'framer-motion';
 import { Calculator, TrendingUp, Clock, DollarSign, ArrowRight, CheckCircle2, Sparkles } from 'lucide-react';
 import Link from 'next/link';
 
@@ -107,7 +106,7 @@ export default function RoiCalculator({ onSelectTier, showCtaLink = true }: RoiC
               aria-label="Team Members on Repetitive Workflows"
               className="w-full h-2 bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-[#FF5A5F] transition-all"
             />
-            <div className="flex justify-between text-xs text-zinc-500 font-mono">
+            <div className="flex justify-between text-xs text-zinc-400 font-mono">
               <span>1 person</span>
               <span>25 people</span>
               <span>50 people</span>
@@ -135,7 +134,7 @@ export default function RoiCalculator({ onSelectTier, showCtaLink = true }: RoiC
               aria-label="Hours Spent Weekly per Person"
               className="w-full h-2 bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-[#FF5A5F] transition-all"
             />
-            <div className="flex justify-between text-xs text-zinc-500 font-mono">
+            <div className="flex justify-between text-xs text-zinc-400 font-mono">
               <span>2 hrs</span>
               <span>18 hrs</span>
               <span>35 hrs</span>
@@ -163,7 +162,7 @@ export default function RoiCalculator({ onSelectTier, showCtaLink = true }: RoiC
               aria-label="Estimated Fully-Loaded Labor Rate"
               className="w-full h-2 bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-[#FF5A5F] transition-all"
             />
-            <div className="flex justify-between text-xs text-zinc-500 font-mono">
+            <div className="flex justify-between text-xs text-zinc-400 font-mono">
               <span>$20/hr (Ops)</span>
               <span>$75/hr (Sales/Dev)</span>
               <span>$150/hr (Exec/Lead)</span>
@@ -252,11 +251,11 @@ export default function RoiCalculator({ onSelectTier, showCtaLink = true }: RoiC
           {/* CTA */}
           {showCtaLink ? (
             <Link
-              href={`/#contact?tier=${recommendedTier}`}
+              href={`/?tier=${recommendedTier}#contact`}
               onClick={() => {
                 if (onSelectTier) onSelectTier(recommendedTier);
               }}
-              className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-sm tracking-wide transition-all shadow-lg shadow-[#FF5A5F]/20 hover:shadow-[#FF5A5F]/40 group"
+              className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#D9363E] hover:bg-[#C22E35] text-white font-bold text-sm tracking-wide transition-all shadow-lg shadow-[#FF5A5F]/20 hover:shadow-[#FF5A5F]/40 group"
             >
               <span>Deploy {tierName}</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -269,7 +268,7 @@ export default function RoiCalculator({ onSelectTier, showCtaLink = true }: RoiC
                 const el = document.getElementById('contact');
                 if (el) el.scrollIntoView({ behavior: 'smooth' });
               }}
-              className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-sm tracking-wide transition-all shadow-lg shadow-[#FF5A5F]/20 hover:shadow-[#FF5A5F]/40 group"
+              className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#D9363E] hover:bg-[#C22E35] text-white font-bold text-sm tracking-wide transition-all shadow-lg shadow-[#FF5A5F]/20 hover:shadow-[#FF5A5F]/40 group"
             >
               <span>Deploy {tierName}</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

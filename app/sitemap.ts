@@ -8,13 +8,12 @@ const siteUrl = 'https://clickrunclaw.com';
  * modified today teaches crawlers to ignore the lastmod field entirely.
  */
 const STATIC_ROUTES: { path: string; lastModified: string; priority: number; changeFrequency: 'daily' | 'weekly' | 'monthly' | 'yearly' }[] = [
-  { path: '', lastModified: '2026-12-20', priority: 1, changeFrequency: 'weekly' },
+  { path: '', lastModified: '2026-12-21', priority: 1, changeFrequency: 'weekly' },
   { path: '/services', lastModified: '2026-12-20', priority: 0.9, changeFrequency: 'monthly' },
   { path: '/pricing', lastModified: '2026-12-20', priority: 0.9, changeFrequency: 'monthly' },
   { path: '/case-studies', lastModified: '2026-12-20', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/how-it-works', lastModified: '2026-12-20', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/demo', lastModified: '2026-12-20', priority: 0.8, changeFrequency: 'monthly' },
-  { path: '/blog', lastModified: '2026-11-14', priority: 0.8, changeFrequency: 'weekly' },
   { path: '/security', lastModified: '2026-12-20', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/privacy', lastModified: '2026-12-20', priority: 0.4, changeFrequency: 'yearly' },
 ];
@@ -34,5 +33,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticRoutes, ...blogRoutes];
+  const blogIndex = {
+    url: `${siteUrl}/blog`,
+    lastModified: new Date(
+      Math.max(...BLOG_POSTS.map((post) => Date.parse(post.updatedAt)))
+    ),
+    changeFrequency: 'weekly' as const,
+    priority: 0.8,
+  };
+
+  return [...staticRoutes, blogIndex, ...blogRoutes];
 }

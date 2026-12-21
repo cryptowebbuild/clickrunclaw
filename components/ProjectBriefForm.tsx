@@ -226,19 +226,19 @@ export default function ProjectBriefForm({
 
           <div className="bg-[#090A0F] border border-white/10 rounded-2xl p-6 text-left space-y-3">
             <div className="flex justify-between items-center text-xs pb-3 border-b border-white/5">
-              <span className="text-zinc-500 uppercase tracking-wider font-mono">
+              <span className="text-zinc-400 uppercase tracking-wider font-mono">
                 Client Name
               </span>
               <span className="font-semibold text-zinc-200">{submittedData.name}</span>
             </div>
             <div className="flex justify-between items-center text-xs pb-3 border-b border-white/5">
-              <span className="text-zinc-500 uppercase tracking-wider font-mono">
+              <span className="text-zinc-400 uppercase tracking-wider font-mono">
                 Delivery Email
               </span>
               <span className="font-semibold text-zinc-200">{submittedData.email}</span>
             </div>
             <div className="flex justify-between items-center text-xs pb-3 border-b border-white/5">
-              <span className="text-zinc-500 uppercase tracking-wider font-mono">
+              <span className="text-zinc-400 uppercase tracking-wider font-mono">
                 Selected Package
               </span>
               <span className="font-semibold text-[#FF5A5F]">
@@ -246,7 +246,7 @@ export default function ProjectBriefForm({
               </span>
             </div>
             <div className="flex justify-between items-center text-xs">
-              <span className="text-zinc-500 uppercase tracking-wider font-mono">
+              <span className="text-zinc-400 uppercase tracking-wider font-mono">
                 Hosting agreed in writing
               </span>
               <span className="font-semibold text-emerald-400 flex items-center gap-1">
@@ -284,7 +284,7 @@ export default function ProjectBriefForm({
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="bg-[#111318] border border-white/10 rounded-3xl p-6 md:p-10 shadow-2xl relative"
+      className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-6 md:p-10 shadow-2xl relative"
     >
       {/* Honeypot field - hidden from real users, caught by automated spambots */}
       <input
@@ -293,7 +293,7 @@ export default function ProjectBriefForm({
         value={websiteHoneypot}
         onChange={(e) => setWebsiteHoneypot(e.target.value)}
         tabIndex={-1}
-        autoComplete="new-password"
+        autoComplete="off"
         aria-hidden="true"
         className="absolute opacity-0 pointer-events-none -left-[9999px] w-0 h-0"
       />
@@ -301,9 +301,9 @@ export default function ProjectBriefForm({
       <div className="space-y-8">
         {/* Tier Selector */}
         <div>
-          <label className="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-3 font-mono">
+          <p className="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-3 font-mono">
             1. Select Package Tier
-          </label>
+          </p>
           <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
             {TIER_OPTIONS.map((opt) => {
               const isSelected = selectedTier === opt.id
@@ -312,6 +312,7 @@ export default function ProjectBriefForm({
                   key={opt.id}
                   type="button"
                   onClick={() => handleTierSelect(opt.id)}
+                  aria-pressed={isSelected}
                   className={`text-left p-4 rounded-2xl border transition-all relative flex flex-col justify-between ${
                     isSelected
                       ? 'border-[#FF5A5F] bg-[#FF5A5F]/10 shadow-[0_0_20px_rgba(255,90,95,0.15)] ring-1 ring-[#FF5A5F]'
@@ -319,7 +320,7 @@ export default function ProjectBriefForm({
                   }`}
                 >
                   {opt.popular && (
-                    <span className="absolute -top-2.5 right-3 bg-[#FF5A5F] text-white text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full shadow-sm">
+                    <span className="absolute -top-2.5 right-3 bg-[#D9363E] text-white text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full shadow-sm">
                       Most Popular
                     </span>
                   )}
@@ -334,7 +335,7 @@ export default function ProjectBriefForm({
                       {opt.price}
                     </div>
                   </div>
-                  <p className="mt-1.5 hidden text-[11px] leading-relaxed text-zinc-400 sm:block">
+                  <p className="mt-1.5 text-xs leading-relaxed text-zinc-300">
                     {opt.subtext}
                   </p>
                 </button>
@@ -354,13 +355,14 @@ export default function ProjectBriefForm({
             </label>
             <input
               id="brief-name"
+              name="name"
               type="text"
               required
               autoComplete="name"
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="e.g. Alexander Schmidt"
-              className="w-full bg-[#090A0F] border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-[#FF5A5F] focus:ring-1 focus:ring-[#FF5A5F] transition-colors"
+              className="w-full bg-[#090A0F] border border-white/10 rounded-xl px-4 py-3.5 text-base text-white placeholder-zinc-400 focus:outline-none focus:border-[#FF5A5F] focus:ring-1 focus:ring-[#FF5A5F] transition-colors"
             />
           </div>
 
@@ -373,13 +375,14 @@ export default function ProjectBriefForm({
             </label>
             <input
               id="brief-email"
+              name="email"
               type="email"
               required
               autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="alexander@company.de"
-              className="w-full bg-[#090A0F] border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-[#FF5A5F] focus:ring-1 focus:ring-[#FF5A5F] transition-colors"
+              className="w-full bg-[#090A0F] border border-white/10 rounded-xl px-4 py-3.5 text-base text-white placeholder-zinc-400 focus:outline-none focus:border-[#FF5A5F] focus:ring-1 focus:ring-[#FF5A5F] transition-colors"
             />
           </div>
         </div>
@@ -391,16 +394,17 @@ export default function ProjectBriefForm({
             className="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2 font-mono"
           >
             Company &amp; Website{' '}
-            <span className="text-zinc-500 font-normal normal-case">(optional)</span>
+            <span className="text-zinc-400 font-normal normal-case">(optional)</span>
           </label>
           <input
             id="brief-company"
+              name="company"
             type="text"
             autoComplete="organization"
             value={company}
             onChange={(e) => setCompany(e.target.value)}
             placeholder="Acme GmbH — acme.eu"
-            className="w-full bg-[#090A0F] border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-[#FF5A5F] focus:ring-1 focus:ring-[#FF5A5F] transition-colors"
+            className="w-full bg-[#090A0F] border border-white/10 rounded-xl px-4 py-3.5 text-base text-white placeholder-zinc-400 focus:outline-none focus:border-[#FF5A5F] focus:ring-1 focus:ring-[#FF5A5F] transition-colors"
           />
         </div>
 
@@ -414,14 +418,16 @@ export default function ProjectBriefForm({
           </label>
           <textarea
             id="brief-goal"
+              name="workflowGoal"
+              aria-describedby="brief-goal-hint"
             rows={4}
             required
             value={workflowGoal}
             onChange={(e) => setWorkflowGoal(e.target.value)}
             placeholder="Describe what you want to automate. (e.g. 24/7 web chat agent qualifying sales leads, syncing them to HubSpot and Google Sheets, and alerting our sales team via Telegram. We require strict EU data residency.)"
-            className="w-full bg-[#090A0F] border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-[#FF5A5F] focus:ring-1 focus:ring-[#FF5A5F] transition-colors leading-relaxed"
+            className="w-full bg-[#090A0F] border border-white/10 rounded-xl px-4 py-3.5 text-base text-white placeholder-zinc-400 focus:outline-none focus:border-[#FF5A5F] focus:ring-1 focus:ring-[#FF5A5F] transition-colors leading-relaxed"
           />
-          <div className="flex justify-between items-center mt-1 text-[11px] text-zinc-500">
+          <div id="brief-goal-hint" className="flex justify-between items-center mt-1 text-xs text-zinc-400">
             <span>Minimum 10 characters required</span>
             <span>{workflowGoal.trim().length} chars</span>
           </div>
@@ -434,9 +440,9 @@ export default function ProjectBriefForm({
             type="checkbox"
             checked={euResidencyOnly}
             onChange={(e) => setEuResidencyOnly(e.target.checked)}
-            className="mt-1 w-4 h-4 rounded border-white/20 bg-zinc-900 text-[#FF5A5F] focus:ring-[#FF5A5F] focus:ring-offset-0 cursor-pointer accent-[#FF5A5F]"
+            className="mt-0.5 h-6 w-6 shrink-0 rounded border-white/20 bg-zinc-900 text-[#FF5A5F] focus:ring-[#FF5A5F] focus:ring-offset-0 cursor-pointer accent-[#FF5A5F]"
           />
-          <label htmlFor="brief-eu-residency" className="text-xs cursor-pointer select-none">
+          <label htmlFor="brief-eu-residency" className="text-sm cursor-pointer select-none leading-relaxed">
             <span className="font-bold text-white flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-emerald-400" />
               Hosting and data residency
@@ -450,7 +456,7 @@ export default function ProjectBriefForm({
 
         {/* Error Banner */}
         {errorMessage && (
-          <div role="alert" className="p-4 rounded-xl bg-red-500/10 border border-red-500/20 text-red-400 text-xs flex items-start gap-2.5">
+          <div role="alert" className="p-4 rounded-xl bg-red-500/10 border border-red-500/20 text-red-300 text-sm flex items-start gap-2.5">
             <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
             <span>{errorMessage}</span>
           </div>
@@ -462,7 +468,7 @@ export default function ProjectBriefForm({
             type="submit"
             disabled={isSubmitting}
             aria-busy={isSubmitting}
-            className="w-full h-14 rounded-2xl bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-base transition-all shadow-[0_4px_25px_rgba(255,90,95,0.35)] hover:scale-[1.01] active:scale-[0.99] disabled:opacity-60 disabled:hover:scale-100 flex items-center justify-center gap-2 cursor-pointer disabled:cursor-not-allowed"
+            className="w-full h-14 rounded-2xl bg-[#D9363E] hover:bg-[#C22E35] text-white font-bold text-base transition-all shadow-[0_4px_25px_rgba(255,90,95,0.35)] hover:scale-[1.01] active:scale-[0.99] disabled:opacity-60 disabled:hover:scale-100 flex items-center justify-center gap-2 cursor-pointer disabled:cursor-not-allowed"
           >
             {isSubmitting ? (
               <>
@@ -477,7 +483,7 @@ export default function ProjectBriefForm({
             )}
           </button>
 
-          <div className="flex flex-col sm:flex-row items-center justify-between text-[11px] text-zinc-500 gap-2 px-1">
+          <div className="flex flex-col sm:flex-row items-center justify-between text-[11px] text-zinc-400 gap-2 px-1">
             <span className="flex items-center gap-1.5">
               <Lock className="w-3.5 h-3.5 text-zinc-400" />
               100% Async Delivery &bull; Zero Meetings &bull; Written Proposal

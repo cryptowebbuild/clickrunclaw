@@ -32,7 +32,7 @@ export const BLOG_POSTS: BlogPost[] = [
     author: {
       name: 'Shagar Ahmed',
       role: 'Founder, ClickRunClaw',
-      avatar: '/mascot.webp',
+      avatar: '/mascot-288.webp',
     },
     keywords: [
       'website enquiry follow-up automation',
@@ -128,7 +128,7 @@ Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) or use the bri
     author: {
       name: 'Shagar Ahmed',
       role: 'Founder, ClickRunClaw',
-      avatar: '/mascot.webp',
+      avatar: '/mascot-288.webp',
     },
     keywords: [
       'Sovereign AI agents',
@@ -142,7 +142,7 @@ Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) or use the bri
     tableOfContents: [
       { id: 'the-illusion-of-compliance', title: '1. The Illusion of Multi-Tenant Cloud Compliance' },
       { id: 'bafin-and-gdpr-pitfalls', title: '2. The Legal Vulnerability: GDPR Article 28 & Third-Country Transfers' },
-      { id: 'the-isolated hosting-architecture', title: '3. The Single-Tenant EU Container Architecture' },
+      { id: 'the-isolated-hosting-architecture', title: '3. The Single-Tenant EU Container Architecture' },
       { id: 'sovereign-llm-routing', title: '4. Sovereign LLM Routing: Mistral EU vs. Zero-Retention Gateways' },
       { id: 'latency-and-cost-benchmarks', title: '5. Latency & Cost Benchmarks: Isolated Hosting vs. US Hyperscalers' },
       { id: 'how-to-migrate', title: '6. How to Deploy Your Sovereign Agent Fleet in 7 Days' },
@@ -174,7 +174,7 @@ Key regulatory hurdles facing European enterprises using generic no-code AI tool
 
 ---
 
-## 3. The Single-Tenant EU Container Architecture {#the-isolated hosting-architecture}
+## 3. The Single-Tenant EU Container Architecture {#the-isolated-hosting-architecture}
 
 Workflows we build run in isolated containers, with hosting and data residency agreed in writing for each client before work starts.
 
@@ -233,7 +233,7 @@ Transitioning from insecure shared AI setups to an isolated, written-agreement s
     author: {
       name: 'Shagar Ahmed',
       role: 'Founder, ClickRunClaw',
-      avatar: '/mascot.webp',
+      avatar: '/mascot-288.webp',
     },
     keywords: [
       'async AI development',
@@ -250,7 +250,6 @@ Transitioning from insecure shared AI setups to an isolated, written-agreement s
       { id: 'the-four-milestone-protocol', title: '3. The 4-Milestone Async Delivery Protocol' },
       { id: 'sandbox-testing-over-slidedecks', title: '4. Live Browser Sandboxes vs. PowerPoint Mockups' },
       { id: 'fixed-pricing-vs-hourly-waste', title: '5. Predictable Flat-Rate USD vs. Hourly Billing Scope Creep' },
-      { id: 'launching-your-first-agent', title: '6. How to Kick Off Your Project in 8 Minutes' },
     ],
     content: `
 ## 1. The Discovery Call Trap: Where Projects Go to Die {#the-discovery-call-trap}
@@ -333,7 +332,7 @@ ClickRunClaw offers **fixed flat-rate pricing, agreed in writing**:
 - **Pilot ($499, 50% upfront / 50% on delivery):** one enquiry-to-CRM workflow, live in 7 days, credited toward a full package.
 - **Starter Agent ($799 setup + $149/mo):** Single-workflow automation, up to 2 API integrations, 7-day delivery.
 - **Growth Fleet ($1,799 setup + $299/mo):** Up to 3 interconnected agents, up to 6 APIs/CRMs, multilingual support, 7-10 day delivery.
-- **Enterprise Pipeline ($3,499+ setup + $599/mo):** Custom multi-agent swarms, isolated isolated servers, optional local Mistral EU models.
+- **Enterprise Pipeline ($3,499+ setup + $599/mo):** Custom multi-agent swarms, isolated servers, optional local Mistral EU models.
 
 Zero surprise invoices. Zero hourly billing. You pay for delivered, working software.
 `,
@@ -350,7 +349,7 @@ Zero surprise invoices. Zero hourly billing. You pay for delivered, working soft
     author: {
       name: 'Shagar Ahmed',
       role: 'Founder, ClickRunClaw',
-      avatar: '/mascot.webp',
+      avatar: '/mascot-288.webp',
     },
     keywords: [
       'AI invoice reconciliation',
@@ -483,7 +482,7 @@ If the pilot numbers do not beat your current process, you do not pay the second
     author: {
       name: 'Shagar Ahmed',
       role: 'Founder, ClickRunClaw',
-      avatar: '/mascot.webp',
+      avatar: '/mascot-288.webp',
     },
     keywords: [
       'AI agent ROI calculator',
@@ -578,7 +577,7 @@ Automating everything with AI is bad management. The highest-performing organiza
 - Data hygiene, deduplication, and multi-system reconciliation.
 
 ### What You Should Hire Humans For:
-- High-stakes relationship building and enterprise enterprise contract negotiation.
+- High-stakes relationship building and enterprise contract negotiation.
 - Complex strategic decisions requiring novel judgment.
 - Creative brand storytelling and high-empathy escalation resolution.
 
@@ -603,4 +602,11 @@ export function getAllBlogPosts(): BlogPost[] {
 
 export function getRelatedBlogPosts(currentSlug: string, count: number = 3): BlogPost[] {
   return BLOG_POSTS.filter((post) => post.slug !== currentSlug).slice(0, count);
+}
+
+export type BlogPostMeta = Omit<BlogPost, 'content' | 'tableOfContents'>;
+
+/** Metadata only — safe to pass to client components without shipping article bodies. */
+export function getBlogPostMeta(): BlogPostMeta[] {
+  return BLOG_POSTS.map(({ content: _content, tableOfContents: _toc, ...meta }) => meta);
 }

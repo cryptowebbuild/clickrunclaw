@@ -1,18 +1,12 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/site';
 import SecurityContent from '@/app/components/SecurityContent';
 
-export const metadata: Metadata = {
-  title: 'EU security architecture and data residency',
-  description:
-    'The infrastructure behind every ClickRunClaw build: hosting agreed in writing, encryption at rest, no model training on client data, and an auditable handover.',
-  alternates: { canonical: '/security' },
-  openGraph: {
-    title: 'EU security architecture | ClickRunClaw',
-    description:
-      'Isolated setups, encryption at rest and a documented handover for every build.',
-    url: 'https://clickrunclaw.com/security',
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  title: "EU security architecture and data residency | ClickRunClaw",
+  description: "Your users' data will not leave Europe. European server setup, encryption at rest, no model training on client data, auditable handover.",
+  path: "/security",
+});
 
 export default function SecurityPage() {
   return <SecurityContent />;

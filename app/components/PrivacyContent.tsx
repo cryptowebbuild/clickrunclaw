@@ -1,41 +1,20 @@
-'use client';
-
-import { motion } from 'framer-motion';
 import { EyeOff, Server, ShieldCheck, Mail, Lock, Database, ArrowLeft, CheckCircle2 } from 'lucide-react';
 import Link from 'next/link';
-import Image from 'next/image';
+import StaticHeader from '@/app/components/StaticHeader';
+import Footer from '@/app/components/Footer';
 
 export default function PrivacyPage() {
   return (
-    <div className="min-h-screen bg-[#090A0F] text-zinc-100 selection:bg-[#FF5A5F] selection:text-white font-sans relative overflow-x-hidden">
+    <div className="min-h-screen bg-[#090A0F] text-zinc-100 selection:bg-[#D9363E] selection:text-white font-sans relative overflow-x-hidden">
       {/* Background Dots Overlay */}
       <div className="fixed inset-0 z-0 pointer-events-none opacity-20">
         <div className="absolute inset-0 bg-grid-dots [mask-image:radial-gradient(ellipse_at_center,white,transparent_70%)]" />
       </div>
 
-      {/* Header */}
-      <header className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-[#090A0F]/80 backdrop-blur-xl">
-        <nav className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2 font-bold text-xl tracking-tighter font-space text-white group">
-            <div className="w-8 h-8 rounded-full border border-white/10 overflow-hidden flex items-center justify-center group-hover:scale-110 transition-transform bg-[#090A0F]">
-              <Image src="/mascot.webp" alt="ClickRunClaw Mascot" width={32} height={32} className="object-contain" priority />
-            </div>
-            <span>ClickRunClaw</span>
-          </Link>
-          <Link
-            href="/"
-            className="text-xs font-bold uppercase tracking-widest text-zinc-400 hover:text-[#FF5A5F] transition-colors flex items-center gap-2 group"
-          >
-            <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-            <span>Back to Home</span>
-          </Link>
-        </nav>
-      </header>
+      <StaticHeader />
 
-      <main id="main" className="max-w-4xl mx-auto px-6 pt-36 pb-24 relative z-10">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
+      <main id="main" className="max-w-4xl mx-auto px-4 sm:px-6 pt-12 sm:pt-16 pb-20 relative z-10">
+        <div
           className="mb-16"
         >
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold uppercase tracking-wider mb-6">
@@ -49,18 +28,15 @@ export default function PrivacyPage() {
           <p className="text-lg text-zinc-400 font-normal leading-relaxed max-w-2xl">
             ClickRunClaw operates as a specialized EU-first AI automation agency. We build and deploy custom autonomous agents with hosting agreed in writing, zero model training, and 100% async communication.
           </p>
-          <p className="text-xs text-zinc-500 mt-4">
+          <p className="text-xs text-zinc-400 mt-4">
             Last Updated: November 2026 &bull; Effective for all European and International client engagements
           </p>
-        </motion.div>
+        </div>
 
         <div className="space-y-8">
           {/* Section 1 */}
-          <motion.section
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-[#111318] border border-white/10 rounded-3xl p-8 md:p-10"
+          <section
+            className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-8 md:p-10"
           >
             <div className="flex items-center gap-4 mb-6">
               <div className="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
@@ -79,14 +55,11 @@ export default function PrivacyPage() {
                 Each client deployment runs inside an isolated Linux container with strictly bounded resources, preventing any cross-tenant data leakage. We enforce TLS 1.3 encryption in transit and AES-256-GCM encryption at rest for all operational secrets and environment credentials.
               </p>
             </div>
-          </motion.section>
+          </section>
 
           {/* Section 2 */}
-          <motion.section
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-[#111318] border border-white/10 rounded-3xl p-8 md:p-10"
+          <section
+            className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-8 md:p-10"
           >
             <div className="flex items-center gap-4 mb-6">
               <div className="w-12 h-12 rounded-2xl bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 flex items-center justify-center text-[#FF5A5F]">
@@ -105,14 +78,11 @@ export default function PrivacyPage() {
                 Prompts and inputs processed by your custom agents are evaluated ephemerally. When third-party LLM APIs are selected by client agreement, we configure strict enterprise zero-data-retention headers where supported by the respective provider.
               </p>
             </div>
-          </motion.section>
+          </section>
 
           {/* Section 3 */}
-          <motion.section
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-[#111318] border border-white/10 rounded-3xl p-8 md:p-10"
+          <section
+            className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-8 md:p-10"
           >
             <div className="flex items-center gap-4 mb-6">
               <div className="w-12 h-12 rounded-2xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400">
@@ -134,14 +104,11 @@ export default function PrivacyPage() {
                 We never sell, rent, license, or monetize your inquiry information. We do not share your project details with ad brokers or marketing syndicates.
               </p>
             </div>
-          </motion.section>
+          </section>
 
           {/* Section 4 */}
-          <motion.section
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-[#111318] border border-white/10 rounded-3xl p-8 md:p-10"
+          <section
+            className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-8 md:p-10"
           >
             <div className="flex items-center gap-4 mb-6">
               <div className="w-12 h-12 rounded-2xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400">
@@ -160,14 +127,11 @@ export default function PrivacyPage() {
                 The exact providers and hosting for your workflow are agreed in writing before work starts.
               </p>
             </div>
-          </motion.section>
+          </section>
 
           {/* Section 5 */}
-          <motion.section
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-[#111318] border border-white/10 rounded-3xl p-8 md:p-10"
+          <section
+            className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-8 md:p-10"
           >
             <div className="flex items-center gap-4 mb-6">
               <div className="w-12 h-12 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
@@ -186,14 +150,11 @@ export default function PrivacyPage() {
                 Because we do not use meeting software, we never capture, record, transcribe, or store audio/video biometric data, conversational transcripts, or third-party meeting recordings. All interactions take place via secure written email (<code className="text-[#FF5A5F] bg-white/5 px-2 py-0.5 rounded">support@clickrunclaw.com</code>), providing an auditable paper trail that you control.
               </p>
             </div>
-          </motion.section>
+          </section>
 
           {/* Section 6 */}
-          <motion.section
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-[#111318] border border-white/10 rounded-3xl p-8 md:p-10"
+          <section
+            className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-8 md:p-10"
           >
             <div className="flex items-center gap-4 mb-6">
               <div className="w-12 h-12 rounded-2xl bg-teal-500/10 border border-teal-500/20 flex items-center justify-center text-teal-400">
@@ -226,30 +187,18 @@ export default function PrivacyPage() {
                 <span className="text-xs text-zinc-400">Submit GDPR access or erasure requests:</span>
                 <a
                   href="mailto:support@clickrunclaw.com"
-                  className="text-xs font-bold text-white bg-[#FF5A5F] hover:bg-[#ff4247] px-4 py-2 rounded-full transition-colors flex items-center gap-2"
+                  className="text-xs font-bold text-white bg-[#D9363E] hover:bg-[#C22E35] px-4 py-2 rounded-full transition-colors flex items-center gap-2"
                 >
                   <Mail className="w-3.5 h-3.5" />
                   <span>support@clickrunclaw.com</span>
                 </a>
               </div>
             </div>
-          </motion.section>
+          </section>
         </div>
       </main>
 
-      <footer className="py-12 border-t border-white/10 text-center relative z-10 text-xs text-zinc-500">
-        <p className="font-medium tracking-wide">
-          &copy; {new Date().getFullYear()} ClickRunClaw. All rights reserved. &bull; An AI Automation Venture by{' '}
-          <a
-            href="https://cryptowebbuild.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-zinc-300 hover:text-[#FF5A5F] underline underline-offset-4 transition-colors"
-          >
-            CryptoWebBuild
-          </a>
-        </p>
-      </footer>
+      <Footer />
     </div>
   );
 }

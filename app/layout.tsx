@@ -6,7 +6,7 @@ import { SITE } from '@/lib/site';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
 const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-space', display: 'swap' });
-const jetbrainsMono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'swap' });
+const jetbrainsMono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'swap', preload: false });
 
 export const viewport: Viewport = {
   themeColor: '#090A0F',
@@ -19,18 +19,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: 'ClickRunClaw | Enquiry-to-CRM Automation for EU Small Businesses',
   description: SITE.description,
-  keywords: [
-    'enquiry automation',
-    'enquiry-to-CRM automation',
-    'AI automation for small businesses',
-    'EU workflow automation',
-    'lead response automation',
-    'GDPR compliant automation',
-    'ClickRunClaw',
-  ],
   authors: [{ name: SITE.founder, url: SITE.studioUrl }],
   creator: SITE.founder,
-  publisher: SITE.legalName,
+  publisher: SITE.name,
   category: 'technology',
   formatDetection: {
     email: false,
@@ -60,8 +51,6 @@ export const metadata: Metadata = {
     description:
       'Custom AI agents and enquiry-to-CRM automations. Fixed price, 100% async delivery, hosting agreed in writing, from a $499 pilot.',
     images: ['/og.png'],
-    site: '@clickrunclaw',
-    creator: '@clickrunclaw',
   },
   robots: {
     index: true,
@@ -90,20 +79,30 @@ export const metadata: Metadata = {
 
 const organizationSchema = {
   '@context': 'https://schema.org',
-  '@type': 'ProfessionalService',
+  '@type': 'Organization',
   '@id': `${SITE.url}/#organization`,
   name: SITE.name,
-  legalName: SITE.legalName,
   description: SITE.description,
   url: SITE.url,
   logo: `${SITE.url}/icon.png`,
   image: `${SITE.url}/og.png`,
   email: SITE.email,
-  founder: { '@type': 'Person', name: SITE.founder },
+  contactPoint: {
+    '@type': 'ContactPoint',
+    email: SITE.email,
+    contactType: 'sales',
+    availableLanguage: ['en'],
+  },
+  founder: {
+    '@type': 'Person',
+    name: SITE.founder,
+    jobTitle: 'Founder, ClickRunClaw',
+    url: SITE.url,
+  },
+  slogan: "Your users' data will not leave Europe",
   parentOrganization: { '@type': 'Organization', name: SITE.studio, url: SITE.studioUrl },
   priceRange: '$499 - $3,499+',
   currenciesAccepted: 'USD',
-  paymentAccepted: 'Credit card, wire transfer',
   areaServed: ['European Union', 'United Kingdom', 'Switzerland', 'Norway'],
   knowsAbout: [
     'AI agent development',
@@ -127,7 +126,7 @@ const organizationSchema = {
       },
       {
         '@type': 'Offer',
-        name: 'Starter Agent Package',
+        name: 'Starter Agent',
         price: '799',
         priceCurrency: 'USD',
         description:
@@ -135,7 +134,7 @@ const organizationSchema = {
       },
       {
         '@type': 'Offer',
-        name: 'Growth Funnel Automation',
+        name: 'Growth Automation Fleet',
         price: '1799',
         priceCurrency: 'USD',
         description:
@@ -166,14 +165,14 @@ const websiteSchema = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
-      lang="en"
+      lang="en-GB"
       className={`dark ${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
       style={{ colorScheme: 'dark' }}
     >
       <body className="min-h-screen bg-[#090A0F] font-sans text-zinc-100 antialiased">
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-[#FF5A5F] focus:px-5 focus:py-3 focus:text-sm focus:font-bold focus:text-white"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-[#D9363E] focus:px-5 focus:py-3 focus:text-sm focus:font-bold focus:text-white"
         >
           Skip to content
         </a>

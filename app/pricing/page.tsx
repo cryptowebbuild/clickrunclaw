@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/site';
 import Link from 'next/link';
 import {
   Check,
@@ -18,18 +19,11 @@ import StaticHeader from '@/app/components/StaticHeader';
 import Footer from '@/app/components/Footer';
 import RoiCalculator from '@/components/RoiCalculator';
 
-export const metadata: Metadata = {
-  alternates: { canonical: '/pricing' },
-  title: 'Fixed-price AI agents | ClickRunClaw',
-  description:
-    'Start with a $499 automation pilot (50% upfront, 50% on delivery), then fixed-price packages at $799, $1,799 and $3,499+. Hosting agreed in writing, no hourly billing.',
-  openGraph: {
-    title: 'Fixed-price AI agents | ClickRunClaw',
-    description:
-      'Predictable fixed-price AI agents with hosting agreed in writing and zero discovery calls. Calculate your hours saved and financial yield.',
-    url: 'https://clickrunclaw.com/pricing',
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Fixed-price AI agents | ClickRunClaw",
+  description: "Start with a $499 automation pilot (50% upfront, 50% on delivery), then fixed-price packages at $799, $1,799 and $3,499+. No hourly billing.",
+  path: "/pricing",
+});
 
 const TIERS = [
   {
@@ -89,7 +83,7 @@ const TIERS = [
       'Up to 6 API, CRM & Database Integrations (HubSpot, Salesforce, Shopify, PostgreSQL)',
       'Multilingual Native Fluency (English, German, French, Swedish, Spanish, Dutch)',
       'Isolated container, hosting agreed in writing',
-      'Automated PII Masking & GDPR Article 28 Compliance',
+      'Automated PII masking & GDPR-conscious setup, DPA on request',
       'Real-Time Slack / Discord Error Alerting & Audit Logging',
       '7 to 10 Day Turnaround to Production Sandbox',
       '60 Days Priority Maintenance & Continuous Model Tuning',
@@ -125,12 +119,26 @@ const COMPARISON_COLUMNS = [
   { feature: 'Autonomous Agents Included', starter: '1 Agent', growth: 'Up to 3 Agents', enterprise: 'Custom Fleet' },
   { feature: 'API / Webhook Connectors', starter: 'Up to 2', growth: 'Up to 6', enterprise: 'Unlimited' },
   { feature: 'EU Data Center Location', starter: 'Agreed in writing', growth: 'Agreed in writing', enterprise: 'Isolated setup' },
-  { feature: 'Multilingual Processing', starter: 'English + 1 language', growth: '6 EU Languages', enterprise: 'Unlimited Worldwide' },
-  { feature: 'PII Scrubbing & Guardrails', starter: 'Standard', growth: 'Advanced Multi-Layer', enterprise: 'Custom Air-Gapped' },
+  { feature: 'Multilingual Processing', starter: 'English + 1 language', growth: '6 EU Languages', enterprise: 'Agreed per workflow' },
+  { feature: 'PII Scrubbing & Guardrails', starter: 'Standard', growth: 'Advanced Multi-Layer', enterprise: 'Custom isolated setup' },
   { feature: 'Turnaround to Sandbox', starter: '7 Days', growth: '7-10 Days', enterprise: '14-21 Days' },
   { feature: 'Included Maintenance', starter: '30 Days', growth: '60 Days', enterprise: '90 Days' },
   { feature: 'Code & IP Ownership', starter: '100% Client Owned', growth: '100% Client Owned', enterprise: '100% Client Owned' },
 ];
+
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'OfferCatalog',
+  name: 'ClickRunClaw fixed-price automation packages',
+  url: 'https://clickrunclaw.com/pricing',
+  provider: { '@id': 'https://clickrunclaw.com/#organization' },
+  itemListElement: [
+    { '@type': 'Offer', name: 'Enquiry-to-CRM Automation Pilot', price: '499', priceCurrency: 'USD', description: 'One enquiry-to-CRM workflow live in 7 days, 50% upfront, 50% on delivery, credited toward a full package.' },
+    { '@type': 'Offer', name: 'Starter Agent', price: '799', priceCurrency: 'USD', description: 'Single-workflow automation agent, 7-day delivery.' },
+    { '@type': 'Offer', name: 'Growth Automation Fleet', price: '1799', priceCurrency: 'USD', description: 'Multi-step automation pipeline with CRM sync.' },
+    { '@type': 'Offer', name: 'Full AI Partner Pipeline', price: '3499', priceCurrency: 'USD', description: 'Multi-agent automation with human review gates.' },
+  ],
+};
 
 export default function PricingPage() {
   return (
@@ -141,12 +149,13 @@ export default function PricingPage() {
       </div>
 
       <StaticHeader />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <main id="main" className="relative z-10 pt-16 pb-24">
         {/* ============================================================ */}
         {/* HERO SECTION                                                */}
         {/* ============================================================ */}
-        <section className="max-w-7xl mx-auto px-6 text-center pt-8 pb-16">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 text-center pt-8 pb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 text-[#FF5A5F] text-xs font-semibold uppercase tracking-wider mb-6">
             <Zap className="w-3.5 h-3.5" />
             <span>Flat-Rate Pricing, Agreed in Writing</span>
@@ -165,20 +174,20 @@ export default function PricingPage() {
         {/* ============================================================ */}
         {/* 3-TIER PRICING GRID                                         */}
         {/* ============================================================ */}
-        <section className="max-w-7xl mx-auto px-6 mb-24">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 mb-24">
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8 items-stretch">
             {TIERS.map((tier) => (
               <div
                 key={tier.id}
-                className={`rounded-3xl p-8 sm:p-10 flex flex-col justify-between transition-all duration-300 relative overflow-hidden backdrop-blur-xl ${
+                className={`rounded-3xl p-5 sm:p-8 sm:p-10 flex flex-col justify-between transition-all duration-300 relative overflow-hidden backdrop-blur-xl ${
                   tier.popular
-                    ? 'bg-gradient-to-b from-[#141824] to-[#0D1117] border-2 border-[#FF5A5F] shadow-[0_0_40px_rgba(255,90,95,0.15)] -translate-y-2'
+                    ? 'bg-gradient-to-b from-[#141824] to-[#0D1117] border-2 border-[#FF5A5F] shadow-[0_0_40px_rgba(255,90,95,0.15)] md:-translate-y-2'
                     : 'bg-gradient-to-b from-[#0D1117] to-[#090A0F] border border-white/10 hover:border-white/20'
                 }`}
               >
                 {/* Popular Pill */}
                 {tier.popular && (
-                  <div className="absolute top-0 right-8 bg-[#FF5A5F] text-white text-[11px] font-bold font-space uppercase tracking-widest px-4 py-1 rounded-b-xl shadow-md">
+                  <div className="absolute top-0 right-8 bg-[#D9363E] text-white text-[11px] font-bold font-space uppercase tracking-widest px-4 py-1 rounded-b-xl shadow-md">
                     {tier.badge}
                   </div>
                 )}
@@ -186,7 +195,7 @@ export default function PricingPage() {
                 <div className="space-y-6">
                   <div>
                     {!tier.popular && (
-                      <span className="text-xs font-mono uppercase tracking-wider text-zinc-500 block mb-1">
+                      <span className="text-xs font-mono uppercase tracking-wider text-zinc-400 block mb-1">
                         {tier.badge}
                       </span>
                     )}
@@ -229,14 +238,14 @@ export default function PricingPage() {
 
                 {/* Bottom CTA */}
                 <div className="pt-8 mt-8 border-t border-white/10 space-y-3">
-                  <div className="text-[11px] text-zinc-500 font-mono text-center">
+                  <div className="text-[11px] text-zinc-400 font-mono text-center">
                     {tier.targetAudience}
                   </div>
                   <Link
-                    href={`/#contact?tier=${tier.id}`}
+                    href={`/?tier=${tier.id}#contact`}
                     className={`w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl font-bold text-xs uppercase tracking-wider transition-all shadow-lg group ${
                       tier.popular
-                        ? 'bg-[#FF5A5F] hover:bg-[#ff4247] text-white shadow-[#FF5A5F]/20 hover:shadow-[#FF5A5F]/40'
+                        ? 'bg-[#D9363E] hover:bg-[#C22E35] text-white shadow-[#FF5A5F]/20 hover:shadow-[#FF5A5F]/40'
                         : 'bg-white/10 hover:bg-white/20 text-white border border-white/10'
                     }`}
                   >
@@ -260,7 +269,7 @@ export default function PricingPage() {
         {/* ============================================================ */}
         {/* INTERACTIVE ROI CALCULATOR SECTION                          */}
         {/* ============================================================ */}
-        <section className="max-w-7xl mx-auto px-6 mb-24">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 mb-24">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <h2 className="text-2xl sm:text-4xl font-black font-space text-white tracking-tight">
               Model Your Return On Investment
@@ -276,14 +285,14 @@ export default function PricingPage() {
         {/* ============================================================ */}
         {/* COMPREHENSIVE COMPARISON MATRIX                             */}
         {/* ============================================================ */}
-        <section className="max-w-6xl mx-auto px-6 mb-24">
-          <div className="bg-gradient-to-b from-[#0D1117] to-[#090A0F] border border-white/10 rounded-3xl p-8 sm:p-12 shadow-2xl overflow-hidden backdrop-blur-xl">
+        <section className="max-w-6xl mx-auto px-4 sm:px-6 mb-24">
+          <div className="bg-gradient-to-b from-[#0D1117] to-[#090A0F] border border-white/10 rounded-3xl p-5 sm:p-8 lg:p-12 shadow-2xl overflow-hidden backdrop-blur-xl">
             <h2 className="text-2xl sm:text-3xl font-black font-space text-white tracking-tight mb-8 text-center">
               Detailed Architecture Feature Matrix
             </h2>
 
             <div className="overflow-x-auto">
-              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+              <table className="w-full min-w-[560px] text-left border-collapse text-xs sm:text-sm">
                 <thead>
                   <tr className="border-b border-white/10 text-zinc-400 font-mono uppercase tracking-wider text-[11px]">
                     <th className="py-4 px-4 font-semibold">Feature / Capability</th>
@@ -318,7 +327,7 @@ export default function PricingPage() {
         {/* ============================================================ */}
         {/* PAYMENT METHODS & BILLING ASSURANCE                         */}
         {/* ============================================================ */}
-        <section className="max-w-5xl mx-auto px-6 text-center space-y-6">
+        <section className="max-w-5xl mx-auto px-4 sm:px-6 text-center space-y-6">
           <div className="p-8 rounded-3xl bg-white/[0.02] border border-white/5 space-y-4">
             <h3 className="text-xl font-bold font-space text-white">
               Accepted Payment Methods &amp; Invoicing

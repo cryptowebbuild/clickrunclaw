@@ -19,7 +19,7 @@ import {
 
 import StaticHeader from '@/app/components/StaticHeader';
 import Footer from '@/app/components/Footer';
-import { BLOG_POSTS, BlogPost } from '@/lib/blog';
+import type { BlogPostMeta } from '@/lib/blog';
 
 const CATEGORIES = [
   'All',
@@ -29,11 +29,13 @@ const CATEGORIES = [
   'ROI & Finance',
 ] as const;
 
-export default function BlogIndexPage() {
+export default function BlogIndexPage({ posts }: { posts: BlogPostMeta[] }) {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState<string>('');
 
-  const filteredPosts = BLOG_POSTS.filter((post) => {
+  const showFeatured = searchQuery === '' && selectedCategory === 'All';
+  const filteredPosts = posts.filter((post) => {
+    if (showFeatured && post.slug === posts[0]?.slug) return false;
     const matchesCategory =
       selectedCategory === 'All' || post.category === selectedCategory;
     const matchesSearch =
@@ -43,7 +45,7 @@ export default function BlogIndexPage() {
     return matchesCategory && matchesSearch;
   });
 
-  const featuredPost = BLOG_POSTS[0];
+  const featuredPost = posts[0];
 
   return (
     <div className="min-h-screen bg-[#090A0F] text-zinc-100 selection:bg-[#FF5A5F]/30 selection:text-white font-sans relative overflow-x-hidden">
@@ -54,35 +56,35 @@ export default function BlogIndexPage() {
 
       <StaticHeader />
 
-      <main id="main" className="relative z-10 pt-16 pb-24">
+      <main id="main" className="relative z-10 pt-10 sm:pt-16 pb-20 sm:pb-24">
         {/* ============================================================ */}
         {/* HERO SECTION                                                */}
         {/* ============================================================ */}
-        <section className="max-w-7xl mx-auto px-6 text-center pt-8 pb-14">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 text-center pt-6 sm:pt-8 pb-12 sm:pb-14">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 text-[#FF5A5F] text-xs font-semibold uppercase tracking-wider mb-6">
             <BookOpen className="w-3.5 h-3.5" />
             <span>Automation Research &amp; Engineering Intel</span>
           </div>
 
-          <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-space text-white tracking-tight leading-[1.1] max-w-4xl mx-auto mb-6">
+          <h1 className="text-[2.35rem] sm:text-6xl md:text-7xl font-black font-space text-white tracking-tight leading-[1.1] max-w-4xl mx-auto mb-6">
             Deep Technical Intel on <br className="hidden sm:block" />
             <span className="text-[#FF5A5F]">Automation for EU Small Businesses</span>
           </h1>
 
-          <p className="text-base sm:text-lg text-zinc-400 max-w-2xl mx-auto font-normal leading-relaxed mb-10">
+          <p className="text-lg text-zinc-300 max-w-2xl mx-auto font-normal leading-[1.7] mb-10">
             Practical blueprints on GDPR, automation ROI math, and deploying AI agents on European infrastructure — example workflows are labelled as examples, not client results.
           </p>
 
           {/* Search & Filter Bar */}
           <div className="max-w-3xl mx-auto space-y-4">
             <div className="relative">
-              <Search className="w-4 h-4 text-zinc-500 absolute left-4 top-1/2 -translate-y-1/2" />
+              <Search className="w-4 h-4 text-zinc-400 absolute left-4 top-1/2 -translate-y-1/2" />
               <input
-                type="text"
+                type="search"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search technical blueprints, GDPR compliance, ROI math, or example workflows..."
-                className="w-full bg-[#111318] border border-white/10 rounded-2xl pl-11 pr-4 py-3.5 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-[#FF5A5F] focus:ring-1 focus:ring-[#FF5A5F] transition-all"
+                placeholder="Search articles..." aria-label="Search articles"
+                className="min-h-[52px] w-full bg-[#111318] border border-white/10 rounded-2xl pl-11 pr-4 py-3.5 text-base text-white placeholder-zinc-400 focus:outline-none focus:border-[#FF5A5F] focus:ring-1 focus:ring-[#FF5A5F] transition-all"
               />
             </div>
 
@@ -95,9 +97,10 @@ export default function BlogIndexPage() {
                     key={cat}
                     type="button"
                     onClick={() => setSelectedCategory(cat)}
-                    className={`px-4 py-1.5 rounded-full text-xs font-mono font-medium transition-all cursor-pointer ${
+                    aria-pressed={isSelected}
+                    className={`inline-flex min-h-11 items-center px-4 py-2.5 rounded-full text-[13px] font-mono font-medium transition-all cursor-pointer ${
                       isSelected
-                        ? 'bg-[#FF5A5F] text-white shadow-md shadow-[#FF5A5F]/20'
+                        ? 'bg-[#D9363E] text-white shadow-md shadow-[#FF5A5F]/20'
                         : 'bg-white/5 text-zinc-400 hover:text-white hover:bg-white/10 border border-white/5'
                     }`}
                   >
@@ -112,10 +115,10 @@ export default function BlogIndexPage() {
         {/* ============================================================ */}
         {/* FEATURED POST HERO CARD (WHEN NO SEARCH FILTER)             */}
         {/* ============================================================ */}
-        {searchQuery === '' && selectedCategory === 'All' && (
-          <section className="max-w-6xl mx-auto px-6 mb-16">
-            <div className="bg-gradient-to-b from-[#141824] to-[#0D1117] border-2 border-[#FF5A5F]/60 rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden backdrop-blur-xl">
-              <div className="absolute -top-3 left-8 bg-[#FF5A5F] text-white text-[10px] font-black uppercase tracking-wider px-3.5 py-1 rounded-full shadow-md">
+        {showFeatured && (
+          <section className="max-w-6xl mx-auto px-4 sm:px-6 mb-14 sm:mb-16">
+            <div className="bg-gradient-to-b from-[#141824] to-[#0D1117] border-2 border-[#FF5A5F]/60 rounded-3xl p-6 pt-9 sm:p-12 shadow-2xl relative overflow-hidden backdrop-blur-xl">
+              <div className="absolute -top-3 left-5 sm:left-8 max-w-[calc(100%-2.5rem)] truncate bg-[#D9363E] text-white text-[10px] font-black uppercase tracking-wider px-3.5 py-1 rounded-full shadow-md">
                 Featured Flagship Research
               </div>
 
@@ -139,7 +142,7 @@ export default function BlogIndexPage() {
                     </Link>
                   </h2>
 
-                  <p className="text-sm text-zinc-300 leading-relaxed font-normal">
+                  <p className="text-base sm:text-lg text-zinc-200 leading-[1.75] font-normal">
                     {featuredPost.excerpt}
                   </p>
 
@@ -147,7 +150,7 @@ export default function BlogIndexPage() {
                     {featuredPost.keywords.slice(0, 4).map((kw) => (
                       <span
                         key={kw}
-                        className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-mono text-zinc-400"
+                        className="px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-mono text-zinc-300 break-all"
                       >
                         #{kw}
                       </span>
@@ -157,14 +160,14 @@ export default function BlogIndexPage() {
 
                 <div className="lg:col-span-4 flex flex-col justify-between h-full space-y-6 bg-black/40 p-6 rounded-2xl border border-white/10">
                   <div className="space-y-3">
-                    <div className="text-[11px] font-mono uppercase tracking-wider text-zinc-500">
+                    <div className="text-[11px] font-mono uppercase tracking-wider text-zinc-400">
                       Author &bull; Peer Reviewed
                     </div>
                     <div className="flex items-center gap-3">
                       <div className="w-10 h-10 rounded-full border border-white/10 overflow-hidden bg-[#090A0F] flex items-center justify-center shrink-0">
                         <Image
                           src={featuredPost.author.avatar}
-                          alt={featuredPost.author.name}
+                          alt=""
                           width={40}
                           height={40}
                           className="object-contain"
@@ -183,7 +186,7 @@ export default function BlogIndexPage() {
 
                   <Link
                     href={`/blog/${featuredPost.slug}`}
-                    className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-xs uppercase tracking-wider transition-all shadow-lg shadow-[#FF5A5F]/20 group"
+                    className="w-full inline-flex min-h-[52px] items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-[#D9363E] hover:bg-[#C22E35] text-white font-bold text-xs uppercase tracking-wider transition-all shadow-lg shadow-[#FF5A5F]/20 group"
                   >
                     <span>Read Full Blueprint</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
@@ -197,12 +200,12 @@ export default function BlogIndexPage() {
         {/* ============================================================ */}
         {/* ARTICLES GRID                                               */}
         {/* ============================================================ */}
-        <section className="max-w-6xl mx-auto px-6 mb-24">
+        <section className="max-w-6xl mx-auto px-4 sm:px-6 mb-20 sm:mb-24">
           <div className="flex items-center justify-between mb-8 pb-4 border-b border-white/10">
             <h2 className="text-xl sm:text-2xl font-black font-space text-white">
               {selectedCategory === 'All' ? 'All Engineering Articles' : `${selectedCategory} Articles`}
             </h2>
-            <span className="text-xs font-mono text-zinc-500">
+            <span className="text-xs font-mono text-zinc-400" aria-live="polite">
               {filteredPosts.length} {filteredPosts.length === 1 ? 'Article' : 'Articles'}
             </span>
           </div>
@@ -218,14 +221,14 @@ export default function BlogIndexPage() {
               {filteredPosts.map((post) => (
                 <article
                   key={post.slug}
-                  className="bg-gradient-to-b from-[#0D1117] to-[#090A0F] border border-white/10 rounded-3xl p-7 sm:p-8 hover:border-white/20 transition-all shadow-xl flex flex-col justify-between group"
+                  className="bg-gradient-to-b from-[#0D1117] to-[#090A0F] border border-white/10 rounded-3xl p-6 sm:p-8 hover:border-white/20 transition-all shadow-xl flex flex-col justify-between group"
                 >
                   <div className="space-y-4">
                     <div className="flex items-center justify-between text-xs font-mono">
                       <span className="text-[#FF5A5F] font-bold bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 px-2.5 py-0.5 rounded-full">
                         {post.category}
                       </span>
-                      <span className="text-zinc-500 flex items-center gap-1">
+                      <span className="text-zinc-400 flex items-center gap-1">
                         <Clock className="w-3 h-3" />
                         {post.readTime}
                       </span>
@@ -237,13 +240,13 @@ export default function BlogIndexPage() {
                       </Link>
                     </h3>
 
-                    <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed line-clamp-3">
+                    <p className="text-[15px] sm:text-base text-zinc-300 leading-[1.7] line-clamp-3">
                       {post.excerpt}
                     </p>
                   </div>
 
                   <div className="pt-6 mt-6 border-t border-white/10 flex items-center justify-between">
-                    <div className="text-[11px] font-mono text-zinc-500">
+                    <div className="text-[11px] font-mono text-zinc-400">
                       {new Date(post.publishedAt).toLocaleDateString('en-US', {
                         month: 'short',
                         day: 'numeric',
@@ -253,7 +256,7 @@ export default function BlogIndexPage() {
 
                     <Link
                       href={`/blog/${post.slug}`}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FF5A5F] group-hover:translate-x-0.5 transition-transform"
+                      className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-[#ff8589] group-hover:translate-x-0.5 transition-transform"
                     >
                       <span>Read Article</span>
                       <ChevronRight className="w-3.5 h-3.5" />
@@ -268,18 +271,18 @@ export default function BlogIndexPage() {
         {/* ============================================================ */}
         {/* BOTTOM HIGH-CONVERTING CTA BANNER                           */}
         {/* ============================================================ */}
-        <section className="max-w-4xl mx-auto px-6 text-center">
-          <div className="p-10 rounded-3xl bg-gradient-to-b from-[#141824] to-[#0D1117] border border-white/10 space-y-6 shadow-2xl">
+        <section className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+          <div className="p-6 sm:p-10 rounded-3xl bg-gradient-to-b from-[#141824] to-[#0D1117] border border-white/10 space-y-6 shadow-2xl">
             <h3 className="text-2xl sm:text-4xl font-black font-space text-white tracking-tight">
               Turn Knowledge Into Deployed Code
             </h3>
-            <p className="text-sm text-zinc-400 max-w-lg mx-auto leading-relaxed">
+            <p className="text-base text-zinc-300 max-w-lg mx-auto leading-[1.7]">
               Every workflow documented in our research hub can be built for your company, starting with a $499 pilot live in 7 days.
             </p>
             <div className="pt-2">
               <Link
                 href="/#contact"
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-sm uppercase tracking-wider transition-all shadow-xl shadow-[#FF5A5F]/20 hover:scale-105"
+                className="inline-flex min-h-[52px] w-full sm:w-auto items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#D9363E] hover:bg-[#C22E35] text-white font-bold text-sm uppercase tracking-wider transition-all shadow-xl shadow-[#FF5A5F]/20 hover:scale-105"
               >
                 <Sparkles className="w-4 h-4" />
                 <span>Submit 8-Minute Project Brief</span>

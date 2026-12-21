@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import {
@@ -43,10 +43,22 @@ const LiveAgentDemo = dynamic(() => import('@/components/LiveAgentDemo'), {
 const RoiCalculator = dynamic(() => import('@/components/RoiCalculator'), {
   loading: () => <div className="h-[380px] w-full animate-pulse rounded-3xl border border-white/10 bg-[#111318]" aria-hidden="true" />,
 })
-import { BLOG_POSTS } from '@/lib/blog'
+import type { BlogPostMeta } from '@/lib/blog'
 
-export default function LandingPage() {
+export default function LandingPage({ latestPosts }: { latestPosts: BlogPostMeta[] }) {
   const [selectedTier, setSelectedTier] = useState<PackageTier>('pilot')
+
+  // Pricing/case-study CTAs link to /?tier=growth#contact — preselect that
+  // tier in the brief form. Read client-side so the page stays static.
+  useEffect(() => {
+    const tier = new URLSearchParams(window.location.search).get('tier')
+    const tiers: PackageTier[] = ['pilot', 'starter', 'growth', 'enterprise', 'custom']
+    if (tier && tiers.includes(tier as PackageTier)) {
+      // One-time sync from the URL after mount; page itself stays static.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setSelectedTier(tier as PackageTier)
+    }
+  }, [])
 
   const handleSelectTier = (
     tier: 'pilot' | 'starter' | 'growth' | 'enterprise' | 'custom'
@@ -79,7 +91,7 @@ export default function LandingPage() {
            
             className="mb-6 relative rise"
           >
-            <div className="absolute inset-0 bg-[#FF5A5F] rounded-full blur-[60px] opacity-20" />
+            <div className="absolute inset-0 bg-[#D9363E] rounded-full blur-[60px] opacity-20" />
             <div className="relative w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border border-white/10 bg-[#0D1117] shadow-2xl flex items-center justify-center">
               <Image
                 src="/mascot-288.webp"
@@ -140,7 +152,7 @@ export default function LandingPage() {
           >
             <Link
               href="#contact"
-              className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-base transition-all shadow-[0_4px_25px_rgba(255,90,95,0.4)] hover:scale-[1.02] active:scale-[0.98]"
+              className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#D9363E] hover:bg-[#C22E35] text-white font-bold text-base transition-all shadow-[0_4px_25px_rgba(255,90,95,0.4)] hover:scale-[1.02] active:scale-[0.98]"
             >
               <Sparkles className="w-4 h-4" />
               <span>Start the $499 Pilot</span>
@@ -227,7 +239,7 @@ export default function LandingPage() {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <span className="text-xl">🇩🇪</span>
-                    <span className="text-xs font-mono text-zinc-500 uppercase tracking-wider">Example &bull; Invoice Automation</span>
+                    <span className="text-xs font-mono text-zinc-400 uppercase tracking-wider">Example &bull; Invoice Automation</span>
                   </div>
                   <h3 className="text-xl font-bold font-space text-white">
                     Invoice Extraction Without Manual Re-Typing
@@ -255,7 +267,7 @@ export default function LandingPage() {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <span className="text-xl">🇸🇪</span>
-                    <span className="text-xs font-mono text-zinc-500 uppercase tracking-wider">Example &bull; E-Commerce Support</span>
+                    <span className="text-xs font-mono text-zinc-400 uppercase tracking-wider">Example &bull; E-Commerce Support</span>
                   </div>
                   <h3 className="text-xl font-bold font-space text-white">
                     Instant Answers to “Where Is My Order?”
@@ -283,7 +295,7 @@ export default function LandingPage() {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <span className="text-xl">🇳🇱</span>
-                    <span className="text-xs font-mono text-zinc-500 uppercase tracking-wider">Example &bull; Speed-to-Lead</span>
+                    <span className="text-xs font-mono text-zinc-400 uppercase tracking-wider">Example &bull; Speed-to-Lead</span>
                   </div>
                   <h3 className="text-xl font-bold font-space text-white">
                     Every Enquiry Answered in Minutes, Not Hours
@@ -376,7 +388,7 @@ export default function LandingPage() {
 
               {/* Service 2 */}
               <div className="bg-[#111318] border-2 border-[#FF5A5F] rounded-3xl p-8 space-y-6 shadow-[0_0_35px_rgba(255,90,95,0.15)] flex flex-col justify-between relative scale-100 lg:-translate-y-2">
-                <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#FF5A5F] text-white text-[10px] font-black uppercase tracking-wider px-4 py-1 rounded-full shadow-md">
+                <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#D9363E] text-white text-[10px] font-black uppercase tracking-wider px-4 py-1 rounded-full shadow-md">
                   Most Requested Architecture
                 </div>
                 <div className="space-y-4">
@@ -391,7 +403,7 @@ export default function LandingPage() {
                   </p>
                   <ul className="space-y-2.5 pt-2">
                     {[
-                      'Sub-400ms webhook validation & execution',
+                      'Fast webhook validation — measured in your pilot',
                       'Real-time Slack / Discord executive alerts',
                       'Automated CRM deal pipeline creation',
                       'Meta CAPI & GA4 server-side tracking',
@@ -406,7 +418,7 @@ export default function LandingPage() {
                 <button
                   type="button"
                   onClick={() => handleSelectTier('growth')}
-                  className="w-full py-3 rounded-xl bg-[#FF5A5F] hover:bg-[#ff4247] text-xs font-bold text-white transition-colors cursor-pointer text-center shadow-md"
+                  className="w-full py-3 rounded-xl bg-[#D9363E] hover:bg-[#C22E35] text-xs font-bold text-white transition-colors cursor-pointer text-center shadow-md"
                 >
                   Configure Growth Fleet ($1,799)
                 </button>
@@ -598,7 +610,7 @@ export default function LandingPage() {
                 <p className="text-sm text-zinc-400 max-w-xl">One enquiry-to-CRM workflow, live in 7 days. 50% upfront, 50% on delivery, success criteria agreed in writing first. Pilot fee credited toward any full package below.</p>
                 <p className="text-sm max-w-xl"><span className="font-bold text-emerald-400">Your users&rsquo; data will not leave Europe.</span> <span className="text-zinc-400">We set your automation up on a European server, so your customer data stays in Europe.</span></p>
               </div>
-              <button type="button" onClick={() => handleSelectTier('pilot')} className="shrink-0 px-8 py-4 rounded-full bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-sm transition-all cursor-pointer">Select the $499 Pilot</button>
+              <button type="button" onClick={() => handleSelectTier('pilot')} className="shrink-0 px-8 py-4 rounded-full bg-[#D9363E] hover:bg-[#C22E35] text-white font-bold text-sm transition-all cursor-pointer">Select the $499 Pilot</button>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
@@ -658,7 +670,7 @@ export default function LandingPage() {
 
               {/* Tier 2: Growth Funnel (Most Popular) */}
               <div className="bg-[#111318] border-2 border-[#FF5A5F] rounded-3xl p-8 flex flex-col justify-between shadow-[0_0_35px_rgba(255,90,95,0.15)] relative scale-100 lg:-translate-y-2">
-                <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#FF5A5F] text-white text-[11px] font-black uppercase tracking-wider px-4 py-1 rounded-full shadow-lg">
+                <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#D9363E] text-white text-[11px] font-black uppercase tracking-wider px-4 py-1 rounded-full shadow-lg">
                   Most Popular
                 </div>
 
@@ -708,7 +720,7 @@ export default function LandingPage() {
                 <button
                   type="button"
                   onClick={() => handleSelectTier('growth')}
-                  className="w-full py-3.5 rounded-full bg-[#FF5A5F] hover:bg-[#ff4247] text-sm font-bold text-white transition-all shadow-[0_4px_20px_rgba(255,90,95,0.4)] cursor-pointer text-center hover:scale-[1.01]"
+                  className="w-full py-3.5 rounded-full bg-[#D9363E] hover:bg-[#C22E35] text-sm font-bold text-white transition-all shadow-[0_4px_20px_rgba(255,90,95,0.4)] cursor-pointer text-center hover:scale-[1.01]"
                 >
                   Select Growth Brief ($1,799)
                 </button>
@@ -812,7 +824,7 @@ export default function LandingPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {BLOG_POSTS.slice(0, 3).map((post) => (
+              {latestPosts.map((post) => (
                 <article
                   key={post.slug}
                   className="bg-[#111318] border border-white/10 rounded-3xl p-7 hover:border-white/20 transition-all shadow-xl flex flex-col justify-between group"
@@ -822,7 +834,7 @@ export default function LandingPage() {
                       <span className="text-[#FF5A5F] font-bold bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 px-2.5 py-0.5 rounded-full">
                         {post.category}
                       </span>
-                      <span className="text-zinc-500 flex items-center gap-1">
+                      <span className="text-zinc-400 flex items-center gap-1">
                         <Clock className="w-3 h-3" />
                         {post.readTime}
                       </span>
@@ -838,7 +850,7 @@ export default function LandingPage() {
                   </div>
 
                   <div className="pt-6 mt-6 border-t border-white/10 flex items-center justify-between">
-                    <span className="text-[11px] font-mono text-zinc-500">
+                    <span className="text-[11px] font-mono text-zinc-400">
                       {new Date(post.publishedAt).toLocaleDateString('en-US', {
                         month: 'short',
                         day: 'numeric',
@@ -881,7 +893,7 @@ export default function LandingPage() {
             <div className="space-y-4">
               <FAQItem
                 question="Where is customer and workflow data hosted?"
-                answer="Hosting and data residency are agreed in writing before we start, based on what your workflow needs. Your business data is kept isolated and is never used to train foundation models."
+                answer="Your users' data will not leave Europe. We set your automation up on a European server, with hosting and data residency agreed in writing before we start. Your business data is kept isolated and is never used to train foundation models."
               />
 
               <FAQItem
@@ -940,7 +952,7 @@ export default function LandingPage() {
             />
 
             {/* Direct Email Fallback */}
-            <div className="text-center text-xs text-zinc-500">
+            <div className="text-center text-xs text-zinc-400">
               Prefer direct email instead of a web form? Send your requirements directly to{' '}
               <a
                 href="mailto:support@clickrunclaw.com"
@@ -971,28 +983,26 @@ function FAQItem({ question, answer }: { question: string; answer: string }) {
         id={buttonId}
         aria-expanded={isOpen}
         aria-controls={panelId}
-        className="w-full px-6 md:px-8 py-5 md:py-6 flex items-center justify-between text-left focus:outline-none group cursor-pointer"
+        className="flex min-h-14 w-full items-center justify-between px-5 py-5 text-left group cursor-pointer sm:px-8 md:py-6"
       >
-        <span className="font-bold text-base md:text-lg font-space text-white group-hover:text-[#FF5A5F] transition-colors pr-4">
+        <h3 className="font-bold text-base md:text-lg font-space text-white group-hover:text-[#FF5A5F] transition-colors pr-4">
           {question}
-        </span>
+        </h3>
         <div
           className={`w-8 h-8 rounded-full flex items-center justify-center border transition-all shrink-0 ${
             isOpen
-              ? 'bg-[#FF5A5F] border-[#FF5A5F] rotate-180 text-white'
+              ? 'bg-[#D9363E] border-[#D9363E] rotate-180 text-white'
               : 'border-white/10 bg-white/5 text-zinc-400 group-hover:text-white'
           }`}
         >
           <ChevronDown className="w-4 h-4" />
         </div>
       </button>
-      {isOpen && (
-        <div id={panelId} role="region" aria-labelledby={buttonId} className="panel-in">
-          <div className="px-6 md:px-8 pb-6 text-zinc-400 text-sm leading-relaxed border-t border-white/5 pt-4">
-            {answer}
-          </div>
+      <div id={panelId} aria-labelledby={buttonId} hidden={!isOpen} className="panel-in">
+        <div className="px-5 sm:px-8 pb-6 text-zinc-300 text-base leading-[1.75] border-t border-white/5 pt-4">
+          {answer}
         </div>
-      )}
+      </div>
     </div>
   )
 }

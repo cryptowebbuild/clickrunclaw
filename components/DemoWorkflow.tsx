@@ -125,7 +125,7 @@ export default function DemoWorkflow() {
           <span className="text-zinc-400">&ldquo;{submitted.msg}&rdquo;</span>
         </div>,
         <div key="p2">
-          <div className="mb-2 text-xs text-zinc-500">
+          <div className="mb-2 text-xs text-zinc-400">
             From: Harbour &amp; Pine Kitchens &lt;hello@harbourandpine.example&gt; · To:{' '}
             {submitted.email}
             <SimTag>simulated email</SimTag>
@@ -143,21 +143,21 @@ export default function DemoWorkflow() {
           <br />— The Harbour &amp; Pine team
         </div>,
         <dl key="p3" className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1">
-          <dt className="text-zinc-500">Name</dt>
+          <dt className="text-zinc-400">Name</dt>
           <dd className="font-semibold text-white">{submitted.name}</dd>
-          <dt className="text-zinc-500">Email</dt>
+          <dt className="text-zinc-400">Email</dt>
           <dd className="break-words font-semibold text-white">{submitted.email}</dd>
-          <dt className="text-zinc-500">Service</dt>
+          <dt className="text-zinc-400">Service</dt>
           <dd className="font-semibold text-white">{submitted.service}</dd>
-          <dt className="text-zinc-500">Source</dt>
+          <dt className="text-zinc-400">Source</dt>
           <dd className="font-semibold text-white">Website form</dd>
-          <dt className="text-zinc-500">Status</dt>
+          <dt className="text-zinc-400">Status</dt>
           <dd>
             <span className="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-xs font-bold text-emerald-400">
               New lead
             </span>
           </dd>
-          <dt className="text-zinc-500">Received</dt>
+          <dt className="text-zinc-400">Received</dt>
           <dd className="font-semibold text-white">Today, {time}</dd>
         </dl>,
         <div key="p4">
@@ -168,7 +168,7 @@ export default function DemoWorkflow() {
           CRM.
         </div>,
         <div key="p5">
-          <div className="mb-2 text-xs text-zinc-500">
+          <div className="mb-2 text-xs text-zinc-400">
             Scheduled automatically
             <SimTag>simulated email</SimTag>
           </div>
@@ -178,7 +178,7 @@ export default function DemoWorkflow() {
           <br />— The Harbour &amp; Pine team
         </div>,
         <div key="p6">
-          <div className="mb-2 text-xs text-zinc-500">
+          <div className="mb-2 text-xs text-zinc-400">
             Sent when job marked done
             <SimTag>simulated email</SimTag>
           </div>
@@ -189,7 +189,7 @@ export default function DemoWorkflow() {
     : [];
 
   const inputCls =
-    'w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-base text-white placeholder:text-zinc-500 focus:outline-2 focus:outline-amber-400';
+    'w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-base text-white placeholder:text-zinc-400 focus:outline-2 focus:outline-amber-400';
   const labelCls = 'mt-4 mb-1.5 block text-sm font-semibold text-zinc-200';
   const errCls = 'mt-1 min-h-[18px] text-[13px] text-red-300';
 
@@ -398,7 +398,7 @@ export default function DemoWorkflow() {
         </a>
       </div>
 
-      <p className="mt-8 text-center text-[13px] text-zinc-500">
+      <p className="mt-8 text-center text-[13px] text-zinc-400">
         ClickRunClaw · Founder: Shagar Ahmed · Demo simulation only — fictional business, no data
         collected, no trackers.
       </p>

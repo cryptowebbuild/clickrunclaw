@@ -43,7 +43,7 @@ export default function StaticHeader() {
 
   return (
     <>
-      <div className="relative z-50 border-b border-white/10 bg-zinc-950 px-3 py-2 text-center text-[10px] font-semibold uppercase tracking-[0.14em] text-white sm:text-[11px]">
+      <div className="relative z-50 border-b border-white/10 bg-zinc-950 px-3 py-2 text-center text-[11px] font-semibold uppercase tracking-[0.12em] text-white">
         <span className="mr-1.5 font-bold text-[#FF5A5F]">EU</span>
         <span className="hidden sm:inline">Hosting agreed in writing</span>
         <span className="sm:hidden">Hosting agreed in writing</span>
@@ -93,7 +93,7 @@ export default function StaticHeader() {
                   <span
                     aria-hidden="true"
                     className={`absolute inset-x-0 -bottom-0.5 h-px transition-colors ${
-                      active ? 'bg-[#FF5A5F]' : 'bg-transparent'
+                      active ? 'bg-[#D9363E]' : 'bg-transparent'
                     }`}
                   />
                 </Link>
@@ -104,7 +104,7 @@ export default function StaticHeader() {
           <div className="hidden items-center gap-3 lg:flex">
             <Link
               href="/#contact"
-              className="flex h-10 items-center justify-center gap-2 rounded-full bg-[#FF5A5F] px-5 text-[11px] font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-[#ff4247]"
+              className="flex h-10 items-center justify-center gap-2 rounded-full bg-[#D9363E] px-5 text-[11px] font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-[#C22E35]"
             >
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Deploy Custom Agent</span>
@@ -135,7 +135,7 @@ export default function StaticHeader() {
             <div className="flex flex-col text-sm font-semibold uppercase tracking-wider font-space text-zinc-300">
               <Link
                 href="/"
-                className="rounded-lg px-2 py-3 transition-colors hover:bg-white/5 hover:text-[#FF5A5F]"
+                className="flex min-h-12 items-center rounded-lg px-2 py-3 transition-colors hover:bg-white/5 hover:text-[#FF5A5F]"
               >
                 Home
               </Link>
@@ -153,7 +153,7 @@ export default function StaticHeader() {
               ))}
               <Link
                 href="/#contact"
-                className="mt-3 inline-flex h-12 items-center justify-center gap-2 rounded-full bg-[#FF5A5F] px-6 text-xs font-bold uppercase tracking-wider text-white shadow-lg shadow-[#FF5A5F]/20 transition-colors hover:bg-[#ff4247]"
+                className="mt-3 inline-flex h-12 items-center justify-center gap-2 rounded-full bg-[#D9363E] px-6 text-xs font-bold uppercase tracking-wider text-white shadow-lg shadow-[#FF5A5F]/20 transition-colors hover:bg-[#C22E35]"
               >
                 <Sparkles className="h-4 w-4" aria-hidden="true" />
                 <span>Deploy Custom Agent</span>

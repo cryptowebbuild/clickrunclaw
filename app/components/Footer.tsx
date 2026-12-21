@@ -29,19 +29,19 @@ function TelegramIcon({ className = "w-4 h-4" }: { className?: string }) {
 export default function Footer() {
   return (
     <footer className="bg-[#090A0F] text-zinc-400 py-16 border-t border-white/10 relative z-10 selection:bg-[#FF5A5F]/30 selection:text-white">
-      <div className="max-w-7xl mx-auto px-6">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 lg:gap-8 mb-16">
           
           {/* Col 1: Brand & Positioning */}
           <div className="col-span-1 md:col-span-1 space-y-5">
             <Link href="/" className="flex items-center gap-2 font-bold text-xl tracking-tighter font-space text-white group">
               <div className="w-8 h-8 rounded-full border border-white/10 overflow-hidden flex items-center justify-center group-hover:scale-110 transition-transform bg-[#090A0F]">
-                <Image src="/mascot-288.webp" alt="ClickRunClaw Mascot" width={32} height={32} className="object-contain" />
+                <Image src="/mascot-288.webp" alt="" width={32} height={32} className="object-contain" />
               </div>
               <span>ClickRunClaw</span>
             </Link>
             <p className="text-sm font-normal leading-relaxed text-zinc-400 max-w-xs">
-              AI automation studio founded by Shagar Ahmed. Enquiry-to-CRM automations and custom agents for European businesses, from a $499 pilot. Async delivery, hosting agreed in writing.
+              AI automation studio founded by Shagar Ahmed. Enquiry-to-CRM automations and custom agents for European businesses, from a $499 pilot. Async delivery. Your users&rsquo; data will not leave Europe.
             </p>
             <div className="flex items-center gap-2 text-xs font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1.5 rounded-full w-fit">
               <span className="sr-only">Status:</span>
@@ -52,40 +52,40 @@ export default function Footer() {
 
           {/* Col 2: Services & Proof */}
           <div className="col-span-1 md:col-span-1 space-y-4">
-            <h2 className="text-white font-bold font-space text-sm uppercase tracking-wider">Solutions &amp; Intel</h2>
-            <ul className="space-y-3 text-sm">
-              <li><Link href="/services" className="hover:text-[#FF5A5F] transition-colors">Services Hub &amp; Architectures</Link></li>
-              <li><Link href="/case-studies" className="hover:text-[#FF5A5F] transition-colors">Example Workflows</Link></li>
-              <li><Link href="/blog" className="hover:text-[#FF5A5F] transition-colors">Engineering Blog &amp; Intel</Link></li>
-              <li><Link href="/#demo" className="hover:text-[#FF5A5F] transition-colors">Live Interactive Demo</Link></li>
-              <li><Link href="/pricing" className="hover:text-[#FF5A5F] transition-colors">Pricing &amp; ROI Calculator</Link></li>
-              <li><Link href="/#faq" className="hover:text-[#FF5A5F] transition-colors">Frequently Asked Questions</Link></li>
+            <p className="text-white font-bold font-space text-sm uppercase tracking-wider">Solutions &amp; Intel</p>
+            <ul className="space-y-1 text-sm">
+              <li><Link href="/services" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Services Hub &amp; Architectures</Link></li>
+              <li><Link href="/case-studies" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Example Workflows</Link></li>
+              <li><Link href="/blog" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Engineering Blog &amp; Intel</Link></li>
+              <li><Link href="/demo" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Live Interactive Demo</Link></li>
+              <li><Link href="/pricing" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Pricing &amp; ROI Calculator</Link></li>
+              <li><Link href="/#faq" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Frequently Asked Questions</Link></li>
             </ul>
           </div>
 
           {/* Col 3: Protocol & Legal */}
           <div className="col-span-1 md:col-span-1 space-y-4">
-            <h2 className="text-white font-bold font-space text-sm uppercase tracking-wider">Protocol &amp; Security</h2>
-            <ul className="space-y-3 text-sm">
-              <li><Link href="/how-it-works" className="hover:text-[#FF5A5F] transition-colors">The 100% Async Protocol</Link></li>
-              <li><Link href="/security" className="hover:text-[#FF5A5F] transition-colors">EU Security Architecture</Link></li>
-              <li><Link href="/privacy" className="hover:text-[#FF5A5F] transition-colors">Privacy Policy &amp; GDPR</Link></li>
+            <p className="text-white font-bold font-space text-sm uppercase tracking-wider">Protocol &amp; Security</p>
+            <ul className="space-y-1 text-sm">
+              <li><Link href="/how-it-works" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">The 100% Async Protocol</Link></li>
+              <li><Link href="/security" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">EU Security Architecture</Link></li>
+              <li><Link href="/privacy" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Privacy Policy &amp; GDPR</Link></li>
               <li>
-                <span className="text-xs text-zinc-500 block">Your data is never used to train models</span>
+                <span className="text-xs text-zinc-400 block">Your data is never used to train models</span>
               </li>
             </ul>
           </div>
 
           {/* Col 4: Inquiry & Social */}
           <div className="col-span-1 md:col-span-1 space-y-4">
-            <h2 className="text-white font-bold font-space uppercase tracking-wider text-sm">Direct Contact</h2>
+            <p className="text-white font-bold font-space uppercase tracking-wider text-sm">Direct Contact</p>
             <p className="text-xs text-zinc-400 leading-relaxed">
               100% Async written communication. All scoping, proposals, and live sandboxes delivered directly to your inbox.
             </p>
             <div>
               <a
                 href="mailto:support@clickrunclaw.com"
-                className="text-sm font-semibold text-white hover:text-[#FF5A5F] transition-colors flex items-center gap-2"
+                className="flex min-h-11 items-center gap-2 text-sm font-semibold text-white hover:text-[#FF5A5F] transition-colors break-all"
               >
                 <Mail className="w-4 h-4 text-[#FF5A5F]" />
                 <span>support@clickrunclaw.com</span>
@@ -96,7 +96,7 @@ export default function Footer() {
                 href="https://facebook.com/ClickRunClaw"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#FF5A5F] hover:text-white transition-colors duration-300 text-zinc-400"
+                className="flex h-11 w-11 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#D9363E] hover:text-white transition-colors duration-300 text-zinc-400"
                 aria-label="Follow us on Facebook"
               >
                 <FacebookIcon className="w-4 h-4" />
@@ -105,7 +105,7 @@ export default function Footer() {
                 href="https://t.me/ClickRunClaw"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#FF5A5F] hover:text-white transition-colors duration-300 text-zinc-400"
+                className="flex h-11 w-11 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#D9363E] hover:text-white transition-colors duration-300 text-zinc-400"
                 aria-label="Join our Telegram Channel"
               >
                 <TelegramIcon className="w-4 h-4" />
@@ -114,7 +114,7 @@ export default function Footer() {
                 href="https://github.com/cryptowebbuild/clickrunclaw"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#FF5A5F] hover:text-white transition-colors duration-300 text-zinc-400"
+                className="flex h-11 w-11 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-[#D9363E] hover:text-white transition-colors duration-300 text-zinc-400"
                 aria-label="ClickRunClaw source code on GitHub"
               >
                 <GithubIcon className="w-4 h-4" />
@@ -125,11 +125,15 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-zinc-400">
           <p className="font-medium tracking-wide">
             &copy; {new Date().getFullYear()} ClickRunClaw. All rights reserved. EU small businesses &bull; 100% async delivery.
           </p>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+            <a href="/llms.txt" className="flex min-h-11 items-center hover:text-white transition-colors">
+              For AI assistants: llms.txt
+            </a>
+            <span className="flex items-center gap-2">
             <span>Built and operated by</span>
             <a
               href="https://cryptowebbuild.com/"
@@ -139,6 +143,7 @@ export default function Footer() {
             >
               CryptoWebBuild
             </a>
+            </span>
           </div>
         </div>
       </div>

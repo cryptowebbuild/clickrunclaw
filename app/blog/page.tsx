@@ -1,20 +1,13 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/site';
 import BlogIndex from '@/app/components/BlogIndex';
-import { BLOG_POSTS } from '@/lib/blog';
+import { BLOG_POSTS, getBlogPostMeta } from '@/lib/blog';
 
-export const metadata: Metadata = {
-  title: 'Engineering notes | ClickRunClaw',
-  description:
-    'Technical writing from the ClickRunClaw build team: EU data residency, async delivery, invoice reconciliation agents and the unit economics of custom AI.',
-  alternates: { canonical: '/blog' },
-  openGraph: {
-    title: 'Engineering notes | ClickRunClaw',
-    description:
-      'Technical writing on EU data residency, async delivery and the economics of custom AI agents.',
-    url: 'https://clickrunclaw.com/blog',
-    type: 'website',
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Engineering notes | ClickRunClaw",
+  description: "Practical writing on enquiry automation, EU data residency, async delivery and the economics of custom AI agents for small businesses.",
+  path: "/blog",
+});
 
 const blogSchema = {
   '@context': 'https://schema.org',
@@ -40,7 +33,7 @@ export default function BlogPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
       />
-      <BlogIndex />
+      <BlogIndex posts={getBlogPostMeta()} />
     </>
   );
 }

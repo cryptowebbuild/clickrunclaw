@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
 import {
   Play,
   RotateCcw,
@@ -265,8 +264,8 @@ export default function WorkflowSimulator() {
             disabled={isRunning}
             className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-bold text-xs tracking-wider uppercase transition-all shadow-lg ${
               isRunning
-                ? 'bg-zinc-800 text-zinc-500 cursor-not-allowed'
-                : 'bg-[#FF5A5F] hover:bg-[#ff4247] text-white shadow-[#FF5A5F]/20 hover:shadow-[#FF5A5F]/40'
+                ? 'bg-zinc-800 text-zinc-400 cursor-not-allowed'
+                : 'bg-[#D9363E] hover:bg-[#C22E35] text-white shadow-[#FF5A5F]/20 hover:shadow-[#FF5A5F]/40'
             }`}
           >
             <Play className={`w-3.5 h-3.5 ${isRunning ? 'animate-spin' : ''}`} />
@@ -294,6 +293,7 @@ export default function WorkflowSimulator() {
               key={sc.id}
               type="button"
               onClick={() => handleSelectScenario(idx)}
+              aria-pressed={isSelected}
               className={`p-4 rounded-2xl text-left border transition-all relative overflow-hidden ${
                 isSelected
                   ? 'bg-white/[0.08] border-[#FF5A5F] shadow-[0_0_20px_rgba(255,90,95,0.15)]'
@@ -305,12 +305,12 @@ export default function WorkflowSimulator() {
                   Pipeline 0{idx + 1}
                 </span>
                 {isSelected && (
-                  <span className="w-2 h-2 rounded-full bg-[#FF5A5F] animate-pulse" />
+                  <span className="w-2 h-2 rounded-full bg-[#D9363E] animate-pulse" />
                 )}
               </div>
-              <h4 className="text-sm font-bold text-white font-space mb-1">
+              <span className="block text-sm font-bold text-white font-space mb-1">
                 {sc.name}
-              </h4>
+              </span>
               <p className="text-xs text-zinc-400 line-clamp-2 leading-relaxed">
                 {sc.description}
               </p>
@@ -335,10 +335,9 @@ export default function WorkflowSimulator() {
               const isWaiting = activeStep < i && !completed;
 
               return (
-                <motion.div
+                <div
                   key={st.title}
-                  initial={false}
-                  animate={{
+                  style={{
                     borderColor: isCurrent
                       ? 'rgba(255, 90, 95, 0.8)'
                       : isPast
@@ -350,7 +349,7 @@ export default function WorkflowSimulator() {
                       ? 'rgba(52, 211, 153, 0.04)'
                       : 'rgba(255, 255, 255, 0.02)',
                   }}
-                  className="p-4 rounded-2xl border transition-all relative overflow-hidden"
+                  className="p-4 rounded-2xl border transition-all duration-500 relative overflow-hidden"
                 >
                   <div className="flex items-center justify-between mb-2">
                     <div className="flex items-center gap-3">
@@ -359,8 +358,8 @@ export default function WorkflowSimulator() {
                           isPast
                             ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/40'
                             : isCurrent
-                            ? 'bg-[#FF5A5F] text-white animate-pulse'
-                            : 'bg-zinc-800 text-zinc-500'
+                            ? 'bg-[#D9363E] text-white animate-pulse'
+                            : 'bg-zinc-800 text-zinc-400'
                         }`}
                       >
                         {isPast ? <CheckCircle2 className="w-4 h-4" /> : i + 1}
@@ -371,7 +370,7 @@ export default function WorkflowSimulator() {
                     </div>
 
                     <div className="flex items-center gap-2">
-                      <span className="text-xs font-mono text-zinc-500 hidden sm:inline">
+                      <span className="text-xs font-mono text-zinc-400 hidden sm:inline">
                         {st.node}
                       </span>
                       <span
@@ -391,7 +390,7 @@ export default function WorkflowSimulator() {
                   <p className="text-xs text-zinc-400 pl-9 font-mono leading-relaxed">
                     {st.log}
                   </p>
-                </motion.div>
+                </div>
               );
             })}
           </div>
@@ -412,10 +411,10 @@ export default function WorkflowSimulator() {
             </div>
 
             <div className="space-y-2 text-zinc-400 leading-relaxed text-[11px] overflow-y-auto max-h-48 pr-1 scrollbar-thin">
-              <div className="text-zinc-500">
+              <div className="text-zinc-400">
                 [SYSTEM] Container: isolated example workflow
               </div>
-              <div className="text-zinc-500">
+              <div className="text-zinc-400">
                 [SYSTEM] Zero External Model Retention &bull; Example boundary: simulation
               </div>
               <div className="text-zinc-600">

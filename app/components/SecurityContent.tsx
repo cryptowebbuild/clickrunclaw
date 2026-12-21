@@ -1,41 +1,20 @@
-'use client';
-
-import { motion } from 'framer-motion';
 import { Shield, Lock, Server, Cpu, ArrowLeft, Mail, FileCheck, Key } from 'lucide-react';
 import Link from 'next/link';
-import Image from 'next/image';
+import StaticHeader from '@/app/components/StaticHeader';
+import Footer from '@/app/components/Footer';
 
 export default function SecurityPage() {
   return (
-    <div className="min-h-screen bg-[#090A0F] text-zinc-100 selection:bg-[#FF5A5F] selection:text-white font-sans relative overflow-x-hidden">
+    <div className="min-h-screen bg-[#090A0F] text-zinc-100 selection:bg-[#D9363E] selection:text-white font-sans relative overflow-x-hidden">
       {/* Background Dots Overlay */}
       <div className="fixed inset-0 z-0 pointer-events-none opacity-20">
         <div className="absolute inset-0 bg-grid-dots [mask-image:radial-gradient(ellipse_at_center,white,transparent_70%)]" />
       </div>
 
-      {/* Header */}
-      <header className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-[#090A0F]/80 backdrop-blur-xl">
-        <nav className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2 font-bold text-xl tracking-tighter font-space text-white group">
-            <div className="w-8 h-8 rounded-full border border-white/10 overflow-hidden flex items-center justify-center group-hover:scale-110 transition-transform bg-[#090A0F]">
-              <Image src="/mascot.webp" alt="ClickRunClaw Mascot" width={32} height={32} className="object-contain" priority />
-            </div>
-            <span>ClickRunClaw</span>
-          </Link>
-          <Link
-            href="/"
-            className="text-xs font-bold uppercase tracking-widest text-zinc-400 hover:text-[#FF5A5F] transition-colors flex items-center gap-2 group"
-          >
-            <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-            <span>Back to Home</span>
-          </Link>
-        </nav>
-      </header>
+      <StaticHeader />
 
-      <main id="main" className="max-w-6xl mx-auto px-6 pt-36 pb-24 relative z-10">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
+      <main id="main" className="max-w-6xl mx-auto px-4 sm:px-6 pt-12 sm:pt-16 pb-20 relative z-10">
+        <div
           className="text-center mb-20"
         >
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 text-[#FF5A5F] text-xs font-semibold uppercase tracking-wider mb-6">
@@ -49,16 +28,13 @@ export default function SecurityPage() {
           <p className="text-lg text-zinc-400 max-w-2xl mx-auto font-normal leading-relaxed">
             Every workflow is built with isolated execution, access controls, and zero AI model training on your data.
           </p>
-        </motion.div>
+        </div>
 
         {/* Pillars Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
           {/* Feature 1 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-[#111318] border border-white/10 rounded-3xl p-8 hover:border-[#FF5A5F]/30 transition-all shadow-sm"
+          <div
+            className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-8 hover:border-[#FF5A5F]/30 transition-all shadow-sm"
           >
             <div className="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center mb-6 text-emerald-400">
               <Server className="w-7 h-7" />
@@ -67,15 +43,11 @@ export default function SecurityPage() {
             <p className="text-zinc-400 text-sm leading-relaxed font-normal">
               We set your automation up on a European server, so your customer data stays in Europe — with access controls and backups matched to the needs of the workflow.
             </p>
-          </motion.div>
+          </div>
 
           {/* Feature 2 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
-            className="bg-[#111318] border border-white/10 rounded-3xl p-8 hover:border-[#FF5A5F]/30 transition-all shadow-sm"
+          <div
+            className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-8 hover:border-[#FF5A5F]/30 transition-all shadow-sm"
           >
             <div className="w-14 h-14 rounded-2xl bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 flex items-center justify-center mb-6 text-[#FF5A5F]">
               <Cpu className="w-7 h-7" />
@@ -84,15 +56,11 @@ export default function SecurityPage() {
             <p className="text-zinc-400 text-sm leading-relaxed font-normal">
               Each custom agent and live client preview operates inside a dedicated Linux container with strict cgroups and network namespace isolation. Zero shared memory or cross-tenant contamination.
             </p>
-          </motion.div>
+          </div>
 
           {/* Feature 3 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-            className="bg-[#111318] border border-white/10 rounded-3xl p-8 hover:border-[#FF5A5F]/30 transition-all shadow-sm"
+          <div
+            className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-8 hover:border-[#FF5A5F]/30 transition-all shadow-sm"
           >
             <div className="w-14 h-14 rounded-2xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center mb-6 text-blue-400">
               <Lock className="w-7 h-7" />
@@ -101,17 +69,14 @@ export default function SecurityPage() {
             <p className="text-zinc-400 text-sm leading-relaxed font-normal">
               All client API keys, database URLs, and webhook signing secrets are encrypted at rest using AES-256-GCM. Traffic in transit across all endpoints is secured via modern TLS 1.3 encryption.
             </p>
-          </motion.div>
+          </div>
         </div>
 
         {/* Detailed Sections */}
         <div className="space-y-8">
           {/* Section A */}
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-[#111318] border border-white/10 rounded-3xl p-8 md:p-10"
+          <div
+            className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-8 md:p-10"
           >
             <div className="flex items-center gap-4 mb-6">
               <div className="w-12 h-12 rounded-2xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400">
@@ -130,14 +95,11 @@ export default function SecurityPage() {
                 Non-disclosure and data-protection terms are agreed in writing, so your workflows and customer communications stay within the deployment parameters we agree.
               </p>
             </div>
-          </motion.div>
+          </div>
 
           {/* Section B */}
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-[#111318] border border-white/10 rounded-3xl p-8 md:p-10"
+          <div
+            className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-8 md:p-10"
           >
             <div className="flex items-center gap-4 mb-6">
               <div className="w-12 h-12 rounded-2xl bg-teal-500/10 border border-teal-500/20 flex items-center justify-center text-teal-400">
@@ -156,14 +118,11 @@ export default function SecurityPage() {
                 Any third-party services the workflow touches (for example an AI model provider, email, or your CRM) are disclosed to you in writing before work starts, so you know exactly which subprocessors are involved and can approve them first. A data processing agreement (DPA) is available on request.
               </p>
             </div>
-          </motion.div>
+          </div>
 
           {/* Section C */}
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-[#111318] border border-white/10 rounded-3xl p-8 md:p-10"
+          <div
+            className="bg-[#111318] border border-white/10 rounded-3xl p-5 sm:p-8 md:p-10"
           >
             <div className="flex items-center gap-4 mb-6">
               <div className="w-12 h-12 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
@@ -182,13 +141,10 @@ export default function SecurityPage() {
                 By delivering 100% asynchronously via authenticated business email (<code className="text-[#FF5A5F] bg-white/5 px-2 py-0.5 rounded">support@clickrunclaw.com</code>) and tokenized sandbox links, every interaction has a verifiable cryptographic audit trail with zero social engineering entry points.
               </p>
             </div>
-          </motion.div>
+          </div>
 
           {/* Security Contact Callout */}
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+          <div
             className="p-8 rounded-3xl bg-gradient-to-r from-white/5 to-[#FF5A5F]/10 border border-white/10 flex flex-col md:flex-row items-center justify-between gap-6"
           >
             <div>
@@ -199,28 +155,16 @@ export default function SecurityPage() {
             </div>
             <a
               href="mailto:support@clickrunclaw.com"
-              className="shrink-0 text-sm font-bold text-white bg-[#FF5A5F] hover:bg-[#ff4247] px-6 py-3 rounded-full transition-colors flex items-center gap-2 shadow-sm"
+              className="shrink-0 text-sm font-bold text-white bg-[#D9363E] hover:bg-[#C22E35] px-6 py-3 rounded-full transition-colors flex items-center gap-2 shadow-sm"
             >
               <Mail className="w-4 h-4" />
               <span>support@clickrunclaw.com</span>
             </a>
-          </motion.div>
+          </div>
         </div>
       </main>
 
-      <footer className="py-12 border-t border-white/10 text-center relative z-10 text-xs text-zinc-500">
-        <p className="font-medium tracking-wide">
-          &copy; {new Date().getFullYear()} ClickRunClaw. All rights reserved. &bull; An AI Automation Venture by{' '}
-          <a
-            href="https://cryptowebbuild.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-zinc-300 hover:text-[#FF5A5F] underline underline-offset-4 transition-colors"
-          >
-            CryptoWebBuild
-          </a>
-        </p>
-      </footer>
+      <Footer />
     </div>
   );
 }

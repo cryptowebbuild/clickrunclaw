@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/site';
 import Link from 'next/link';
 import Image from 'next/image';
 import {
@@ -19,18 +20,11 @@ import {
 import StaticHeader from '@/app/components/StaticHeader';
 import Footer from '@/app/components/Footer';
 
-export const metadata: Metadata = {
-  alternates: { canonical: '/case-studies' },
-  title: 'Example workflows | ClickRunClaw',
-  description:
-    'Example automation workflows we build: enquiry-to-CRM in 7 days, invoice extraction with human approval, and instant order-tracking answers. Labelled examples, not client results.',
-  openGraph: {
-    title: 'Example workflows | ClickRunClaw',
-    description:
-      'See the exact workflows behind our $499 pilot, what each one does step by step, and what we measure during your pilot.',
-    url: 'https://clickrunclaw.com/case-studies',
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Example workflows | ClickRunClaw",
+  description: "Example automation workflows we build: enquiry-to-CRM in 7 days, invoice extraction with human approval, instant order-tracking answers. Labelled examples, not client results.",
+  path: "/case-studies",
+});
 
 const CASE_STUDIES = [
   {
@@ -107,6 +101,23 @@ const CASE_STUDIES = [
   },
 ];
 
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Example automation workflows (labelled examples, not client results)',
+  url: 'https://clickrunclaw.com/case-studies',
+  itemListElement: CASE_STUDIES.map((cs, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    item: {
+      '@type': 'CreativeWork',
+      name: `Example workflow: ${cs.title}`,
+      description: cs.challenge,
+      url: `https://clickrunclaw.com/case-studies#${cs.id}`,
+    },
+  })),
+};
+
 export default function CaseStudiesPage() {
   return (
     <div className="min-h-screen bg-[#090A0F] text-zinc-100 selection:bg-[#FF5A5F]/30 selection:text-white font-sans relative overflow-x-hidden">
@@ -116,12 +127,13 @@ export default function CaseStudiesPage() {
       </div>
 
       <StaticHeader />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <main id="main" className="relative z-10 pt-16 pb-24">
         {/* ============================================================ */}
         {/* HERO SECTION                                                */}
         {/* ============================================================ */}
-        <section className="max-w-7xl mx-auto px-6 text-center pt-8 pb-16">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 text-center pt-8 pb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FF5A5F]/10 border border-[#FF5A5F]/20 text-[#FF5A5F] text-xs font-semibold uppercase tracking-wider mb-6">
             <BarChart3 className="w-3.5 h-3.5" />
             <span>Example Workflows — Honestly Labelled</span>
@@ -160,11 +172,10 @@ export default function CaseStudiesPage() {
         {/* ============================================================ */}
         {/* EXAMPLE WORKFLOWS LIST                                           */}
         {/* ============================================================ */}
-        <section className="max-w-6xl mx-auto px-6 space-y-16">
+        <section className="max-w-6xl mx-auto px-4 sm:px-6 space-y-16">
           {CASE_STUDIES.map((cs, idx) => (
-            <article
-              key={cs.id}
-              className="bg-gradient-to-b from-[#0D1117] to-[#090A0F] border border-white/10 rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden backdrop-blur-xl"
+            <article key={cs.id} id={cs.id}
+              className="bg-gradient-to-b from-[#0D1117] to-[#090A0F] border border-white/10 rounded-3xl p-5 sm:p-8 lg:p-12 shadow-2xl relative overflow-hidden backdrop-blur-xl"
             >
               {/* Glow Accent */}
               <div
@@ -238,7 +249,7 @@ export default function CaseStudiesPage() {
                         <div className="text-3xl font-black font-space text-white">
                           {m.value}
                         </div>
-                        <div className="text-[11px] text-zinc-500 font-medium leading-tight">
+                        <div className="text-[11px] text-zinc-400 font-medium leading-tight">
                           {m.note}
                         </div>
                       </div>
@@ -273,8 +284,8 @@ export default function CaseStudiesPage() {
                     Want this workflow built for your business in 7 days?
                   </div>
                   <Link
-                    href={`/#contact?tier=${cs.recommendedTier}`}
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-xs uppercase tracking-wider transition-all shadow-md hover:shadow-[#FF5A5F]/30 group"
+                    href={`/?tier=${cs.recommendedTier}#contact`}
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#D9363E] hover:bg-[#C22E35] text-white font-bold text-xs uppercase tracking-wider transition-all shadow-md hover:shadow-[#FF5A5F]/30 group"
                   >
                     <span>Start With the Free Audit</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
@@ -288,7 +299,7 @@ export default function CaseStudiesPage() {
         {/* ============================================================ */}
         {/* BOTTOM GLOBAL CALLOUT                                       */}
         {/* ============================================================ */}
-        <section className="max-w-4xl mx-auto px-6 pt-20 text-center">
+        <section className="max-w-4xl mx-auto px-4 sm:px-6 pt-20 text-center">
           <div className="p-10 rounded-3xl bg-gradient-to-b from-white/[0.05] to-white/[0.01] border border-white/10 space-y-6">
             <h3 className="text-2xl sm:text-4xl font-black font-space text-white tracking-tight">
               Ready to Stop Losing Enquiries?
@@ -299,7 +310,7 @@ export default function CaseStudiesPage() {
             <div className="pt-2">
               <Link
                 href="/#contact"
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#FF5A5F] hover:bg-[#ff4247] text-white font-bold text-sm uppercase tracking-wider transition-all shadow-xl shadow-[#FF5A5F]/20 hover:scale-105"
+                className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#D9363E] hover:bg-[#C22E35] text-white font-bold text-sm uppercase tracking-wider transition-all shadow-xl shadow-[#FF5A5F]/20 hover:scale-105"
               >
                 <Sparkles className="w-4 h-4" />
                 <span>Get the Free Written Audit</span>
