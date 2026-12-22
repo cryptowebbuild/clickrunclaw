@@ -1,6 +1,6 @@
 # ClickRunClaw
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 > EU-first AI automation studio. We build custom AI agents for sales triage, customer support, invoice reconciliation and back-office workflows, with hosting agreed in writing per client. Fixed price, written delivery, no meetings.
 
@@ -44,6 +44,7 @@ Day 0: written brief. Day 1: architecture and fixed price. Day 4: staging sandbo
 
 ## Articles
 
+- Appointment Reminder Automation for Small Businesses: Reduce No-Shows Without Extra Admin: https://clickrunclaw.com/blog/appointment-reminder-automation-small-business
 - Website Enquiry Follow-Up Automation: How Small Businesses Stop Losing Leads After Hours: https://clickrunclaw.com/blog/website-enquiry-follow-up-automation-small-business
 - Why European Enterprises Are Migrating to Sovereign Isolated Hosting Agents: https://clickrunclaw.com/blog/why-european-enterprises-choose-sovereign-ai-agents
 - The End of Discovery Zoom Calls: 100% Async AI Engineering in 7 Days: https://clickrunclaw.com/blog/the-100-percent-async-ai-engineering-protocol
