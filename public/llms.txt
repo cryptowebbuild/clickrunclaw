@@ -26,6 +26,13 @@ Day 0: written brief. Day 1: architecture and fixed price. Day 4: staging sandbo
 - Process: https://clickrunclaw.com/how-it-works
 - Security and data residency: https://clickrunclaw.com/security
 - Engineering notes: https://clickrunclaw.com/blog
+- Free tools: https://clickrunclaw.com/tools
+- Lost Enquiries Cost Calculator (free, example maths on visitor inputs): https://clickrunclaw.com/tools/lost-enquiries-calculator
+- Follow-Up Message Generator (free templates): https://clickrunclaw.com/tools/follow-up-message-generator
+- Enquiry automation for clinics & dental: https://clickrunclaw.com/enquiry-automation-for-clinics
+- Booking enquiry automation for hospitality & venues: https://clickrunclaw.com/enquiry-automation-for-hospitality
+- Enquiry automation for trades & home services: https://clickrunclaw.com/enquiry-automation-for-trades
+- White-label automation for agencies: https://clickrunclaw.com/white-label-automation-for-agencies
 
 ## Facts
 

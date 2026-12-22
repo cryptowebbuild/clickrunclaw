@@ -11,6 +11,7 @@ const NAV_LINKS = [
   { label: 'Example Workflows', href: '/case-studies' },
   { label: 'How It Works', href: '/how-it-works' },
   { label: 'Pricing', href: '/pricing' },
+  { label: 'Free Tools', href: '/tools' },
   { label: 'Blog', href: '/blog' },
   { label: 'EU Security', href: '/security' },
 ];
@@ -107,7 +108,7 @@ export default function StaticHeader() {
               className="flex h-10 items-center justify-center gap-2 rounded-full bg-[#D9363E] px-5 text-[11px] font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-[#C22E35]"
             >
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Deploy Custom Agent</span>
+              <span>Free Written Audit</span>
             </Link>
           </div>
 
@@ -156,7 +157,7 @@ export default function StaticHeader() {
                 className="mt-3 inline-flex h-12 items-center justify-center gap-2 rounded-full bg-[#D9363E] px-6 text-xs font-bold uppercase tracking-wider text-white shadow-lg shadow-[#FF5A5F]/20 transition-colors hover:bg-[#C22E35]"
               >
                 <Sparkles className="h-4 w-4" aria-hidden="true" />
-                <span>Deploy Custom Agent</span>
+                <span>Free Written Audit</span>
               </Link>
             </div>
           </div>

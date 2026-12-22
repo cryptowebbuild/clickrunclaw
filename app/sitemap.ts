@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { BLOG_POSTS } from '@/lib/blog';
+import { INDUSTRIES } from '@/lib/industries';
 
 const siteUrl = 'https://clickrunclaw.com';
 
@@ -16,6 +17,9 @@ const STATIC_ROUTES: { path: string; lastModified: string; priority: number; cha
   { path: '/demo', lastModified: '2026-12-20', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/security', lastModified: '2026-12-20', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/privacy', lastModified: '2026-12-20', priority: 0.4, changeFrequency: 'yearly' },
+  { path: '/tools', lastModified: '2026-12-22', priority: 0.9, changeFrequency: 'monthly' },
+  { path: '/tools/lost-enquiries-calculator', lastModified: '2026-12-22', priority: 0.9, changeFrequency: 'monthly' },
+  { path: '/tools/follow-up-message-generator', lastModified: '2026-12-22', priority: 0.9, changeFrequency: 'monthly' },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -42,5 +46,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   };
 
-  return [...staticRoutes, blogIndex, ...blogRoutes];
+  const industryRoutes = INDUSTRIES.map((industry) => ({
+    url: `${siteUrl}/${industry.slug}`,
+    lastModified: new Date('2026-12-22'),
+    changeFrequency: 'monthly' as const,
+    priority: 0.9,
+  }));
+
+  return [...staticRoutes, ...industryRoutes, blogIndex, ...blogRoutes];
 }

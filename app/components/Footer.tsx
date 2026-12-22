@@ -56,6 +56,9 @@ export default function Footer() {
             <ul className="space-y-1 text-sm">
               <li><Link href="/services" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Services Hub &amp; Architectures</Link></li>
               <li><Link href="/case-studies" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Example Workflows</Link></li>
+              <li><Link href="/tools" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Free Enquiry Tools</Link></li>
+              <li><Link href="/tools/lost-enquiries-calculator" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Lost Enquiries Calculator</Link></li>
+              <li><Link href="/tools/follow-up-message-generator" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Follow-Up Message Generator</Link></li>
               <li><Link href="/blog" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Engineering Blog &amp; Intel</Link></li>
               <li><Link href="/demo" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Live Interactive Demo</Link></li>
               <li><Link href="/pricing" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Pricing &amp; ROI Calculator</Link></li>
@@ -70,6 +73,10 @@ export default function Footer() {
               <li><Link href="/how-it-works" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">The 100% Async Protocol</Link></li>
               <li><Link href="/security" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">EU Security Architecture</Link></li>
               <li><Link href="/privacy" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">Privacy Policy &amp; GDPR</Link></li>
+              <li><Link href="/enquiry-automation-for-clinics" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">For Clinics &amp; Dental</Link></li>
+              <li><Link href="/enquiry-automation-for-hospitality" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">For Hospitality &amp; Venues</Link></li>
+              <li><Link href="/enquiry-automation-for-trades" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">For Trades &amp; Home Services</Link></li>
+              <li><Link href="/white-label-automation-for-agencies" className="flex min-h-11 items-center hover:text-[#FF5A5F] transition-colors">White-Label for Agencies</Link></li>
               <li>
                 <span className="text-xs text-zinc-400 block">Your data is never used to train models</span>
               </li>

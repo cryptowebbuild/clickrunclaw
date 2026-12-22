@@ -155,7 +155,7 @@ export default function LandingPage({ latestPosts }: { latestPosts: BlogPostMeta
               className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#D9363E] hover:bg-[#C22E35] text-white font-bold text-base transition-all shadow-[0_4px_25px_rgba(255,90,95,0.4)] hover:scale-[1.02] active:scale-[0.98]"
             >
               <Sparkles className="w-4 h-4" />
-              <span>Start the $499 Pilot</span>
+              <span>Get My Free Written Audit</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
 
@@ -167,6 +167,18 @@ export default function LandingPage({ latestPosts }: { latestPosts: BlogPostMeta
               <span>See the live demo</span>
             </Link>
           </div>
+
+          <p className="mb-10 -mt-6 text-sm text-zinc-400 rise rise-4">
+            Not ready? Try the free{' '}
+            <Link href="/tools/lost-enquiries-calculator" className="font-semibold text-[#FF5A5F] hover:underline">
+              lost-enquiries calculator
+            </Link>{' '}
+            or{' '}
+            <Link href="/tools/follow-up-message-generator" className="font-semibold text-[#FF5A5F] hover:underline">
+              follow-up templates
+            </Link>
+            . No sign-up.
+          </p>
 
           {/* Credibility Key Stats Banner */}
           <div
@@ -875,6 +887,35 @@ export default function LandingPage({ latestPosts }: { latestPosts: BlogPostMeta
         {/* ============================================================ */}
         {/* 10. FAQ ACCORDION SECTION (#faq)                             */}
         {/* ============================================================ */}
+        <section className="py-24 px-4 border-t border-white/5 bg-[#090A0F]">
+          <div className="max-w-6xl mx-auto text-center">
+            <h2 className="text-3xl md:text-5xl font-black tracking-tight font-space text-white">
+              Built for Your Kind of Business
+            </h2>
+            <p className="text-zinc-400 text-base md:text-lg leading-relaxed mt-4 max-w-2xl mx-auto">
+              Honest scope per industry, fixed $499 pilot, and your users&rsquo; data will
+              not leave Europe.
+            </p>
+            <nav aria-label="Industries" className="mt-10 flex flex-wrap justify-center gap-2">
+              {[
+                ['Clinics & Dental', '/enquiry-automation-for-clinics'],
+                ['Hotels, Restaurants & Venues', '/enquiry-automation-for-hospitality'],
+                ['Trades & Home Services', '/enquiry-automation-for-trades'],
+                ['Agencies (White-Label)', '/white-label-automation-for-agencies'],
+                ['Free Tools', '/tools'],
+              ].map(([label, href]) => (
+                <Link
+                  key={href}
+                  href={href}
+                  className="flex min-h-12 items-center rounded-full border border-white/10 bg-white/5 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition-colors hover:bg-white/10 hover:text-white"
+                >
+                  {label}
+                </Link>
+              ))}
+            </nav>
+          </div>
+        </section>
+
         <section id="faq" className="py-24 px-4 border-t border-white/5 bg-[#090A0F]/80">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-16 space-y-4">
@@ -964,6 +1005,17 @@ export default function LandingPage({ latestPosts }: { latestPosts: BlogPostMeta
           </div>
         </section>
       </main>
+
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-white/10 bg-[#090A0F]/95 px-4 py-3 backdrop-blur-md lg:hidden">
+        <Link
+          href="#contact"
+          className="flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#D9363E] px-6 py-3 font-bold text-white"
+        >
+          Get My Free Written Audit
+          <ArrowRight className="h-4 w-4" aria-hidden="true" />
+        </Link>
+      </div>
+      <div className="h-20 lg:hidden" aria-hidden="true" />
 
       <Footer />
     </div>
