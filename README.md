@@ -1,6 +1,6 @@
 # ClickRunClaw
 
-**EU-first AI automation studio.** Custom agents for sales triage, customer support and invoice reconciliation, built and hosted on dedicated German and Finnish infrastructure.
+**EU-first AI automation studio.** Custom agents for sales triage, customer support and invoice reconciliation, built and hosted on dedicated German and Finnish infrastructure. Your users' data will not leave Europe.
 
 This repository is the production marketing site and lead-intake system behind [clickrunclaw.com](https://clickrunclaw.com).
 
@@ -185,7 +185,7 @@ Type: Space Grotesk for display, Inter for body, JetBrains Mono for labels and d
 
 ## The studio
 
-**ClickRunClaw** is the AI automation studio of [CryptoWebBuild](https://cryptowebbuild.com), founded by Sagor Ahamed.
+**ClickRunClaw** is the AI automation studio of [CryptoWebBuild](https://cryptowebbuild.com), founded by Shagar Ahmed.
 
 - Written briefs only: no discovery calls, no video meetings.
 - Dedicated infrastructure in Frankfurt, Germany and Helsinki, Finland.
