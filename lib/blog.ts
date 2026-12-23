@@ -21,6 +21,110 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'quote-follow-up-automation-small-business',
+    title: 'Quote Follow-Up Automation for Small Businesses: Chase Open Quotes Without Sounding Pushy',
+    excerpt:
+      'A practical quote follow-up automation checklist for EU small businesses: one clean quote record, a timed polite sequence, easy reply paths, instant alerts on real interest, and clear stop rules.',
+    category: 'Workflow Automation',
+    readTime: '6 min read',
+    publishedAt: '2026-12-23T05:01:00Z',
+    updatedAt: '2026-12-23T05:01:00Z',
+    author: {
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
+      avatar: '/mascot-288.webp',
+    },
+    keywords: [
+      'quote follow-up automation small business',
+      'quote follow-up automation',
+      'how to follow up a quote',
+      'open quote follow-up',
+      'quote chasing automation',
+      'EU small business automation',
+    ],
+    tableOfContents: [
+      { id: 'why-quotes-go-quiet', title: '1. Why Open Quotes Go Quiet' },
+      { id: 'follow-up-checklist', title: '2. The Quote Follow-Up Checklist' },
+      { id: 'message-examples', title: '3. What Each Follow-Up Message Should Say' },
+      { id: 'example-cost', title: '4. What Unfollowed Quotes Cost: An Example Calculation' },
+      { id: 'replies-and-privacy', title: '5. Replies, Discounts, and Privacy in Europe' },
+      { id: 'start-small', title: '6. Start With One Quote Type' },
+    ],
+    content: `
+## 1. Why Open Quotes Go Quiet {#why-quotes-go-quiet}
+
+Quote follow-up automation for small businesses solves a quiet leak: you did the hard work, sent a careful quote, and then heard nothing. The customer may be busy, comparing prices, waiting on a partner, or simply unsure about one line in the quote. Silence rarely means a firm no. It often means nobody made the next step easy at the right moment.
+
+Manual follow-up fails for ordinary reasons. The quote sits in an email thread, the reminder sits in someone's head, and the CRM still says "new lead" because nobody updated it. One week the team chases every open quote twice. The next week, real work takes over and nobody chases any of them.
+
+Automation does not make the decision for the customer. It makes sure every open quote gets the same polite, timely follow-up, and that every reply, acceptance, or refusal updates one clean record. Your team then spends its time answering real questions and doing paid work, not searching inboxes for who was quoted what, and when.
+
+---
+
+## 2. The Quote Follow-Up Checklist {#follow-up-checklist}
+
+A reliable follow-up workflow has six parts. Each part is simple, but skipping one is usually where the system breaks.
+
+**1. One quote record.** Every quote should live in one place — your CRM, invoicing tool, or a structured sheet — with the customer name, contact detail, service, amount, date sent, expiry date if you use one, and status. If the amount is in a PDF, the date is in an email, and the status is in someone's memory, follow-up will eventually go out wrong.
+
+**2. A clear status for every quote.** Use a small set of statuses your whole team understands: sent, opened or replied, accepted, declined, expired, and lost with a reason. The status is what the automation reads. A quote marked accepted or declined must never receive another chase message.
+
+**3. A timed sequence, not random chasing.** Decide the rhythm in advance and apply it to every quote. For many services, a short check-in a few days after sending, a helpful reminder about a week later, and a final polite close-out message before the quote expires works well. The right timing depends on how your customers buy, so measure replies against your own pattern instead of copying another business.
+
+**4. One easy reply path.** Every message should make answering effortless: reply to accept, reply with a question, or reply to say the timing or price is not right. A "not now" answer is valuable. It lets you stop chasing, record the reason, and, with permission, check in again later.
+
+**5. An instant alert on real interest.** When a customer replies, accepts, or asks for a change, the right person should be alerted immediately, with the quote details attached. A fast human answer at that moment matters far more than any automated message.
+
+**6. A stop rule.** Acceptance, refusal, expiry, or an opt-out ends the sequence at once. Nothing damages trust faster than chasing a customer who already said yes, already paid, or already said no.
+
+If quotes begin as website enquiries, our guide to [website enquiry follow-up automation](/blog/website-enquiry-follow-up-automation-small-business) shows how that first reply can feed the same clean record, so nothing is re-typed between enquiry and quote.
+
+---
+
+## 3. What Each Follow-Up Message Should Say {#message-examples}
+
+Keep messages short, specific, and free of pressure. A first check-in might read: "Hello, I am checking you received our quote for the work we discussed. If any part is unclear, reply here and I will explain it. If the timing is not right, just tell me and I will close it."
+
+A later reminder can add something useful instead of repeating "any update?" For example, restate what the quote includes, what the next step after acceptance looks like, and how long the price is held, if you genuinely hold it. Never invent a deadline or a discount to create urgency. Customers can tell, and a small business trades on trust.
+
+The final message should close the loop with grace: "I will close this quote on our side so we do not keep bothering you. If you would like to go ahead later, reply to this message and we will pick it up."
+
+Three details matter in every message. Name the service and the quote date, so the customer does not have to search. Keep one clear next step, not three. And write like a person from your business, because the reply will land with a person on your team.
+
+You can see how a written workflow like this is structured in our [live demo](/demo), which is an example workflow, honestly labelled as a demo rather than a client result.
+
+---
+
+## 4. What Unfollowed Quotes Cost: An Example Calculation {#example-cost}
+
+Here is an example calculation, labelled as an example — substitute your own numbers. Suppose a business sends 40 quotes a month, averaging €900 each. Suppose 10 of those customers never reply, and the team only follows up half of them because the rest slip through. If even one of those five missed follow-ups would have become a job, that is €900 of work lost in a month — work the business had already spent time quoting.
+
+Add the admin side. If finding, checking, and chasing each open quote takes 10 minutes of searching and typing, 40 quotes mean roughly 6 to 7 hours a month spent on repetitive follow-up work.
+
+Before automating anything, measure for a month. Count quotes sent, replies received, acceptances, refusals with reasons, and quotes that simply went silent. That small measurement tells you whether your problem is follow-up timing, unclear quotes, price, or something else entirely. Automating follow-up fixes silence. It does not fix a quote customers cannot understand, and honest measurement keeps you from buying the wrong solution.
+
+---
+
+## 5. Replies, Discounts, and Privacy in Europe {#replies-and-privacy}
+
+Decide in advance what happens for each kind of reply. Acceptance moves the customer into your onboarding or booking step and stops all chase messages. A question goes to a person, with the quote attached, so the answer is fast and accurate. A price objection goes to whoever is authorised to discuss scope or terms — the automation should never offer a discount on its own. A refusal gets a short thank-you, a recorded reason, and no further chasing.
+
+Privacy deserves the same care. A quote record holds names, contact details, addresses, and sometimes details about a customer's home, health, or finances. Collect only what the quote needs, limit who can see quote records, and know where the follow-up system itself runs. Many generic tools quietly process European customer data on servers outside Europe, which can surprise customers who ask where their data goes.
+
+Our position is simple: **your users' data will not leave Europe.** We set your automation up on a European server, so quote and customer data stays in Europe, and the sub-processors involved are disclosed in writing before work starts. For businesses whose customers care about data location, that is a trust advantage, not just a compliance detail.
+
+---
+
+## 6. Start With One Quote Type {#start-small}
+
+Do not automate every quote at once. Pick your most common quote type, write the exact message sequence, and run it for a month. Compare reply rate, acceptance rate, and staff minutes against the month you measured before. If replies rise and chasing time falls, extend the same pattern to the next quote type.
+
+That is what our free written audit does. Send us how quotes reach customers today — email, invoicing tool, CRM, or paper — and we will reply in writing with where follow-up breaks down and what we would automate first. No call needed. If you want it built, the [enquiry-to-CRM pilot](/pricing) is a fixed $499: live within 7 days, 50% upfront and 50% only on delivery, credited toward a full package if you continue.
+
+Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) and tell us how many quotes are sitting open and unanswered right now. We will show you, in writing, how to follow up every one of them on time, without sounding pushy.
+`,
+  },
+  {
     slug: 'appointment-reminder-automation-small-business',
     title: 'Appointment Reminder Automation for Small Businesses: Reduce No-Shows Without Extra Admin',
     excerpt:

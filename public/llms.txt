@@ -51,6 +51,7 @@ Day 0: written brief. Day 1: architecture and fixed price. Day 4: staging sandbo
 
 ## Articles
 
+- Quote Follow-Up Automation for Small Businesses: Chase Open Quotes Without Sounding Pushy: https://clickrunclaw.com/blog/quote-follow-up-automation-small-business
 - Appointment Reminder Automation for Small Businesses: Reduce No-Shows Without Extra Admin: https://clickrunclaw.com/blog/appointment-reminder-automation-small-business
 - Website Enquiry Follow-Up Automation: How Small Businesses Stop Losing Leads After Hours: https://clickrunclaw.com/blog/website-enquiry-follow-up-automation-small-business
 - Why European Enterprises Are Migrating to Sovereign Isolated Hosting Agents: https://clickrunclaw.com/blog/why-european-enterprises-choose-sovereign-ai-agents
