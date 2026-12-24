@@ -21,6 +21,108 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'client-onboarding-automation-small-business',
+    title: 'Client Onboarding Automation for Small Businesses: From Signed Quote to First Job Without the Paper Chase',
+    excerpt:
+      'A practical client onboarding automation checklist for EU small businesses: one intake form, automatic welcome and document requests, clear task ownership, and gentle reminders until the first job starts.',
+    category: 'Workflow Automation',
+    readTime: '6 min read',
+    publishedAt: '2026-12-24T05:01:00Z',
+    updatedAt: '2026-12-24T05:01:00Z',
+    author: {
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
+      avatar: '/mascot-288.webp',
+    },
+    keywords: [
+      'client onboarding automation small business',
+      'client onboarding automation',
+      'new client onboarding checklist',
+      'onboarding workflow automation',
+      'client intake form automation',
+      'EU small business automation',
+    ],
+    tableOfContents: [
+      { id: 'why-onboarding-stalls', title: '1. Why New-Client Onboarding Stalls' },
+      { id: 'onboarding-checklist', title: '2. The Client Onboarding Checklist' },
+      { id: 'messages-that-help', title: '3. Messages That Move Onboarding Forward' },
+      { id: 'example-cost', title: '4. What Manual Onboarding Costs: An Example Calculation' },
+      { id: 'documents-and-privacy', title: '5. Documents, Consent, and Privacy in Europe' },
+      { id: 'start-with-one-service', title: '6. Start With One Service' },
+    ],
+    content: `
+## 1. Why New-Client Onboarding Stalls {#why-onboarding-stalls}
+
+Client onboarding automation for small businesses fixes an awkward gap: the customer has said yes, but the work cannot start because details, documents, or a deposit are still missing. The owner sends a welcome email from memory, someone asks for the same address the quote already contained, and three days later nobody is sure whether the client replied.
+
+This stall is rarely caused by a difficult customer. It is caused by scattered steps. The signed quote sits in one inbox, the intake questions live in another thread, the invoice is in the accounting tool, and the task list is in someone's head. Each person does their part, yet nobody owns the whole journey from "yes" to "ready to start".
+
+Automation does not replace the human welcome. It makes sure every new client gets the same clear sequence, every answer lands in one record, and every missing item triggers a polite reminder before it delays the job. Your team then spends its time on the work the client actually bought.
+
+---
+
+## 2. The Client Onboarding Checklist {#onboarding-checklist}
+
+A reliable onboarding workflow has six parts. Build them in this order, because each one feeds the next.
+
+**1. One trigger.** Onboarding should start from a single event: a quote accepted, a contract signed, or a deposit paid. Pick the event that means "this is real" in your business and let that event start the sequence automatically. If onboarding starts whenever someone remembers, it will sometimes start late or twice. If your quotes are still chased by hand, our guide to [quote follow-up automation](/blog/quote-follow-up-automation-small-business) shows how acceptance can become that clean trigger.
+
+**2. One client record.** Create or update a single record in your CRM, job system, or structured sheet with the contact name, company, service bought, start date, and onboarding status. Everything the client sends should attach to this record. Re-typing details from email into three tools is where wrong phone numbers and old addresses come from.
+
+**3. One short intake form.** Ask only for what the first job truly needs: billing details, site or delivery address, access notes, key contact, and any service-specific facts. Long forms get abandoned. If a question does not change how you plan the first week of work, move it to later or drop it. Pre-fill anything you already know from the enquiry and quote, and let the client confirm rather than repeat it.
+
+**4. A document list with owners.** Write down exactly which documents you need — for example a signed agreement, proof of address, photos of the site, or existing files — and who provides each one. The system requests each document once, stores it against the client record, and marks it received. Nobody should have to search an inbox to answer "did they send it yet?"
+
+**5. Internal tasks with names and dates.** Every onboarding creates internal work: schedule the first session, order materials, set up accounts, assign a lead. Each task needs one named owner and a due date. A shared list with no owner is where onboarding quietly waits.
+
+**6. A ready-to-start check.** Define what "onboarded" means in one sentence, such as "form complete, documents received, deposit paid, first date booked." The status only changes when every item is true. That single definition ends the daily guessing about whether a client is ready.
+
+---
+
+## 3. Messages That Move Onboarding Forward {#messages-that-help}
+
+Keep the sequence short and specific. A welcome message sent immediately after acceptance might read: "Thank you for choosing us. Your first step is this short form, which takes a few minutes. Once we have it, we will confirm your start date. If anything is unclear, reply to this email."
+
+A reminder two days later should name the one missing item, not repeat the whole list: "We still need the billing address to issue your invoice. You can add it here." Naming one item gets faster replies than a general "please complete onboarding" because the client can see exactly how small the task is.
+
+A final reminder before the planned start date should state the consequence honestly: "Without the signed agreement we cannot hold the start date we discussed, so please send it by Thursday or tell us if you need more time." Never invent a deadline you will not enforce. If the date can move, say so and offer the next real option.
+
+Three rules apply to every message. Send from a real, monitored address so replies reach a person. Include one clear action per message. And stop the sequence the moment the item arrives — a reminder sent after the client already replied teaches them to ignore the next one.
+
+You can see how a written workflow like this is structured in our [live demo](/demo), which is an example workflow, honestly labelled as a demo rather than a client result.
+
+---
+
+## 4. What Manual Onboarding Costs: An Example Calculation {#example-cost}
+
+Here is an example calculation, labelled as an example — substitute your own numbers. Suppose a business onboards 20 new clients a month. Suppose each one takes 45 minutes of scattered admin: copying details, sending requests, checking what arrived, and chasing what did not. That is 15 hours a month spent moving information between tools instead of doing paid work.
+
+The delay costs more than the minutes. If missing documents push even two start dates back by a week, the team loses the rhythm of its schedule, and the client spends their first week with you waiting rather than being served. First impressions formed during onboarding are hard to repair later.
+
+Before automating, measure for a month. Record the date each client said yes, the date they became ready to start, and which item caused the longest wait. That small measurement tells you whether your problem is the form, the documents, payment, or internal tasks. Automating the wrong step first is the most common way onboarding projects disappoint.
+
+---
+
+## 5. Documents, Consent, and Privacy in Europe {#documents-and-privacy}
+
+Onboarding collects some of the most sensitive data a small business holds: identity documents, addresses, bank details for invoicing, and sometimes health or property information. Collect only what the service needs, tell the client why you need it, limit who on your team can open it, and delete copies you no longer need. A form that asks for everything "just in case" creates risk without helping the job.
+
+Also know where the onboarding system itself runs. Many generic form and automation tools quietly process European customer data on servers outside Europe. That can surprise clients who ask where their documents go, and it complicates your answers under GDPR.
+
+Our position is simple: **your users' data will not leave Europe.** We set your automation up on a European server, so client records and documents stay in Europe, and the sub-processors involved are disclosed in writing before work starts. For businesses whose clients hand over sensitive documents, that is a trust advantage, not just a compliance detail.
+
+---
+
+## 6. Start With One Service {#start-with-one-service}
+
+Do not automate every service at once. Pick your most common service, write the exact intake questions and document list, and run the sequence for a month. Compare days from yes to ready, reminder count, and staff minutes against the month you measured before. If clients start faster with less chasing, extend the same pattern to the next service.
+
+That is what our free written audit does. Send us how a new client moves from yes to first job today — email, forms, CRM, or paper — and we will reply in writing with where onboarding stalls and what we would automate first. No call needed. If you want it built, the [enquiry-to-CRM pilot](/pricing) is a fixed $499: live within 7 days, 50% upfront and 50% only on delivery, credited toward a full package if you continue.
+
+Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) and tell us which document or detail you chase most often. We will show you, in writing, how to collect it once, on time, without the paper chase.
+`,
+  },
+  {
     slug: 'quote-follow-up-automation-small-business',
     title: 'Quote Follow-Up Automation for Small Businesses: Chase Open Quotes Without Sounding Pushy',
     excerpt:
