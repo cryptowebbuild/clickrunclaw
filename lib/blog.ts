@@ -21,6 +21,110 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'missed-call-text-back-automation-small-business',
+    title: 'Missed Call Text-Back Automation for Small Businesses: Turn Unanswered Calls Into Booked Jobs',
+    excerpt:
+      'A practical missed call text-back automation checklist for EU small businesses: reply within a minute, ask one useful question, log every caller in your CRM, and hand urgent calls to a person fast.',
+    category: 'Workflow Automation',
+    readTime: '6 min read',
+    publishedAt: '2026-12-25T05:01:00Z',
+    updatedAt: '2026-12-25T05:01:00Z',
+    author: {
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
+      avatar: '/mascot-288.webp',
+    },
+    keywords: [
+      'missed call text-back automation small business',
+      'missed call text back automation',
+      'missed call follow-up automation',
+      'unanswered call automation',
+      'small business call handling automation',
+      'EU small business automation',
+    ],
+    tableOfContents: [
+      { id: 'why-missed-calls-cost', title: '1. Why Missed Calls Quietly Cost You Jobs' },
+      { id: 'text-back-checklist', title: '2. The Missed Call Text-Back Checklist' },
+      { id: 'message-examples', title: '3. What the First Text Should Say' },
+      { id: 'example-cost', title: '4. What Unanswered Calls Cost: An Example Calculation' },
+      { id: 'consent-and-privacy', title: '5. Consent, Caller Data, and Privacy in Europe' },
+      { id: 'start-with-one-number', title: '6. Start With One Phone Number' },
+    ],
+    content: `
+## 1. Why Missed Calls Quietly Cost You Jobs {#why-missed-calls-cost}
+
+Missed call text-back automation for small businesses solves a simple problem: a customer calls while you are with another customer, driving, or closed for the day, hears ringing or voicemail, and phones the next business on the list instead. You never learn the call happened, so you cannot follow up, and the job goes to whoever answered first.
+
+Most owners underestimate this leak because it leaves no trace. A website enquiry at least sits in an inbox. A missed call sits in a call log nobody checks, mixed in with suppliers, spam, and people who did call back.
+
+A text-back system does not pretend to be a receptionist. It sends one fast, honest message that tells the caller you saw the call, asks what they need, and gives them a reply path that works while they are still thinking about the problem. Your team then calls back with context instead of a bare number.
+
+---
+
+## 2. The Missed Call Text-Back Checklist {#text-back-checklist}
+
+A reliable setup has six parts. Build them in this order, because each one makes the next one safer.
+
+**1. One tracked number.** The automation needs to know a call was missed, so it works best on a business number or phone system that can report missed calls. One published business number, forwarded to whoever is on duty, gives you a single place to catch every miss.
+
+**2. A fast first text.** Send the message as soon as the call ends unanswered, while the caller still has the phone in hand. A text within a minute reads like service; an hour later it reads like marketing.
+
+**3. One useful question.** Do not send a menu of ten options. Ask the one question that decides what happens next, such as what service they need, which town the job is in, or whether it is urgent. One question gets replies; a form gets ignored. If your callers often start as website visitors first, our guide to [website enquiry follow-up automation](/blog/website-enquiry-follow-up-automation-small-business) covers that side of the same leak.
+
+**4. A record for every caller.** Each missed call should create or update one record in your CRM, job system, or structured sheet: number, time, the reply they sent, and who owns the callback. Without a record, two people call back, or nobody does.
+
+**5. An alert with a named owner.** When a reply arrives, alert one named person, not a group chat where everyone assumes someone else replied. The alert should show the caller's message and the deadline you set for callbacks, for example within one working hour. Urgent words such as leak or locked out should jump the queue.
+
+**6. Clear stop rules.** Never text the same number repeatedly for one missed call. If the caller rings again and gets through, cancel any pending follow-up. If they reply that they called the wrong number, close the record. If they ask you to stop, stop. One helpful message builds trust; a sequence of nudges destroys it.
+
+---
+
+## 3. What the First Text Should Say {#message-examples}
+
+Say who you are, admit the miss honestly, and ask one question. For a trades business, that might read: "Hello, this is [business name]. Sorry we missed your call — we are likely on a job. What do you need help with, and which town is it in? Reply here and we will call you back."
+
+For a clinic or salon, the useful question is different: "Hello, this is [business name]. Sorry we missed your call. Are you booking, rescheduling, or asking about a treatment? Reply here and we will confirm by phone." The pattern stays the same; only the question changes to match how your bookings actually work.
+
+Outside opening hours, set honest expectations: "Thanks for calling [business name]. We are closed now and reopen at 9am. Tell us what you need and we will call you back first thing." Never promise a callback time you will not keep.
+
+Use a real business name, make replying easy in the same thread, and never pretend a person typed the message if they did not.
+
+You can see how a written workflow like this is structured in our [live demo](/demo), which is an example workflow, honestly labelled as a demo rather than a client result.
+
+---
+
+## 4. What Unanswered Calls Cost: An Example Calculation {#example-cost}
+
+Here is an example calculation, labelled as an example — substitute your own numbers. Suppose a business misses 40 calls a month: lunchtime, evenings, weekends, and busy spells. Suppose half of those callers would have become a conversation if someone had replied quickly, and suppose one in four of those conversations becomes a paid job. That is five jobs a month decided by whether anyone answered.
+
+Check your own call log for the last month: count unanswered calls from unknown numbers, then how many ever appear in your bookings. The gap is your leak, measured with your own data.
+
+A reply that already says what the job is turns the callback into a booking conversation. Measure for a month before and after: replies received and jobs booked from them.
+
+---
+
+## 5. Consent, Caller Data, and Privacy in Europe {#consent-and-privacy}
+
+A missed call text is a reply to someone who contacted you first, which is different from cold marketing, but it still involves personal data: a phone number, the time of the call, and whatever the caller writes back. Keep only what you need to call them back and manage the job, limit who on your team can see it, and delete old records you no longer need. Do not add missed callers to a marketing list just because they rang you once.
+
+Messaging rules differ by country and channel, so check yours before switching anything on, especially before sending offers rather than service replies.
+
+Also know where the system runs: many generic tools process European customer data outside Europe.
+
+Our position is simple: **your users' data will not leave Europe.** We set your automation up on a European server, so caller records and message threads stay in Europe, and the sub-processors involved are disclosed in writing before work starts. For businesses that handle health, property, or other sensitive enquiries by phone, that is a trust advantage, not just a compliance detail.
+
+---
+
+## 6. Start With One Phone Number {#start-with-one-number}
+
+Pick your main published number, write the one question your team wishes every caller answered, and run the text-back for a month. Compare replies, on-time callbacks, and jobs booked against the month before.
+
+That is what our free written audit does. Send us how calls are answered today — who picks up, what happens after hours, and where missed calls get recorded, if anywhere — and we will reply in writing with where callers are most likely being lost and what we would automate first. No call needed. If you want it built, the [enquiry-to-CRM pilot](/pricing) is a fixed $499: live within 7 days, 50% upfront and 50% only on delivery, credited toward a full package if you continue.
+
+Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) and tell us roughly how many calls you miss in a week. We will show you, in writing, how one fast text can turn those silent misses into booked work.
+`,
+  },
+  {
     slug: 'client-onboarding-automation-small-business',
     title: 'Client Onboarding Automation for Small Businesses: From Signed Quote to First Job Without the Paper Chase',
     excerpt:
