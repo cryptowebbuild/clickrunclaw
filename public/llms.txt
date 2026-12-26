@@ -51,6 +51,7 @@ Day 0: written brief. Day 1: architecture and fixed price. Day 4: staging sandbo
 
 ## Articles
 
+- Invoice Payment Reminder Automation for Small Businesses: Get Paid on Time Without Awkward Chasing: https://clickrunclaw.com/blog/invoice-payment-reminder-automation-small-business
 - Missed Call Text-Back Automation for Small Businesses: Turn Unanswered Calls Into Booked Jobs: https://clickrunclaw.com/blog/missed-call-text-back-automation-small-business
 - Client Onboarding Automation for Small Businesses: From Signed Quote to First Job Without the Paper Chase: https://clickrunclaw.com/blog/client-onboarding-automation-small-business
 - Quote Follow-Up Automation for Small Businesses: Chase Open Quotes Without Sounding Pushy: https://clickrunclaw.com/blog/quote-follow-up-automation-small-business
