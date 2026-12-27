@@ -21,6 +21,108 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'whatsapp-enquiry-automation-small-business',
+    title: 'WhatsApp Enquiry Automation for Small Businesses: Reply Fast and Log Every Lead in Your CRM',
+    excerpt:
+      'A practical WhatsApp enquiry automation checklist for EU small businesses: an honest instant first reply, two or three useful questions, every lead saved to your CRM, and a clear human handover.',
+    category: 'Workflow Automation',
+    readTime: '6 min read',
+    publishedAt: '2026-12-27T05:01:36Z',
+    updatedAt: '2026-12-27T05:01:36Z',
+    author: {
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
+      avatar: '/mascot-288.webp',
+    },
+    keywords: [
+      'whatsapp enquiry automation small business',
+      'whatsapp enquiry automation',
+      'whatsapp lead automation',
+      'whatsapp to crm automation',
+      'automated whatsapp replies small business',
+      'EU small business automation',
+    ],
+    tableOfContents: [
+      { id: 'why-whatsapp-enquiries-get-lost', title: '1. Why WhatsApp Enquiries Get Lost' },
+      { id: 'whatsapp-enquiry-checklist', title: '2. The WhatsApp Enquiry Automation Checklist' },
+      { id: 'message-examples', title: '3. What the First Messages Should Say' },
+      { id: 'example-cost', title: '4. What Slow Replies Cost: An Example Calculation' },
+      { id: 'consent-and-privacy', title: '5. Consent, WhatsApp, and Privacy in Europe' },
+      { id: 'start-with-one-enquiry-type', title: '6. Start With One Enquiry Type' },
+    ],
+    content: `
+## 1. Why WhatsApp Enquiries Get Lost {#why-whatsapp-enquiries-get-lost}
+
+WhatsApp enquiry automation for small businesses solves a problem many owners recognise: customers message the business number in the evening, at the weekend, or while the team is busy with the customer in front of them. The message is read late, answered from memory, or left in a chat thread that nobody owns. By the time someone replies properly, the customer has often messaged two other businesses as well.
+
+The deeper problem is that a chat thread is not a record. A name, a town, a price question, and a photo of the job can sit inside one person's phone, invisible to everyone else. If that person is ill or busy, the lead stops moving, and nobody can see which enquiries are still waiting.
+
+Good automation does not replace the conversation. It does three plain jobs: reply fast and honestly, ask the few questions your team always asks first, and save every lead in one place with a named owner.
+
+---
+
+## 2. The WhatsApp Enquiry Automation Checklist {#whatsapp-enquiry-checklist}
+
+A reliable setup has six parts. Build them in this order, because each one prevents a common way chat automation goes wrong.
+
+**1. One published business number.** Use a number that belongs to the business, not an employee's personal phone, and publish that same number on your website, Google profile, and invoices. The same discipline applies to your other channels, as our guide to [website enquiry follow-up automation](/blog/website-enquiry-follow-up-automation-small-business) explains.
+
+**2. An instant first reply that tells the truth.** Within a minute, the customer should know three things: the message arrived, whether you are open, and when a person will reply. Never pretend a person typed an automatic message, and never promise a reply time your team will not keep. A fast honest reply beats a fast fake one.
+
+**3. Two or three useful questions, one at a time.** Ask only what decides the next step: what service they need, where the job is, and when they need it. One question per message gets answers; a long list of questions in one message gets ignored. Stop asking as soon as you have enough for a person to take over well.
+
+**4. One CRM record for every lead.** Each enquiry should create or update one record in your CRM, job system, or structured sheet: name, number, what they asked, their answers, and the time. This step turns chat into a pipeline you can manage, and stops two people replying, or nobody replying at all.
+
+**5. An alert with a named owner.** When a lead is ready, alert one named person, not a group chat where everyone assumes someone else replied. The alert should show the customer's answers and the reply deadline you set, for example within one working hour. Urgent words, such as leak, locked out, or pain, should jump the queue and alert immediately.
+
+**6. Clear stop and handover rules.** The moment a person joins the conversation, the automatic questions must stop. If the customer asks for a human, hand over at once. If they say the job is done or they chose someone else, close the record politely. If they ask you to stop messaging, stop. Automation that keeps talking over your team destroys trust faster than a slow reply.
+
+---
+
+## 3. What the First Messages Should Say {#message-examples}
+
+Keep every message short, specific, and easy to answer on a phone. For a trades business, the first reply might read: "Hello, this is [business name]. Thanks for your message — we have it. What do you need help with, and which town is the job in? A photo helps if you have one."
+
+For a clinic, salon, or venue, the useful questions are different: "Hello, this is [business name]. Thanks for your message. Are you booking something new, changing an existing booking, or asking about prices? Reply with the service and a day that suits you, and we will confirm."
+
+Outside opening hours, set honest expectations instead of going silent: "Thanks for messaging [business name]. We are closed now and reopen at 9am. Tell us what you need and we will reply first thing in the morning. If it is urgent, please call [number]."
+
+Price questions need care. Do not let automation invent a price. A safe reply is: "Thanks — the price depends on [the two things that change it]. Can you tell us [question one] and [question two]? Then a person will confirm an exact price here." That keeps the conversation moving without promising a number you may regret.
+
+You can see how a written workflow like this is structured in our [live demo](/demo), which is an example workflow, honestly labelled as a demo rather than a client result.
+
+---
+
+## 4. What Slow Replies Cost: An Example Calculation {#example-cost}
+
+Here is an example calculation, labelled as an example — substitute your own numbers. Suppose a business receives 60 WhatsApp enquiries a month, and suppose a quarter of them wait more than a few hours for a first reply because they arrive in the evening or during busy spells. That is 15 people a month sitting in silence while they decide who to book.
+
+Suppose a third of those 15 would have become a real conversation if the first reply had come within a minute, and suppose one in five of those conversations becomes a paid job. That is one extra job a month, decided by reply speed rather than price or quality.
+
+Measure your own version first. For the last month, count the enquiries, how long the first reply took, and how many became bookings. That small table shows whether your problem is speed, missing information, or follow-up, which is why the audit comes before the build.
+
+---
+
+## 5. Consent, WhatsApp, and Privacy in Europe {#consent-and-privacy}
+
+A reply to someone who messaged you first is a service conversation, not cold marketing, but it still involves personal data: a phone number, photos, and whatever the customer writes. Keep only what you need, limit who can see it, and delete old records. Do not add people to a marketing list just because they once asked for a price.
+
+Be honest about the channel itself. WhatsApp is run by Meta, so the messages pass through Meta's systems; no agency can truthfully promise that a WhatsApp message never leaves Europe. If that matters to you or your customers, use your website or email as the enquiry channel instead, and we will say so plainly rather than sell you the wrong setup.
+
+What we can control is everything around the channel. Our position is simple: **your users' data will not leave Europe.** We set your automation up on a European server, so the CRM records, lead lists, and workflow data we build for you stay in Europe, and the sub-processors involved, including WhatsApp itself, are disclosed in writing before work starts. For businesses that handle health, property, or other sensitive enquiries, that honesty is a trust advantage, not just a compliance detail.
+
+---
+
+## 6. Start With One Enquiry Type {#start-with-one-enquiry-type}
+
+Pick your most common enquiry, write the two or three questions your team always asks first, and run the system on that type alone for a month. Compare first-reply time, leads logged, and bookings against the month before, then extend the pattern to other services.
+
+That is what our free written audit does. Send us how WhatsApp enquiries are handled today — which number, who replies, what happens after hours, and where leads get recorded, if anywhere — and we will reply in writing with where enquiries are most likely being lost and what we would automate first. No call needed. If you want it built, the [enquiry-to-CRM pilot](/pricing) is a fixed $499: live within 7 days, 50% upfront and 50% only on delivery, credited toward a full package if you continue.
+
+Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) and tell us roughly how many WhatsApp enquiries you get in a week. We will show you, in writing, how one fast honest reply and one clean record can turn scattered chats into booked work.
+`,
+  },
+  {
     slug: 'invoice-payment-reminder-automation-small-business',
     title: 'Invoice Payment Reminder Automation for Small Businesses: Get Paid on Time Without Awkward Chasing',
     excerpt:
