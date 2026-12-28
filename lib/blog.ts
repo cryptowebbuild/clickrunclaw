@@ -21,6 +21,104 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'google-review-request-automation-small-business',
+    title: 'Google Review Request Automation for Small Businesses: Ask Every Happy Customer, Without Chasing',
+    excerpt:
+      'A practical Google review request automation checklist for EU small businesses: ask at the right moment, send one direct link, never gate or incentivise reviews, and route unhappy feedback to a person fast.',
+    category: 'Workflow Automation',
+    readTime: '6 min read',
+    publishedAt: '2026-12-28T05:01:36Z',
+    updatedAt: '2026-12-28T05:01:36Z',
+    author: {
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
+      avatar: '/mascot-288.webp',
+    },
+    keywords: [
+      'google review request automation small business',
+      'google review request automation',
+      'automated review requests',
+      'review request automation',
+      'get more google reviews small business',
+      'EU small business automation',
+    ],
+    tableOfContents: [
+      { id: 'why-review-requests-get-forgotten', title: '1. Why Review Requests Get Forgotten' },
+      { id: 'review-request-checklist', title: '2. The Google Review Request Automation Checklist' },
+      { id: 'message-examples', title: '3. What the Request Should Say' },
+      { id: 'example-cost', title: '4. What Forgotten Requests Cost: An Example Calculation' },
+      { id: 'rules-and-privacy', title: '5. Review Rules, Consent, and Privacy in Europe' },
+      { id: 'start-with-one-service', title: '6. Start With One Completed Service' },
+    ],
+    content: `
+## 1. Why Review Requests Get Forgotten {#why-review-requests-get-forgotten}
+
+Google review request automation for small businesses fixes a quiet leak: the job goes well, the customer says thank you, and nobody asks for a review while that goodwill is fresh. A week later the moment has passed. The owner meant to send the link, the team meant to mention it, and the next urgent job took over.
+
+That matters because reviews are often the first proof a new customer checks. A business can do good work for years and still look unproven online if only a handful of customers were ever asked, while a competitor with a consistent request process collects a steady stream of recent reviews.
+
+Good automation does not manufacture praise. It does three plain jobs: notice when a job or booking is genuinely complete, send one polite request with a direct link at the right moment, and make sure any unhappy reply reaches a person quickly instead of sitting unread.
+
+---
+
+## 2. The Google Review Request Automation Checklist {#review-request-checklist}
+
+A reliable setup has six parts. Build them in this order, because timing and honesty matter more than clever wording.
+
+**1. One clear completion trigger.** The request should start from a real event in your system: job marked complete, appointment finished, order delivered, or invoice paid. Never trigger it from a quote, a booking confirmation, or a guess that work probably went well. The same record discipline helps every other follow-up, as our guide to [client onboarding automation](/blog/client-onboarding-automation-small-business) explains.
+
+**2. A short, sensible delay.** Ask too soon and the customer has not lived with the result; ask too late and they have moved on. For many services, later the same day or the next working day works well. For work the customer needs to test first, wait until they have had a fair chance to notice the outcome.
+
+**3. One direct link, no hunting.** The message should contain the direct link to your Google review form, not a link to your homepage and not instructions to search for you. Every extra step loses people who were willing to help. Test the link on a phone before you automate anything, and test it again whenever your Google profile changes.
+
+**4. Ask everyone the same way.** Send the same neutral request to every customer who completes that service. Do not filter out people you suspect were unhappy, do not offer discounts or gifts for reviews, and do not write the review for them. Selective asking and incentives breach platform rules and, in the EU, manipulated reviews can also break consumer-protection law.
+
+**5. One reminder at most, then stop.** If there is no response, one gentle reminder a few days later is reasonable. After that, stop. The customer has either reviewed, decided not to, or is busy; a third message turns goodwill into irritation. Record who was asked and when, so nobody gets asked twice for the same job by two different systems.
+
+**6. A human route for unhappy replies.** Some customers will reply to the request itself instead of leaving a public review. Those replies are gold: alert a named person the same day, thank the customer, and fix the problem if you can. Never argue, never offer anything in exchange for changing a review, and never let automation send a cheerful follow-up to someone who just complained.
+
+---
+
+## 3. What the Request Should Say {#message-examples}
+
+Keep the message short, specific, and easy to act on from a phone. Name the job, because "your recent visit" reads like bulk mail, while the actual service reminds the customer what went well.
+
+For a trades or home-services business, the request might read: "Hello [name], this is [business name]. Thanks for having us to [job] today. If you were happy with the work, a short Google review helps other local customers find us: [direct link]. It takes about a minute. And if anything was not right, just reply here and we will put it right."
+
+For a clinic, salon, or venue, the same shape works: "Hello [name], thanks for your [appointment or visit] with [business name] today. If you have a minute, we would really appreciate a Google review: [direct link]. If anything fell short, reply to this message and a person will follow up."
+
+Notice what these messages do not do: ask for five stars, offer a reward, or hide the route for complaints. The reply invitation is how you hear about a fixable problem privately, before it becomes a public surprise. You can see how a written workflow like this is structured in our [live demo](/demo), which is an example workflow, honestly labelled as a demo rather than a client result.
+
+---
+
+## 4. What Forgotten Requests Cost: An Example Calculation {#example-cost}
+
+Here is an example calculation, labelled as an example — substitute your own numbers. Suppose a business completes 80 jobs or appointments a month, and suppose staff remember to ask for a review only about a quarter of the time, because asking depends on who is on shift and how busy the day was. That is 20 customers asked and 60 never asked, every month.
+
+Suppose one in five customers who receive a simple request with a direct link actually leaves a review. Asking all 80 would produce about 16 reviews a month; asking only 20 produces about four. Over six months, that is roughly 72 reviews that never existed — not because customers were unhappy, but because nobody asked.
+
+Measure your own version first. For the last month, count completed jobs, how many customers were asked, and how many reviews arrived. That small table shows whether your problem is asking, timing, or the link itself, which is why the audit comes before the build.
+
+---
+
+## 5. Review Rules, Consent, and Privacy in Europe {#rules-and-privacy}
+
+Three rules keep this workflow safe. First, honesty: ask every customer the same neutral way, offer nothing in return, and never write, buy, or filter reviews. Second, channel rules: a review request by email or message to an existing customer is usually handled as part of the customer relationship, but marketing rules and consent requirements differ by country and channel in Europe, so check the basis you rely on and include a clear way to opt out of further messages. Third, data care: you are using names, contact details, and job history, so keep only what the workflow needs, limit who can see the list, and delete old request records on a schedule.
+
+Where the workflow runs matters too. Our position is simple: **your users' data will not leave Europe.** We set your automation up on a European server, so the customer lists, request logs, and reply alerts we build for you stay in Europe, and the sub-processors involved are disclosed in writing before work starts. Google itself will of course process the review the customer chooses to publish; that is the customer's choice, made on Google's platform, and no agency should pretend otherwise.
+
+---
+
+## 6. Start With One Completed Service {#start-with-one-service}
+
+Pick your most common completed service, write the one request message, set the delay, and run the system on that service alone for a month. Compare customers asked, reviews received, and unhappy replies handled against the month before, then extend the pattern to other services.
+
+That is what our free written audit does. Send us how reviews are requested today — who asks, when, with what link, and what happens when a customer replies unhappy — and we will reply in writing with where requests are most likely being forgotten and what we would automate first. No call needed. If you want it built, the [enquiry-to-CRM pilot](/pricing) is a fixed $499: live within 7 days, 50% upfront and 50% only on delivery, credited toward a full package if you continue.
+
+Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) and tell us roughly how many jobs or appointments you complete in a week. We will show you, in writing, how one timely, honest request can turn work you already did well into proof the next customer can see.
+`,
+  },
+  {
     slug: 'whatsapp-enquiry-automation-small-business',
     title: 'WhatsApp Enquiry Automation for Small Businesses: Reply Fast and Log Every Lead in Your CRM',
     excerpt:

@@ -1,6 +1,6 @@
 # ClickRunClaw
 
-Last updated: 2026-12-22
+Last updated: 2026-12-28
 
 > EU-first AI automation studio. We build custom AI agents for sales triage, customer support, invoice reconciliation and back-office workflows, with hosting agreed in writing per client. Fixed price, written delivery, no meetings.
 
@@ -51,6 +51,7 @@ Day 0: written brief. Day 1: architecture and fixed price. Day 4: staging sandbo
 
 ## Articles
 
+- Google Review Request Automation for Small Businesses: Ask Every Happy Customer, Without Chasing: https://clickrunclaw.com/blog/google-review-request-automation-small-business
 - WhatsApp Enquiry Automation for Small Businesses: Reply Fast and Log Every Lead in Your CRM: https://clickrunclaw.com/blog/whatsapp-enquiry-automation-small-business
 - Invoice Payment Reminder Automation for Small Businesses: Get Paid on Time Without Awkward Chasing: https://clickrunclaw.com/blog/invoice-payment-reminder-automation-small-business
 - Missed Call Text-Back Automation for Small Businesses: Turn Unanswered Calls Into Booked Jobs: https://clickrunclaw.com/blog/missed-call-text-back-automation-small-business
