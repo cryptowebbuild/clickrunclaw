@@ -21,6 +21,104 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'appointment-waitlist-automation-small-business',
+    title: 'Appointment Waitlist Automation for Small Businesses: Refill Cancelled Slots Without Phone Tag',
+    excerpt:
+      'A practical appointment waitlist automation checklist for EU small businesses: a clean opt-in list, matching rules, fair offers with a reply deadline, and a polite close for everyone else.',
+    category: 'Workflow Automation',
+    readTime: '6 min read',
+    publishedAt: '2026-12-29T05:01:36Z',
+    updatedAt: '2026-12-29T05:01:36Z',
+    author: {
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
+      avatar: '/mascot-288.webp',
+    },
+    keywords: [
+      'appointment waitlist automation small business',
+      'appointment waitlist automation',
+      'waitlist automation',
+      'fill cancelled appointments',
+      'cancellation waitlist automation',
+      'EU small business automation',
+    ],
+    tableOfContents: [
+      { id: 'why-cancelled-slots-stay-empty', title: '1. Why Cancelled Slots Stay Empty' },
+      { id: 'waitlist-checklist', title: '2. The Appointment Waitlist Automation Checklist' },
+      { id: 'message-examples', title: '3. What the Offer Message Should Say' },
+      { id: 'example-cost', title: '4. What Empty Slots Cost: An Example Calculation' },
+      { id: 'consent-and-privacy', title: '5. Consent and Privacy in Europe' },
+      { id: 'start-with-one-service', title: '6. Start With One Service and One Diary' },
+    ],
+    content: `
+## 1. Why Cancelled Slots Stay Empty {#why-cancelled-slots-stay-empty}
+
+Appointment waitlist automation for small businesses fixes a simple, expensive gap: a customer cancels, the slot sits empty, and the people who wanted that time never hear about it. The cancellation arrives by phone or message while your team is busy. Someone means to call the waitlist, the next customer walks in, and by the time anyone looks again the slot is too close to fill.
+
+The waitlist itself is usually the weak part. Names sit in a notebook, a spreadsheet, or one person's memory, with no note of which service they wanted, which days suit them, or how much notice they need. When a slot opens, staff have to reconstruct all of that under time pressure, so often they do not try at all.
+
+Good automation does not overbook you or promise slots twice. It does three plain jobs: keep a clean waitlist with the details that decide a match, offer a freed slot to the right people in a fair order with a short reply window, and confirm the first acceptance while politely closing the offer for everyone else.
+
+---
+
+## 2. The Appointment Waitlist Automation Checklist {#waitlist-checklist}
+
+A reliable setup has six parts. Build them in this order, because matching rules matter more than message speed.
+
+**1. One waitlist, joined on purpose.** When a customer cannot get the time they want, offer the waitlist as a clear choice: "Shall we message you if an earlier slot opens?" Record their name, contact channel, service, preferred days and times, location if you have more than one, and how much notice they need. Never add people silently from old enquiry lists. The same record discipline helps every other follow-up, as our guide to [website enquiry follow-up automation](/blog/website-enquiry-follow-up-automation-small-business) explains.
+
+**2. Match before you message.** A freed slot should only go to people it genuinely fits: same service and length, right location or practitioner, enough notice for them to travel, and no clash with a booking they already hold. Messaging the whole list about every gap trains customers to ignore you, and the first person to reply may not be someone the slot suits.
+
+**3. Offer in a fair order, with a deadline.** Offer the slot to a small group in waitlist order, or one person at a time if your slots are valuable and your list is short. State the deadline plainly, for example "reply YES by 14:30 and the slot is yours." A short, honest window keeps the diary moving and stops a slot being held hostage by someone who never answers.
+
+**4. First confirmed yes wins, then close the loop.** The moment someone accepts, book them, send the confirmation, and message everyone else who was offered the slot that it has been taken. Silence after an offer feels like being ignored. Closing the loop politely keeps people on your list for the next opening instead of quietly giving up on you.
+
+**5. Respect notice periods and quiet hours.** Do not offer a 9:00 slot at 8:40 to someone who needs an hour to reach you, and do not send waitlist offers late at night unless the customer asked for that. Minimum notice is a matching rule, not a detail: store it per customer and let the system enforce it, so staff never have to judge it from memory.
+
+**6. Expire and clean the list.** Waitlist entries go stale. Set an expiry, for example four to six weeks, then ask once whether the customer still wants to stay on the list. Remove people who booked elsewhere, asked to leave, or never respond. A short, current list fills slots; a long, stale one creates failed offers and disappointed customers.
+
+---
+
+## 3. What the Offer Message Should Say {#message-examples}
+
+Keep the offer short, specific, and answerable in one tap or one word. The customer should know the service, the exact time, where it is, and how long they have to decide.
+
+For a clinic, salon, or studio, the message might read: "Hello [name], this is [business name]. A [service] slot has opened on [day] at [time] at [location]. You are on our waitlist for this service. Reply YES by [deadline] and we will book it for you. If the time does not suit, reply NO and you will stay on the list."
+
+For a trades or home-services visit, the same shape works: "Hello [name], a [job type] visit slot near [area] has opened on [day] between [start] and [end]. Reply YES by [deadline] to take it, or NO to stay on the waitlist for the next opening."
+
+Notice what these messages do not do: pressure the customer, hide the deadline, or imply the slot is theirs before they confirm. They also give a clean way to say no without leaving the list. You can see how a written workflow like this is structured in our [live demo](/demo), which is an example workflow, honestly labelled as a demo rather than a client result. Pairing waitlist offers with the reminders in our guide to [appointment reminder automation](/blog/appointment-reminder-automation-small-business) also helps, because earlier cancellations are the ones a waitlist can actually refill.
+
+---
+
+## 4. What Empty Slots Cost: An Example Calculation {#example-cost}
+
+Here is an example calculation, labelled as an example — substitute your own numbers. Suppose a business runs 120 appointments a month at an average value of 70 euros each, and suppose six of those appointments cancel too late to refill by hand. That is 420 euros of booked time producing nothing, every month, while the fixed costs of that hour — rent, staff, equipment — still run.
+
+Suppose a waitlist with matching rules and a reply deadline refills half of those six slots. That is three appointments, or about 210 euros a month recovered from time you had already sold once. Over a year, that is roughly 2,500 euros, before counting the customers who stay with you because they got in sooner.
+
+Measure your own version first. For the last month, count cancellations, how many slots were refilled, how many waitlist customers were contacted, and how long each offer took. That small table shows whether your problem is list quality, matching, or speed, which is why the audit comes before the build.
+
+---
+
+## 5. Consent and Privacy in Europe {#consent-and-privacy}
+
+Three rules keep this workflow safe. First, consent: only message people who asked to join the waitlist, for the service they asked about, and make leaving as easy as joining — a simple reply should remove them. Second, fairness: apply your offer order consistently and keep a log of who was offered what, so no customer is quietly skipped or favoured without a reason you could explain. Third, data care: a waitlist holds names, contact details, services, and sometimes health-related context, so keep only what matching needs, limit who can see the list, and delete expired entries on a schedule.
+
+Where the workflow runs matters too. Our position is simple: **your users' data will not leave Europe.** We set your automation up on a European server, so the waitlist, offer logs, and reply alerts we build for you stay in Europe, and the sub-processors involved are disclosed in writing before work starts.
+
+---
+
+## 6. Start With One Service and One Diary {#start-with-one-service}
+
+Pick your most booked service, write the one offer message, set the matching rules and reply window, and run the system on that diary alone for a month. Compare cancellations, refilled slots, and offer response times against the month before, then extend the pattern to other services.
+
+That is what our free written audit does. Send us how cancellations and waitlists work today — where names are kept, who contacts them, and how long a freed slot usually sits empty — and we will reply in writing with where slots are most likely being lost and what we would automate first. No call needed. If you want it built, the [enquiry-to-CRM pilot](/pricing) is a fixed $499: live within 7 days, 50% upfront and 50% only on delivery, credited toward a full package if you continue.
+
+Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) and tell us roughly how many appointments you run in a week and how cancellations reach you. We will show you, in writing, how one clean waitlist can turn cancelled hours back into booked work.
+`,
+  },
+  {
     slug: 'google-review-request-automation-small-business',
     title: 'Google Review Request Automation for Small Businesses: Ask Every Happy Customer, Without Chasing',
     excerpt:

@@ -51,6 +51,7 @@ Day 0: written brief. Day 1: architecture and fixed price. Day 4: staging sandbo
 
 ## Articles
 
+- Appointment Waitlist Automation for Small Businesses: Refill Cancelled Slots Without Phone Tag: https://clickrunclaw.com/blog/appointment-waitlist-automation-small-business
 - Google Review Request Automation for Small Businesses: Ask Every Happy Customer, Without Chasing: https://clickrunclaw.com/blog/google-review-request-automation-small-business
 - WhatsApp Enquiry Automation for Small Businesses: Reply Fast and Log Every Lead in Your CRM: https://clickrunclaw.com/blog/whatsapp-enquiry-automation-small-business
 - Invoice Payment Reminder Automation for Small Businesses: Get Paid on Time Without Awkward Chasing: https://clickrunclaw.com/blog/invoice-payment-reminder-automation-small-business
