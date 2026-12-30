@@ -21,6 +21,104 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'service-reminder-automation-small-business',
+    title: 'Service Reminder Automation for Small Businesses: Bring Customers Back When the Next Job Is Due',
+    excerpt:
+      'A practical service reminder automation checklist for EU small businesses: track the due date from the last job, remind at the right moment, make rebooking one step, and stop the moment someone books or opts out.',
+    category: 'Workflow Automation',
+    readTime: '6 min read',
+    publishedAt: '2026-12-30T05:01:36Z',
+    updatedAt: '2026-12-30T05:01:36Z',
+    author: {
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
+      avatar: '/mascot-288.webp',
+    },
+    keywords: [
+      'service reminder automation small business',
+      'service reminder automation',
+      'rebooking reminder automation',
+      'repeat customer reminder',
+      'customer reactivation reminder',
+      'EU small business automation',
+    ],
+    tableOfContents: [
+      { id: 'why-repeat-customers-drift', title: '1. Why Repeat Customers Quietly Drift Away' },
+      { id: 'service-reminder-checklist', title: '2. The Service Reminder Automation Checklist' },
+      { id: 'message-examples', title: '3. What the Reminder Message Should Say' },
+      { id: 'example-cost', title: '4. What Forgotten Rebookings Cost: An Example Calculation' },
+      { id: 'consent-and-privacy', title: '5. Consent and Privacy in Europe' },
+      { id: 'start-with-one-service', title: '6. Start With One Repeat Service' },
+    ],
+    content: `
+## 1. Why Repeat Customers Quietly Drift Away {#why-repeat-customers-drift}
+
+Service reminder automation for small businesses fixes a quiet leak: a customer was happy with the last job, the next one falls due months later, and nobody reminds them. They do not leave because they are unhappy. They forget, they search again, and whoever appears first or answers fastest gets work you had already earned once.
+
+This affects any business where the need repeats on a cycle: dental check-ups, boiler servicing, vehicle maintenance, hair treatments, pest control, and annual inspections. The due date is predictable, but it lives in an invoice or one person's memory, so acting on it depends on someone remembering at exactly the right week.
+
+Good automation does not nag your whole customer list. It does three plain jobs: work out who is due and when, send one helpful reminder with an easy way to rebook, and stop as soon as the customer books, replies, or asks not to hear from you again.
+
+---
+
+## 2. The Service Reminder Automation Checklist {#service-reminder-checklist}
+
+A reliable setup has six parts. Build them in this order, because the due-date data matters more than the message.
+
+**1. Record the due date at the end of every job.** When a job or appointment finishes, store the customer, the service, the completion date, and the recommended interval until the next one. If the interval varies, store the actual next due date agreed with the customer. A reminder system built on invoice dates alone will message people who already rebooked, moved away, or had the work done elsewhere, and every wrong reminder teaches customers to ignore the right ones.
+
+**2. Segment by service, not by customer list.** A six-month hygiene visit, an annual boiler service, and a three-week haircut need different timing, different wording, and different booking lengths. Keep one reminder rule per service: interval, first reminder point, and what rebooking looks like. One generic "we miss you" message to everyone is marketing. A specific "your annual service is due next month" message is a service, and customers treat it that way.
+
+**3. Remind in a short, finite sequence.** A sensible pattern is a first reminder a few weeks before the due date, when your diary still has good slots, and one final reminder shortly after the due date if there is no response. Then stop. Two messages tied to a real date respect the customer. An endless monthly chase until they surrender does not, and it damages the trust the reminder was meant to build.
+
+**4. Make rebooking one step.** The reminder should carry a direct booking link, a reply keyword, or two or three concrete times to choose from — not a phone number and a hope. Every extra step loses people who fully intended to book. If the customer must call during office hours and wait on hold, many will mean to do it later and forget again, which is the exact problem you are solving.
+
+**5. Stop on any signal.** Booking, replying, opting out, or telling you the work is done elsewhere must all switch the reminders off immediately, across every channel. Nothing undermines a reminder system faster than chasing someone who booked yesterday. This is the same discipline that makes [appointment reminder automation](/blog/appointment-reminder-automation-small-business) work: one customer record, updated the moment anything changes, so no message is ever sent from stale information.
+
+**6. Handle the exceptions by hand.** Some customers should never get an automated reminder: an open complaint, a bereavement you know about, or a dispute over the last bill. Keep a simple exclusion flag your team can set in seconds.
+
+---
+
+## 3. What the Reminder Message Should Say {#message-examples}
+
+Keep the reminder specific, useful, and honest about why you are writing. The customer should know what is due, roughly when, and exactly how to book.
+
+For a clinic or practice, the message might read: "Hello [name], this is [business name]. Your [check-up / hygiene visit] is due around [month]. You can book here: [link], or reply to this message and we will offer you times. If you have already booked or would rather not receive reminders, let us know and we will stop."
+
+For a trades or home-services firm: "Hello [name], we serviced your [boiler / appliance] on [date], so the next annual service falls due around [date]. Reply with a day that suits you, or book here: [link]. If you no longer need this, reply STOP and we will not remind you again."
+
+Notice what these messages do not do: invent urgency or hide the way out. If there is a genuine deadline — a manufacturer interval or guarantee condition — name it plainly. If there is not, a friendly nudge tied to the last job is enough. You can see how a written workflow like this is structured in our [live demo](/demo), which is an example workflow, honestly labelled as a demo rather than a client result.
+
+---
+
+## 4. What Forgotten Rebookings Cost: An Example Calculation {#example-cost}
+
+Here is an example calculation, labelled as an example — substitute your own numbers. Suppose a business completes 80 repeat-cycle jobs a month at an average value of 90 euros each, and suppose one in five of those customers never rebooks simply because nobody reminded them and they drifted to whoever they found first. That is 16 lost jobs, or 1,440 euros of repeat work a month, from customers who already knew and trusted the business.
+
+Suppose a reminder sequence tied to real due dates brings back half of those 16 customers. That is eight jobs, or about 720 euros a month, without advertising, discounts, or new-customer acquisition cost. Over a year, that is roughly 8,600 euros of work recovered from a list you already own.
+
+Measure your own version first. For customers due in the past three months, count how many rebooked, how many were reminded, and how many you never contacted. That shows whether your problem is missing due dates, late reminders, or rebooking friction.
+
+---
+
+## 5. Consent and Privacy in Europe {#consent-and-privacy}
+
+Three rules keep this workflow safe. First, a clear basis for writing: reminders about a service the customer already bought, sent at the interval they would expect, are very different from cold marketing, but you still need to know why you are allowed to contact each person, and an opt-out must work instantly and permanently. Second, accuracy: a wrong due date or a reminder for a cancelled service makes the whole system look careless. Third, data care: reminder lists hold names, contact details, and service history, sometimes health-related, so keep only what the reminder needs and limit who can see it.
+
+Where the workflow runs matters too. Our position is simple: **your users' data will not leave Europe.** We set your automation up on a European server, so the due-date lists, reminder logs, and reply alerts we build for you stay in Europe, and the sub-processors involved are disclosed in writing before work starts.
+
+---
+
+## 6. Start With One Repeat Service {#start-with-one-service}
+
+Pick the repeat service with the clearest interval and the most customers, clean its due-date data, write the two reminder messages, and run the sequence for one cycle. Compare rebookings from reminded customers against the previous cycle, then extend the pattern to the next service.
+
+That is what our free written audit does. Send us how repeat work is tracked today — where due dates live, who reminds customers, and how rebooking happens — and we will reply in writing with where repeat customers are most likely being lost and what we would automate first. No call needed. If you want it built, the [enquiry-to-CRM pilot](/pricing) is a fixed $499: live within 7 days, 50% upfront and 50% only on delivery, credited toward a full package if you continue.
+
+Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) and tell us which service repeats most often and roughly how many customers fall due in a month. We will show you, in writing, how one clean reminder sequence can bring those customers back before a competitor's advert does.
+`,
+  },
+  {
     slug: 'appointment-waitlist-automation-small-business',
     title: 'Appointment Waitlist Automation for Small Businesses: Refill Cancelled Slots Without Phone Tag',
     excerpt:
