@@ -21,6 +21,102 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'crm-data-entry-automation-small-business',
+    title: 'CRM Data Entry Automation for Small Businesses: Stop Copying Enquiries by Hand',
+    excerpt:
+      'A practical CRM data entry automation checklist for EU small businesses: capture every enquiry once, check for duplicates, fill the fields your team actually uses, and alert a person only when something needs judgement.',
+    category: 'Workflow Automation',
+    readTime: '6 min read',
+    publishedAt: '2026-12-31T05:01:36Z',
+    updatedAt: '2026-12-31T05:01:36Z',
+    author: {
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
+      avatar: '/mascot-288.webp',
+    },
+    keywords: [
+      'crm data entry automation small business',
+      'crm data entry automation',
+      'automate crm data entry',
+      'enquiry to crm automation',
+      'lead data entry automation',
+      'EU small business automation',
+    ],
+    tableOfContents: [
+      { id: 'why-copying-enquiries-fails', title: '1. Why Copying Enquiries by Hand Fails' },
+      { id: 'crm-data-entry-checklist', title: '2. The CRM Data Entry Automation Checklist' },
+      { id: 'fields-that-matter', title: '3. The Fields Worth Filling Automatically' },
+      { id: 'example-cost', title: '4. What Manual Data Entry Costs: An Example Calculation' },
+      { id: 'accuracy-and-privacy', title: '5. Accuracy, Consent, and Privacy in Europe' },
+      { id: 'start-with-one-source', title: '6. Start With One Enquiry Source' },
+    ],
+    content: `
+## 1. Why Copying Enquiries by Hand Fails {#why-copying-enquiries-fails}
+
+CRM data entry automation for small businesses fixes an unglamorous problem that quietly eats sales: an enquiry arrives, someone means to copy it into the CRM or spreadsheet later, and by the time they do, the details are incomplete, duplicated, or already cold. The customer did their part. Your system made a person act as the connection between two tools.
+
+The copying itself is only half the cost. The real damage is what manual entry does to the record. Names get typed three different ways, so search finds nothing. A phone number loses a digit. The source of the enquiry is never written down, so you cannot tell which advert, page, or partner actually brings work. And when the same person enquires twice, two records appear, two team members reply, and the customer gets asked the same questions twice.
+
+None of this needs a bigger CRM. It needs the enquiry to land in the CRM once, correctly, the moment it arrives, with a person involved only where judgement is genuinely required.
+
+---
+
+## 2. The CRM Data Entry Automation Checklist {#crm-data-entry-checklist}
+
+A reliable setup has six parts. Build them in this order, because clean capture matters more than clever enrichment.
+
+**1. Capture at the source, not from memory.** Connect the places enquiries actually arrive: the website form, the shared inbox, WhatsApp, and any booking tool. Each one should create or update a CRM record automatically, with the original message attached. If a channel cannot be connected directly, give staff one forwarding address or one short form that feeds the same pipeline. The rule is simple: nobody retypes what a system already received. This is the same capture discipline behind [website enquiry follow-up automation](/blog/website-enquiry-follow-up-automation-small-business) — the record exists before anyone has to remember anything.
+
+**2. Check for duplicates before creating anything.** Match on the strongest identifiers first: email address, then phone number in a consistent format, then name plus one other detail. If a match exists, add the new enquiry to that record as a new activity instead of creating a rival copy. If the match is uncertain, flag it for a person rather than guessing. A CRM full of duplicates is worse than a spreadsheet, because everyone trusts it and nobody should.
+
+**3. Standardise as you write.** Phone numbers in one format, dates in one format, service names picked from your real list rather than free text, and the enquiry source recorded from a fixed set of values. Standardising at entry is what makes later reporting possible. You cannot answer "which channel brought last month's jobs" if the source field contains eleven spellings of the same word.
+
+**4. Validate, and route failures to a person.** Check that required fields are present and plausible: a reachable email or phone, a service you actually offer, a date that is not in the past. When validation fails, do not drop the enquiry and do not invent the missing detail. Create the record, mark what is missing, and alert a named person to fix it. Automation should make problems visible faster, not hide them.
+
+**5. Assign an owner and a next step immediately.** Every new record should leave the pipeline with a named owner, a status, and a due time for the first reply. An enquiry sitting in a CRM with no owner is only slightly better than one sitting in an inbox with no owner. The alert to the owner should contain the essentials — who, what they want, how to reach them — so the first reply does not start with opening three tabs.
+
+**6. Keep a simple audit trail.** Record where each field came from and when it changed: form submission, email, manual edit. When a customer says "I already told you this," or a record looks wrong, you can see what happened instead of arguing from memory. You can see how a written workflow like this is structured in our [live demo](/demo), which is an example workflow, honestly labelled as a demo rather than a client result.
+
+---
+
+## 3. The Fields Worth Filling Automatically {#fields-that-matter}
+
+Automate the fields that are facts, and leave the fields that are judgements to people. Facts include name, contact details, enquiry source, service requested, preferred date or location, the original message, and the time it arrived. These should never depend on someone's typing speed or memory.
+
+Judgements include how promising the enquiry is, what price to quote, and whether an exception applies. Automation can prepare those decisions — for example by flagging a returning customer or a service with a waiting list — but a person should make them. The moment a system starts inventing values for judgement fields, your team stops trusting every field, including the accurate ones.
+
+One more field is worth adding deliberately: consent and contact preference. Record how the person contacted you and whether they agreed to follow-up messages, at the moment of capture. Reconstructing that later, from memory, is how businesses end up messaging people who never asked to hear from them.
+
+---
+
+## 4. What Manual Data Entry Costs: An Example Calculation {#example-cost}
+
+Here is an example calculation, labelled as an example — substitute your own numbers. Suppose your business receives 120 enquiries a month across forms, email, and messages, and suppose copying each one into the CRM, checking whether the person already exists, and assigning it takes an average of six minutes. That is twelve hours a month spent moving information from one screen to another.
+
+Now suppose one in ten enquiries is copied late, copied wrong, or not copied at all, and suppose half of those would have become a conversation worth having. That is six real opportunities a month damaged by admin, before anyone has even discussed price or quality. If an average job is worth 400 euros, even one recovered job a month outweighs the typing time saved.
+
+Measure your own version first. For two weeks, count enquiries received, records created, duplicates found, and records missing a source or owner. That tells you whether your problem is capture, duplication, or follow-through, and each one has a different fix.
+
+---
+
+## 5. Accuracy, Consent, and Privacy in Europe {#accuracy-and-privacy}
+
+Three rules keep this workflow safe. First, accuracy: an automated record that is wrong is still wrong, so validation, duplicate checks, and a human route for uncertain cases are part of the design, not extras. Second, minimisation: capture what the follow-up needs, not everything a form can ask, and delete or archive enquiries that go nowhere after a period you choose and write down. Third, access: enquiry records hold names, contact details, and sometimes sensitive context, so limit who can see and export them.
+
+Where the workflow runs matters too. Our position is simple: **your users' data will not leave Europe.** We set your automation up on a European server, so the capture pipeline, duplicate checks, and owner alerts we build for you stay in Europe, and the sub-processors involved are disclosed in writing before work starts.
+
+---
+
+## 6. Start With One Enquiry Source {#start-with-one-source}
+
+Pick the channel that brings the most enquiries, connect it to your CRM with duplicate checking, standard fields, and an owner alert, and run it for a month. Compare records created, duplicates avoided, and first-reply times against the previous month, then connect the next channel the same way.
+
+That is what our free written audit does. Send us where enquiries arrive today and where they are copied to, and we will reply in writing with where records are most likely being lost or duplicated and what we would automate first. No call needed. If you want it built, the [enquiry-to-CRM pilot](/pricing) is a fixed $499: live within 7 days, 50% upfront and 50% only on delivery, credited toward a full package if you continue.
+
+Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) and tell us roughly how many enquiries you receive in a month and where they are recorded today. We will show you, in writing, how one clean capture pipeline can give your team records they can actually trust.
+`,
+  },
+  {
     slug: 'service-reminder-automation-small-business',
     title: 'Service Reminder Automation for Small Businesses: Bring Customers Back When the Next Job Is Due',
     excerpt:
