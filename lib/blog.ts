@@ -21,6 +21,104 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'shared-inbox-automation-small-business',
+    title: 'Shared Inbox Automation for Small Businesses: Give Every Email Enquiry an Owner',
+    excerpt:
+      'A practical shared inbox automation checklist for EU small businesses: sort enquiries from noise, assign a named owner, set a first-reply deadline, escalate when nobody acts, and log every thread in your CRM.',
+    category: 'Workflow Automation',
+    readTime: '6 min read',
+    publishedAt: '2027-01-01T05:01:36Z',
+    updatedAt: '2027-01-01T05:01:36Z',
+    author: {
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
+      avatar: '/mascot-288.webp',
+    },
+    keywords: [
+      'shared inbox automation small business',
+      'shared inbox automation',
+      'email enquiry automation',
+      'shared mailbox automation',
+      'enquiry owner assignment',
+      'EU small business automation',
+    ],
+    tableOfContents: [
+      { id: 'why-shared-inboxes-lose-enquiries', title: '1. Why a Shared Inbox Loses Enquiries' },
+      { id: 'shared-inbox-checklist', title: '2. The Shared Inbox Automation Checklist' },
+      { id: 'message-examples', title: '3. What the Acknowledgement and Alerts Should Say' },
+      { id: 'example-cost', title: '4. What an Unowned Inbox Costs: An Example Calculation' },
+      { id: 'consent-and-privacy', title: '5. Consent, Access, and Privacy in Europe' },
+      { id: 'start-with-one-inbox', title: '6. Start With One Inbox and One Enquiry Type' },
+    ],
+    content: `
+## 1. Why a Shared Inbox Loses Enquiries {#why-shared-inboxes-lose-enquiries}
+
+Shared inbox automation for small businesses fixes a problem most teams recognise immediately: everyone can see the enquiry, so nobody owns it. A message arrives at info@, sales@, or bookings@, three people read it, each assumes someone else is replying, and the customer hears nothing. Or the opposite happens, and two people reply with different prices on the same afternoon.
+
+A shared inbox feels organised because the mail is in one place. But one place is not a system. Without an owner, a status, and a deadline on every thread, the inbox quietly becomes a pile of good intentions. Urgent messages sit under newsletters. A reply that needs a quote waits behind a supplier invoice. When the person who usually checks the inbox is ill or on holiday, enquiries wait with no warning to anyone.
+
+Automation need not write your replies. Its first job is simpler: every enquiry gets a named owner, a visible status, and an escalation if nobody acts in time.
+
+---
+
+## 2. The Shared Inbox Automation Checklist {#shared-inbox-checklist}
+
+A reliable setup has six parts. Build them in this order, because ownership matters more than clever sorting.
+
+**1. Sort by what the sender wants, not just who sent it.** Separate new enquiries and booking requests from supplier mail, invoices, newsletters, and automated notifications. Simple rules on sender, subject, and keywords catch most of it. The point is not a perfect label. The point is that a new customer enquiry never sits in the same undifferentiated pile as a delivery notification, because those two things need completely different response times.
+
+**2. Give every enquiry thread a named owner automatically.** Assign by service, location, language, or a simple rota, whichever matches how your team actually works. The owner should get one clear alert with the essentials: who wrote, what they want, and how to reach them. "The team will pick it up" is not ownership. A named person with a deadline is. This is the same discipline behind [CRM data entry automation](/blog/crm-data-entry-automation-small-business): the record and the owner exist before anyone has to remember anything.
+
+**3. Set a first-reply deadline, and escalate when it passes.** Choose a target you can honestly keep, such as a first human reply within one working day, or faster for booking requests. If the deadline passes with no reply sent, remind the owner first, then escalate to a second named person. Escalation is not punishment. It is how a customer enquiry survives someone's sick day, holiday, or busy afternoon.
+
+**4. Send an honest acknowledgement straight away.** The customer should know their message arrived, when a person will reply, and what to do if it is urgent. Keep it specific: name the business, give a realistic reply window, and do not promise a time you will miss. An acknowledgement is not a substitute for a reply, but silence is what sends people to a competitor while you are still deciding who should answer.
+
+**5. Create the CRM or spreadsheet record from the email itself.** Name, contact details, service requested, and the original message should land in your customer record automatically, checked against existing contacts so the same person does not become two records. If staff still copy details from email into another tool by hand, you have automated the sorting and kept the slowest, most error-prone step.
+
+**6. Close the loop visibly.** When a thread is answered, booked, quoted, or clearly finished, its status should change so the whole team can see it is done. A short daily list of unowned, overdue, and unanswered enquiries, sent to one named person, catches whatever the rules missed. You can see how a written workflow like this is structured in our [live demo](/demo), which is an example workflow, honestly labelled as a demo rather than a client result.
+
+---
+
+## 3. What the Acknowledgement and Alerts Should Say {#message-examples}
+
+Keep both messages short, specific, and honest about what happens next.
+
+The customer acknowledgement might read: "Hello, thank you for writing to [business name]. Your message has arrived and [name or team] will reply by [realistic time, for example the end of the next working day]. If your request is urgent, please call [number] or reply to this email with URGENT in the subject. If you need to add details, just reply to this message so everything stays in one thread."
+
+The internal owner alert should be even plainer: "New enquiry for [owner name]. [Customer name] asked about [service] for [date or location if given]. Reply deadline: [time]. Original message and contact details are in [CRM record link]. If you cannot reply by the deadline, reassign it now rather than leaving it unowned."
+
+Notice what neither message does: invent urgency, promise an instant human reply at midnight, or hide the way to reach a person. The acknowledgement buys trust with honesty. The alert creates accountability with a name and a time. Together they remove the two most common shared-inbox failures, silence to the customer and vagueness inside the team.
+
+---
+
+## 4. What an Unowned Inbox Costs: An Example Calculation {#example-cost}
+
+Here is an example calculation, labelled as an example — substitute your own numbers. Suppose your business receives 90 enquiry emails a month in a shared inbox, and suppose checking, sorting, forwarding, and chasing those threads takes staff an average of five minutes per enquiry across the team. That is seven and a half hours a month spent moving messages around before anyone writes a useful reply.
+
+Now suppose one in ten enquiries waits more than two working days for a first reply because nobody owned it, and suppose half of those customers book elsewhere or stop replying. That is roughly four or five real opportunities a month lost to inbox admin. If an average job is worth 350 euros, losing even one of those a month costs more than the sorting time saved.
+
+Measure your own version first. For two weeks, count enquiry emails received, how many had a named owner within one working day, how many got a first reply inside your target, and how many were answered twice. That tells you whether your problem is sorting, ownership, or follow-through, and each one has a different fix.
+
+---
+
+## 5. Consent, Access, and Privacy in Europe {#consent-and-privacy}
+
+Three rules keep this workflow safe. First, access: a shared inbox often holds years of customer messages, quotes, and personal details, so limit who can open it, remove access promptly when people leave, and use individual logins rather than one shared password nobody can revoke. Second, minimisation: keep enquiry threads only as long as you need them, archive or delete old mail on a schedule you choose and write down, and do not forward customer details to personal addresses for convenience. Third, honesty about automation: an acknowledgement should not pretend a person has read the message when only a system has received it.
+
+Where the workflow runs matters too. Our position is simple: **your users' data will not leave Europe.** We set your automation up on a European server, so the sorting rules, owner alerts, and escalation lists we build for you stay in Europe, and the sub-processors involved are disclosed in writing before work starts.
+
+---
+
+## 6. Start With One Inbox and One Enquiry Type {#start-with-one-inbox}
+
+Pick the shared address that receives the most enquiries, define who owns which service or area, set one first-reply deadline, and switch on acknowledgement, owner alerts, and escalation for that inbox alone. Run it for a month and compare first-reply times, overdue threads, and duplicate replies against the previous month, then extend the same pattern to the next address.
+
+That is what our free written audit does. Send us which shared addresses you use, who checks them, and where enquiries are recorded today, and we will reply in writing with where messages are most likely sitting unowned and what we would automate first. No call needed. If you want it built, the [enquiry-to-CRM pilot](/pricing) is a fixed $499: live within 7 days, 50% upfront and 50% only on delivery, credited toward a full package if you continue.
+
+Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) and tell us roughly how many enquiry emails arrive in a month and how many people share the inbox. We will show you, in writing, how one owned, escalated inbox can stop good enquiries waiting on whoever happens to notice them.
+`,
+  },
+  {
     slug: 'crm-data-entry-automation-small-business',
     title: 'CRM Data Entry Automation for Small Businesses: Stop Copying Enquiries by Hand',
     excerpt:
