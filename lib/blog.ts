@@ -21,6 +21,104 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'deposit-request-automation-small-business',
+    title: 'Deposit Request Automation for Small Businesses: Secure Bookings Without Chasing Bank Transfers',
+    excerpt:
+      'A practical deposit request automation checklist for EU small businesses: ask for the deposit at booking, send one clear payment link, remind once or twice, release unpaid slots fairly, and log every payment in your CRM.',
+    category: 'Workflow Automation',
+    readTime: '6 min read',
+    publishedAt: '2027-01-02T05:01:36Z',
+    updatedAt: '2027-01-02T05:01:36Z',
+    author: {
+      name: 'Shagar Ahmed',
+      role: 'Founder, ClickRunClaw',
+      avatar: '/mascot-288.webp',
+    },
+    keywords: [
+      'deposit request automation small business',
+      'deposit request automation',
+      'booking deposit automation',
+      'automated deposit reminders',
+      'no-show deposit small business',
+      'EU small business automation',
+    ],
+    tableOfContents: [
+      { id: 'why-deposits-stall', title: '1. Why Deposit Requests Stall After a Booking' },
+      { id: 'deposit-request-checklist', title: '2. The Deposit Request Automation Checklist' },
+      { id: 'message-examples', title: '3. What the Deposit Messages Should Say' },
+      { id: 'example-cost', title: '4. What Unpaid Deposits Cost: An Example Calculation' },
+      { id: 'terms-and-privacy', title: '5. Terms, Refunds, and Privacy in Europe' },
+      { id: 'start-with-one-booking-type', title: '6. Start With One Booking Type' },
+    ],
+    content: `
+## 1. Why Deposit Requests Stall After a Booking {#why-deposits-stall}
+
+Deposit request automation for small businesses solves a quiet leak: a customer agrees to a booking, everyone feels the job is secured, and then the deposit is never actually paid. The appointment sits in the diary, the slot cannot be sold to anyone else, and a member of staff has to send an awkward chasing message a day or two before the visit. Sometimes the customer pays late. Sometimes they cancel. Sometimes they simply do not turn up, and the business carries the empty slot.
+
+The problem is rarely dishonesty. It is friction: the booking was made by phone, the deposit request went out later by email asking for a bank transfer, and the customer had to open their banking app, type an IBAN correctly, and remember a reference. The message landed while they were busy, and then it sank under newer mail.
+
+A deposit only protects a booking if asking, paying, reminding, and recording happen as one workflow. Automation makes your existing policy happen on time, the same way, for every customer.
+
+---
+
+## 2. The Deposit Request Automation Checklist {#deposit-request-checklist}
+
+A reliable setup has six parts. Build them in this order, because a clear request matters more than frequent reminders.
+
+**1. Ask at the moment of booking, not afterwards.** The deposit request should leave within minutes of the booking being made, while the customer is still thinking about the appointment. Website bookings can trigger it in the confirmation flow; phone bookings should trigger it with one click, not a hand-written email.
+
+**2. Send one clear payment link, never card details by email.** Give the customer a payment page from your payment provider, with the amount already filled in and the booking reference attached automatically. Never ask for card numbers by email. State the amount, what it covers, the deadline, and what happens if it is not paid. One link, one amount, one deadline.
+
+**3. Remind on a short, fixed schedule, then stop.** Two reminders are usually enough: one friendly nudge before the deadline, and one final message shortly before the slot is released. Each reminder repeats the amount, deadline, and same payment link. If the customer replies with a question, reminders pause and a person takes over.
+
+**4. Decide in advance when an unpaid slot is released.** Write the rule down first: the booking is held until a stated time, after which the slot may be offered to someone else. State it in the first message. When the deadline passes, alert a named person to release or extend it, rather than cancelling silently.
+
+**5. Record payment against the booking automatically.** When the payment provider confirms payment, the booking record should change status by itself and the customer should receive a receipt confirming the slot is secured. Matching bank statements to bookings by hand is the slowest step; do not keep it.
+
+**6. Handle refunds and reschedules through the same record.** When a customer cancels inside your terms, trigger the refund or credit from the booking record, with an automatic confirmation. This is where deposit automation meets [invoice payment reminder automation](/blog/invoice-payment-reminder-automation-small-business): money in and money back both need a clear status, a named owner, and no detective work through old emails. You can see how a written workflow like this is structured in our [live demo](/demo), which is an example workflow, honestly labelled as a demo rather than a client result.
+
+---
+
+## 3. What the Deposit Messages Should Say {#message-examples}
+
+Keep every message short, specific, and calm. The customer has already said yes to the booking, so the tone is administrative, not salesy.
+
+The first request might read: "Hello [name], thank you for booking [service] on [date and time]. To secure this appointment, please pay the deposit of [amount] by [deadline] using this link: [payment link]. The deposit comes off your final bill. If we have not received it by [deadline], we may release the slot, but just reply to this message if you need more time or want to change the booking. Our cancellation terms are here: [terms link]."
+
+The final reminder should be plainer: "Hello [name], a quick reminder that the deposit of [amount] for [date and time] is still unpaid. You can pay here: [payment link]. If it is not paid by [deadline], we may release the appointment. If you no longer need it, reply and tell us, and we will cancel it without any fuss."
+
+Neither message threatens, invents urgency, or hides the terms. Both offer an easy way to pay, ask for help, or cancel honestly.
+
+---
+
+## 4. What Unpaid Deposits Cost: An Example Calculation {#example-cost}
+
+Here is an example calculation, labelled as an example — substitute your own numbers. Suppose your business takes 120 bookings a month that should carry a deposit, and suppose one in eight of those bookings ends as a late cancellation or no-show where no deposit was actually collected. That is 15 empty slots a month. If an average booking is worth 90 euros, the gross value of those empty slots is 1,350 euros a month, before counting the staff time spent chasing payments by hand.
+
+Suppose chasing takes five minutes per unpaid booking and 40 bookings a month need a chase: over three hours a month of awkward admin.
+
+Measure your own version: for one month, count bookings requiring a deposit, how many paid by the deadline, how many needed a chase, and how many ended empty. That shows whether your problem is asking, payment friction, or follow-through.
+
+---
+
+## 5. Terms, Refunds, and Privacy in Europe {#terms-and-privacy}
+
+Three rules keep this workflow fair and safe. First, state the terms before payment: the deposit amount, the deadline, when it is refunded, when it is kept, and how rescheduling works. Consumer rules differ across Europe, so check your terms against the rules for your business rather than copying another company's wording. Second, payment safety: card payments belong on your payment provider's page, never in email or chat. Third, data minimisation: collect only name, contact details, booking, and payment status, keep records only as long as needed, and limit who can see them.
+
+Where the workflow runs matters too. Our position is simple: **your users' data will not leave Europe.** We set your automation up on a European server, so the deposit requests, reminder schedule, and booking records we build for you stay in Europe, and the sub-processors involved, including your payment provider, are disclosed in writing before work starts.
+
+---
+
+## 6. Start With One Booking Type {#start-with-one-booking-type}
+
+Pick the booking type where unpaid deposits hurt most, set the amount, deadline, reminders, and release rule, and switch the workflow on for that type alone. After a month, compare paid-by-deadline rate, staff chases, and empty slots with the previous month.
+
+That is what our free written audit does. Send us how bookings arrive today, how deposits are requested, and where payments are recorded, and we will reply in writing with where deposits are most likely stalling and what we would automate first. No call needed. If you want it built, the [enquiry-to-CRM pilot](/pricing) is a fixed $499: live within 7 days, 50% upfront and 50% only on delivery, credited toward a full package if you continue.
+
+Email [support@clickrunclaw.com](mailto:support@clickrunclaw.com) and tell us roughly how many bookings a month should carry a deposit and how you chase them today. We will show you, in writing, how one clear request and two calm reminders can secure bookings without awkward chasing.
+`,
+  },
+  {
     slug: 'shared-inbox-automation-small-business',
     title: 'Shared Inbox Automation for Small Businesses: Give Every Email Enquiry an Owner',
     excerpt:
